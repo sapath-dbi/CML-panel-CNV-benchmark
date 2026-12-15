@@ -1,0 +1,15 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr11	86245270	86245376	loss	NA	OM9_22_V1_exomecopy+delly	no_overlap	0.000
+I00002	chr11	92896390	96638281	loss	NA	OM9_22_V1_exomecopy+delly	no_overlap	0.000
+I00003	chr11	92896390	101477045	loss	NA	OM9_22_V1_exomecopy+delly	no_overlap	0.000
+I00007	chr22	23317338	23317647	loss	NA	OM9_22_V1_exomecopy+delly	no_overlap	0.000
+I00008	chr3	52410037	52410367	loss	NA	OM9_22_V1_exomecopy+delly	no_overlap	0.000
+I00009	chr3	128493105	128493222	loss	NA	OM9_22_V1_exomecopy+delly	no_overlap	0.000
+I00010	chr3	169147614	169147718	loss	NA	OM9_22_V1_exomecopy+delly	no_overlap	0.000
+I00011	chr7	50345089	50345191	loss	NA	OM9_22_V1_exomecopy+delly	low_overlap	0.002
+I00012	chr7	50345180	50345191	loss	NA	OM9_22_V1_exomecopy+delly	low_overlap	0.000
+I00013	chr7	50345191	50345191	loss	NA	OM9_22_V1_exomecopy+delly	low_overlap	0.000
+I00015	chr7	50395894	50395934	loss	NA	OM9_22_V1_exomecopy+delly	low_overlap	0.004
+I00017	chr7	50395894	89650777	loss	NA	OM9_22_V1_exomecopy+delly	low_overlap	0.001
+I00018	chr7	50395894	101817708	loss	NA	OM9_22_V1_exomecopy+delly	low_overlap	0.001
+I00020	chrX	40062849	40063099	loss	NA	OM9_22_V1_exomecopy+delly	no_overlap	0.000

@@ -1,0 +1,26 @@
+truth (bedified)   : sensitivity/cnvz_V1_loo/tools/cnv_z/benchmarking/KCL22_V1/jaccard/gt_bedified/bedified.tsv
+input (caller)     : sensitivity/cnvz_V1_loo/tools/cnv_z/benchmarking/KCL22_V1/input.tsv
+cnv types in scope : ['gain']
+min overlap (>=)   : 0.500
+exon reportability : OFF
+--- counts ---
+truth events       : 27  (reportable; 0 collapsed as indistinguishable at this threshold)
+input events       : 161  (out-of-scope: 53; record-only/non-exonic: 0)
+TP (input-side)    : 8
+FP (input-side)    : 153
+   duplicate       : 0
+   type_flip       : 0
+   low_overlap     : 61
+   no_overlap      : 92
+FN (truth-side)    : 20
+truth matched      : 7/27
+match rule         : bedified-or-raw, row-counted
+raw truth          : scoring_truth/KCL22.truth.tsv  (27 events in scope)
+TP via raw truth only          : 3
+truth found via raw truth only : 2
+--- metrics ---
+calls submitted    : 214  (scored: 161; dropped out-of-scope: 53; dropped non-exonic: 0)
+precision (gated)  : 0.0497
+precision (ALL)    : 0.0374   # TP / every submitted call; not gameable by relabelling or relocating noise
+recall             : 0.2593
+f1                 : 0.0834

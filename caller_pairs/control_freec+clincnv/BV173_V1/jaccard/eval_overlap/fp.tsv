@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00003	chr7	50372729	50373343	loss	NA	BV173_V1_control_freec+clincnv	low_overlap	0.029
+I00004	chr9	124261439	130480411	loss	NA	BV173_V1_control_freec+clincnv	low_overlap	0.188
+I00005	chr9	130480419	130501289	loss	NA	BV173_V1_control_freec+clincnv	low_overlap	0.031

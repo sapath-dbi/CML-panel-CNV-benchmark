@@ -1,0 +1,5 @@
+design	source_bed	n_targets	n_panel	n_backbone	removed_panel	removed_backbone	kept_targets	nocen_bed	md5
+V1	truth/panels/V1.bed	3128	3128	0	188	0	2940	simulation/design/step9_nocen/V1.nocen.bed	48b65710de61dbebae559ccb216a1edc
+V1_Twist25kb	simulation/design/step4/V1_Twist25kb.bed	74040	3128	70912	188	6487	67365	simulation/design/step9_nocen/V1_Twist25kb.nocen.bed	fa71adb25320c79c67872523223a8960
+V1_Twist50kb	simulation/design/step4/V1_Twist50kb.bed	31200	3128	28072	188	2433	28579	simulation/design/step9_nocen/V1_Twist50kb.nocen.bed	afe30b67cfef18d3b352443c61162009
+V1_Twist100kb	simulation/design/step4/V1_Twist100kb.bed	15024	3128	11896	188	1105	13731	simulation/design/step9_nocen/V1_Twist100kb.nocen.bed	bda4767b89b520599ba57e26ed07e91b

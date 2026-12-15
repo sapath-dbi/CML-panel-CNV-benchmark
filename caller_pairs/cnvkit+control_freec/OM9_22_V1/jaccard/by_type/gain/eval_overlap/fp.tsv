@@ -1,0 +1,17 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr16	3731756	3736758	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000
+I00002	chr16	3740376	3740579	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000
+I00003	chr16	15703146	15757851	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000
+I00004	chr16	67036607	67099705	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000
+I00005	chr22	36282613	36285806	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000
+I00006	chr22	36285838	36304178	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000
+I00007	chr3	47016727	47098104	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000
+I00008	chr5	132934409	132963664	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000
+I00009	chr5	158695890	158714215	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000
+I00010	chr6	134960394	135039715	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000
+I00011	chr8	91954955	91957439	gain	NA	OM9_22_V1_cnvkit+control_freec	low_overlap	0.000
+I00012	chr8	91959510	92095195	gain	NA	OM9_22_V1_cnvkit+control_freec	low_overlap	0.012
+I00013	chr8	103228109	116854457	gain	NA	OM9_22_V1_cnvkit+control_freec	low_overlap	0.087
+I00016	chrX	1198538	1212666	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000
+I00017	chrX	53396205	53396501	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000
+I00018	chrX	53396502	53422751	gain	NA	OM9_22_V1_cnvkit+control_freec	no_overlap	0.000

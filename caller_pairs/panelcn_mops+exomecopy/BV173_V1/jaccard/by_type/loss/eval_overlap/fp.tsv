@@ -1,0 +1,11 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr11	32391948	32392077	loss	NA	BV173_V1_panelcn_mops+exomecopy	no_overlap	0.000
+I00002	chr2	61537530	61537744	loss	NA	BV173_V1_panelcn_mops+exomecopy	no_overlap	0.000
+I00003	chr7	50304649	50306004	loss	NA	BV173_V1_panelcn_mops+exomecopy	low_overlap	0.059
+I00004	chr7	50306309	50306484	loss	NA	BV173_V1_panelcn_mops+exomecopy	low_overlap	0.008
+I00006	chr7	50345192	50345398	loss	NA	BV173_V1_panelcn_mops+exomecopy	low_overlap	0.008
+I00008	chr7	50373037	50373343	loss	NA	BV173_V1_panelcn_mops+exomecopy	low_overlap	0.014
+I00010	chr7	50394024	50394158	loss	NA	BV173_V1_panelcn_mops+exomecopy	low_overlap	0.006
+I00012	chr9	21994791	22006292	loss	NA	BV173_V1_panelcn_mops+exomecopy	low_overlap	0.364
+I00013	chr9	124257939	128970975	loss	NA	BV173_V1_panelcn_mops+exomecopy	low_overlap	0.137
+I00015	chr9	130383469	130835353	loss	NA	BV173_V1_panelcn_mops+exomecopy	low_overlap	0.224

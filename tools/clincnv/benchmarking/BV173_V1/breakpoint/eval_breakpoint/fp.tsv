@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	reason
+I00002	chr7	50345089	50373343	loss	NA	BV173_V1_clincnv	boundary_or_type
+I00003	chr9	21994791	22006292	loss	NA	BV173_V1_clincnv	boundary_or_type
+I00004	chr9	124261439	130501289	loss	NA	BV173_V1_clincnv	boundary_or_type

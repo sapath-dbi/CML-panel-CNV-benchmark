@@ -1,0 +1,121 @@
+caller,type,library,assessable_truth_events,TP,FN,calls,FP,precision,recall,f1
+CNVkit,gain,BV173,13,3,10,85,82,,,
+CNVkit,gain,K562,18,7,11,83,76,,,
+CNVkit,gain,KCL22,27,8,19,111,103,,,
+CNVkit,gain,OM9;22,3,1,2,87,86,,,
+CNVkit,gain,All four cell lines,61,19,42,366,347,0.0519,0.3115,0.0890
+CNVkit,loss,BV173,10,8,2,88,80,,,
+CNVkit,loss,K562,3,2,1,80,78,,,
+CNVkit,loss,KCL22,4,1,3,84,83,,,
+CNVkit,loss,OM9;22,10,5,5,93,88,,,
+CNVkit,loss,All four cell lines,27,16,11,345,329,0.0464,0.5926,0.0860
+Control-FREEC,gain,BV173,13,2,11,24,22,,,
+Control-FREEC,gain,K562,18,4,14,30,26,,,
+Control-FREEC,gain,KCL22,27,6,21,30,24,,,
+Control-FREEC,gain,OM9;22,3,1,2,23,22,,,
+Control-FREEC,gain,All four cell lines,61,13,48,107,94,0.1215,0.2131,0.1548
+Control-FREEC,loss,BV173,10,2,8,37,35,,,
+Control-FREEC,loss,K562,3,0,3,33,33,,,
+Control-FREEC,loss,KCL22,4,1,3,33,32,,,
+Control-FREEC,loss,OM9;22,10,1,9,30,29,,,
+Control-FREEC,loss,All four cell lines,27,4,23,133,129,0.0301,0.1481,0.0500
+DECoN,gain,BV173,13,0,13,2,2,,,
+DECoN,gain,K562,18,3,15,4,1,,,
+DECoN,gain,KCL22,27,1,26,3,2,,,
+DECoN,gain,OM9;22,3,0,3,1,1,,,
+DECoN,gain,All four cell lines,61,4,57,10,6,0.4000,0.0656,0.1127
+DECoN,loss,BV173,10,3,7,4,1,,,
+DECoN,loss,K562,3,1,2,2,1,,,
+DECoN,loss,KCL22,4,1,3,4,3,,,
+DECoN,loss,OM9;22,10,4,6,4,0,,,
+DECoN,loss,All four cell lines,27,9,18,14,5,0.6429,0.3333,0.4390
+ExomeDepth,gain,BV173,13,0,13,1,1,,,
+ExomeDepth,gain,K562,18,2,16,3,1,,,
+ExomeDepth,gain,KCL22,27,0,27,2,2,,,
+ExomeDepth,gain,OM9;22,3,0,3,1,1,,,
+ExomeDepth,gain,All four cell lines,61,2,59,7,5,0.2857,0.0328,0.0588
+ExomeDepth,loss,BV173,10,2,8,3,1,,,
+ExomeDepth,loss,K562,3,1,2,1,0,,,
+ExomeDepth,loss,KCL22,4,1,3,4,3,,,
+ExomeDepth,loss,OM9;22,10,4,6,4,0,,,
+ExomeDepth,loss,All four cell lines,27,8,19,12,4,0.6667,0.2963,0.4103
+panelcn.MOPS,gain,BV173,13,2,11,60,58,,,
+panelcn.MOPS,gain,K562,18,1,17,91,89,,,
+panelcn.MOPS,gain,KCL22,27,4,23,85,81,,,
+panelcn.MOPS,gain,OM9;22,3,0,3,65,65,,,
+panelcn.MOPS,gain,All four cell lines,61,7,54,301,293,0.0233,0.1148,0.0388
+panelcn.MOPS,loss,BV173,10,5,5,45,40,,,
+panelcn.MOPS,loss,K562,3,2,1,108,106,,,
+panelcn.MOPS,loss,KCL22,4,2,2,18,16,,,
+panelcn.MOPS,loss,OM9;22,10,5,5,57,52,,,
+panelcn.MOPS,loss,All four cell lines,27,14,13,228,214,0.0614,0.5185,0.1098
+exomeCopy,gain,BV173,13,1,12,17,16,,,
+exomeCopy,gain,K562,18,1,17,26,25,,,
+exomeCopy,gain,KCL22,27,5,22,78,73,,,
+exomeCopy,gain,OM9;22,3,0,3,23,23,,,
+exomeCopy,gain,All four cell lines,61,7,54,144,137,0.0486,0.1148,0.0683
+exomeCopy,loss,BV173,10,5,5,19,14,,,
+exomeCopy,loss,K562,3,2,1,13,11,,,
+exomeCopy,loss,KCL22,4,2,2,25,23,,,
+exomeCopy,loss,OM9;22,10,6,4,25,19,,,
+exomeCopy,loss,All four cell lines,27,15,12,82,67,0.1829,0.5556,0.2752
+ClinCNV,gain,BV173,13,0,13,0,0,,,
+ClinCNV,gain,K562,18,1,17,5,4,,,
+ClinCNV,gain,KCL22,27,3,24,6,3,,,
+ClinCNV,gain,OM9;22,3,0,3,0,0,,,
+ClinCNV,gain,All four cell lines,61,4,57,11,7,0.3636,0.0656,0.1111
+ClinCNV,loss,BV173,10,2,8,4,2,,,
+ClinCNV,loss,K562,3,2,1,7,5,,,
+ClinCNV,loss,KCL22,4,0,4,1,1,,,
+ClinCNV,loss,OM9;22,10,5,5,7,2,,,
+ClinCNV,loss,All four cell lines,27,9,18,19,10,0.4737,0.3333,0.3913
+SavvyCNV,gain,BV173,13,0,13,0,0,,,
+SavvyCNV,gain,K562,18,0,18,0,0,,,
+SavvyCNV,gain,KCL22,27,0,27,0,0,,,
+SavvyCNV,gain,OM9;22,3,0,3,0,0,,,
+SavvyCNV,gain,All four cell lines,61,0,61,0,0,NA,0.0000,0.0000
+SavvyCNV,loss,BV173,10,2,8,3,1,,,
+SavvyCNV,loss,K562,3,1,2,3,2,,,
+SavvyCNV,loss,KCL22,4,0,4,0,0,,,
+SavvyCNV,loss,OM9;22,10,3,7,4,1,,,
+SavvyCNV,loss,All four cell lines,27,6,21,10,4,0.6000,0.2222,0.3243
+CODEX2,gain,BV173,13,0,13,0,0,,,
+CODEX2,gain,K562,18,0,18,0,0,,,
+CODEX2,gain,KCL22,27,0,27,0,0,,,
+CODEX2,gain,OM9;22,3,0,3,0,0,,,
+CODEX2,gain,All four cell lines,61,0,61,0,0,NA,0.0000,0.0000
+CODEX2,loss,BV173,10,0,10,0,0,,,
+CODEX2,loss,K562,3,0,3,0,0,,,
+CODEX2,loss,KCL22,4,0,4,0,0,,,
+CODEX2,loss,OM9;22,10,0,10,0,0,,,
+CODEX2,loss,All four cell lines,27,0,27,0,0,NA,0.0000,0.0000
+Manta,gain,BV173,13,0,13,0,0,,,
+Manta,gain,K562,18,0,18,0,0,,,
+Manta,gain,KCL22,27,0,27,0,0,,,
+Manta,gain,OM9;22,3,0,3,0,0,,,
+Manta,gain,All four cell lines,61,0,61,0,0,NA,0.0000,0.0000
+Manta,loss,BV173,10,0,10,0,0,,,
+Manta,loss,K562,3,0,3,0,0,,,
+Manta,loss,KCL22,4,0,4,0,0,,,
+Manta,loss,OM9;22,10,1,9,1,0,,,
+Manta,loss,All four cell lines,27,1,26,1,0,1.0000,0.0370,0.0714
+DELLY,gain,BV173,13,0,13,8,8,,,
+DELLY,gain,K562,18,2,16,26,24,,,
+DELLY,gain,KCL22,27,1,26,21,20,,,
+DELLY,gain,OM9;22,3,1,2,44,42,,,
+DELLY,gain,All four cell lines,61,4,57,99,94,0.0408,0.0656,0.0503
+DELLY,loss,BV173,10,1,9,15,14,,,
+DELLY,loss,K562,3,0,3,40,40,,,
+DELLY,loss,KCL22,4,0,4,30,30,,,
+DELLY,loss,OM9;22,10,4,6,54,50,,,
+DELLY,loss,All four cell lines,27,5,22,139,134,0.0360,0.1852,0.0602
+CNV-Z,gain,BV173,13,0,13,0,0,,,
+CNV-Z,gain,K562,18,0,18,0,0,,,
+CNV-Z,gain,KCL22,27,0,27,0,0,,,
+CNV-Z,gain,OM9;22,3,0,3,0,0,,,
+CNV-Z,gain,All four cell lines,61,0,61,0,0,NA,0.0000,0.0000
+CNV-Z,loss,BV173,10,0,10,0,0,,,
+CNV-Z,loss,K562,3,0,3,0,0,,,
+CNV-Z,loss,KCL22,4,0,4,0,0,,,
+CNV-Z,loss,OM9;22,10,0,10,0,0,,,
+CNV-Z,loss,All four cell lines,27,0,27,0,0,NA,0.0000,0.0000

@@ -1,0 +1,3 @@
+[[deps.CSV]] version = "0.10.15"
+[[deps.DataFrames]] version = "1.7.0"
+[[deps.Glob]] version = "1.3.1"

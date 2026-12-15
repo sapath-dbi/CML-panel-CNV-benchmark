@@ -1,0 +1,14 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr13	78601857	78601958	loss	NA	KCL22_V1_control_freec+exomecopy	low_overlap	0.019
+I00002	chr16	3880621	3880721	loss	NA	KCL22_V1_control_freec+exomecopy	no_overlap	0.000
+I00003	chr17	7668382	7677469	loss	NA	KCL22_V1_control_freec+exomecopy	low_overlap	0.474
+I00005	chr17	16215490	16218190	loss	NA	KCL22_V1_control_freec+exomecopy	low_overlap	0.014
+I00006	chr19	1619292	1646446	loss	NA	KCL22_V1_control_freec+exomecopy	no_overlap	0.000
+I00007	chr19	1650157	1652630	loss	NA	KCL22_V1_control_freec+exomecopy	no_overlap	0.000
+I00008	chr19	6212921	6216547	loss	NA	KCL22_V1_control_freec+exomecopy	no_overlap	0.000
+I00009	chr19	6279741	6279813	loss	NA	KCL22_V1_control_freec+exomecopy	no_overlap	0.000
+I00010	chr19	6279906	11008047	loss	NA	KCL22_V1_control_freec+exomecopy	no_overlap	0.000
+I00011	chr19	11033259	17825985	loss	NA	KCL22_V1_control_freec+exomecopy	no_overlap	0.000
+I00012	chr22	50697614	50697732	loss	NA	KCL22_V1_control_freec+exomecopy	no_overlap	0.000
+I00013	chr22	50720156	50720761	loss	NA	KCL22_V1_control_freec+exomecopy	no_overlap	0.000
+I00014	chr22	50730803	50731024	loss	NA	KCL22_V1_control_freec+exomecopy	no_overlap	0.000

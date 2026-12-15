@@ -1,0 +1,23 @@
+FROM mambaorg/micromamba:1.5.8
+
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates \
+ && rm -rf /var/lib/apt/lists/*
+
+USER $MAMBA_USER
+RUN micromamba create -y -n decon -c conda-forge -c bioconda \
+      r-base=4.1 'bioconda::r-exomedepth=1.1.15' \
+      r-optparse r-r.utils r-ggplot2 r-reshape \
+ && micromamba clean -ay
+
+USER root
+RUN git clone --depth 1 https://github.com/RahmanTeam/DECoN.git /opt/DECoN \
+ && cd /opt/DECoN/Linux \
+ && sed -i 's/^renv::restore()/#renv::restore()/' ReadInBams.R IdentifyFailures.R makeCNVcalls.R \
+ && grep -n 'renv::restore' ReadInBams.R IdentifyFailures.R makeCNVcalls.R || true \
+ && chmod -R a+rX /opt/DECoN
+
+ENV PATH=/opt/conda/envs/decon/bin:$PATH
+ENV DECON=/opt/DECoN/Linux
+WORKDIR /work
+RUN R -q -e 'library(ExomeDepth); library(optparse); cat("DECoN deps OK, ExomeDepth", as.character(packageVersion("ExomeDepth")), "\n")'

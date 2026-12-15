@@ -1,0 +1,14 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr12	11839119	11895284	loss	NA	K562_V1_cnvkit+clincnv	no_overlap	0.000
+I00002	chr14	78602374	78698271	loss	NA	K562_V1_cnvkit+clincnv	no_overlap	0.000
+I00003	chr14	78708449	78988169	loss	NA	K562_V1_cnvkit+clincnv	no_overlap	0.000
+I00004	chr14	79279308	79861755	loss	NA	K562_V1_cnvkit+clincnv	no_overlap	0.000
+I00005	chr14	79861756	79862124	loss	NA	K562_V1_cnvkit+clincnv	no_overlap	0.000
+I00006	chr14	79862128	79864445	loss	NA	K562_V1_cnvkit+clincnv	no_overlap	0.000
+I00007	chr2	208253862	208255101	loss	NA	K562_V1_cnvkit+clincnv	no_overlap	0.000
+I00008	chr22	50678561	50731448	loss	NA	K562_V1_cnvkit+clincnv	no_overlap	0.000
+I00009	chr8	91954955	103228389	loss	NA	K562_V1_cnvkit+clincnv	no_overlap	0.000
+I00011	chr9	21967776	21967913	loss	NA	K562_V1_cnvkit+clincnv	low_overlap	0.003
+I00013	chr9	22003896	22005023	loss	NA	K562_V1_cnvkit+clincnv	low_overlap	0.027
+I00014	chr9	22005071	22005966	loss	NA	K562_V1_cnvkit+clincnv	low_overlap	0.022
+I00015	chr9	22006107	22009378	loss	NA	K562_V1_cnvkit+clincnv	low_overlap	0.079

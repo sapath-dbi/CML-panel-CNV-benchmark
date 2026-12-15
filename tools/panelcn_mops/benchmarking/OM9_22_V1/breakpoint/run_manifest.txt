@@ -1,0 +1,11 @@
+cnvbench version : 690e7bcdd4d348d7a1ba5c0202ebf6b357e76b7d
+SOURCE           : caller_events/panelcn_mops/OM9_22_V1.tsv | 4781 bytes | 123 lines | sha256 efce87eae95227a25b7961ff344632c2df3265d7a77b14fd684e7a50a3c97dc9
+INPUT            : tools/panelcn_mops/benchmarking/OM9_22_V1/input.tsv | 6704 bytes | 122 lines | sha256 0591039d1cd1f91eee09faaf2a9f2e499fd091cef365f40fbad008b4572d151b
+OFF-TARGET       : tools/panelcn_mops/benchmarking/OM9_22_V1/off_target.tsv | 0 bytes | 0 lines | sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+GT               : scoring_truth/OM9_22.truth.tsv | 21151 bytes | 506 lines | sha256 711e39c1a390bec4e61efef3d976d27f09e4b5ea304092d1164125a924f3fd22
+BED              : truth/panels/V1.bed | 93257 bytes | 3128 lines | sha256 bd1f227407a1c634d5e4e3b02a9d205d81850d948e1cdab41059be9fe5f71866
+EXCLUDED CALLS   : 0
+OFF-TARGET CALLS : 0
+python scripts/cnv-benchmark/cnvbench/bedify.py --gt scoring_truth/OM9_22.truth.tsv --bed truth/panels/V1.bed --out-dir tools/panelcn_mops/benchmarking/OM9_22_V1/breakpoint/gt_bedified --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/evaluate.py --truth tools/panelcn_mops/benchmarking/OM9_22_V1/breakpoint/gt_bedified/bedified.tsv --input tools/panelcn_mops/benchmarking/OM9_22_V1/input.tsv --out-dir tools/panelcn_mops/benchmarking/OM9_22_V1/breakpoint/eval_breakpoint --tol 50 --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/diagnose.py --truth tools/panelcn_mops/benchmarking/OM9_22_V1/breakpoint/gt_bedified/bedified.tsv --input tools/panelcn_mops/benchmarking/OM9_22_V1/input.tsv --out tools/panelcn_mops/benchmarking/OM9_22_V1/breakpoint/eval_breakpoint/near_miss.tsv

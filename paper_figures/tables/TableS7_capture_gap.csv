@@ -1,0 +1,13 @@
+Tool,Detected CNVs,Outside capture regions,Precision outside capture regions,WGS events outside capture matched,Matched events
+CNVkit,711,0,–,3,KCL22 chr17:8.44–15.28 Mb loss; KCL22 chr21:36.01–41.47 Mb gain; OM9;22 chr8:105.02–114.62 Mb gain
+Control-FREEC,240,0,–,3,KCL22 chr8:46.50–72.25 Mb gain; KCL22 chr17:8.44–15.28 Mb loss; KCL22 chr21:36.01–41.47 Mb gain
+CNV-Z,0,0,–,0,–
+DECoN,24,0,–,0,–
+ExomeDepth,19,0,–,0,–
+panelcn.MOPS,529,0,–,0,–
+exomeCopy,226,0,–,0,–
+ClinCNV,30,0,–,1,KCL22 chr17:8.44–15.28 Mb loss
+SavvyCNV,68,58,0.00,0,–
+CODEX2,0,0,–,0,–
+Manta,5,4,0.00,0,–
+DELLY,446,208,0.01,3,BV173 chr11:65.87–65.88 Mb loss; OM9;22 chr2:161.48–161.48 Mb loss; OM9;22 chr9:133.76–133.76 Mb loss

@@ -1,0 +1,8 @@
+#iid	chr	start	end	cnv	cn	id	reason
+I00001	chr1	156465698	156500837	gain	NA	KCL22_V1_clincnv	boundary_or_type
+I00002	chr2	61536680	61538299	gain	NA	KCL22_V1_clincnv	no_overlap
+I00003	chr6	134964836	134986212	gain	NA	KCL22_V1_clincnv	boundary_or_type
+I00004	chr9	137041042	138057898	gain	NA	KCL22_V1_clincnv	boundary_or_type
+I00005	chr9	138121442	138124655	gain	NA	KCL22_V1_clincnv	boundary_or_type
+I00006	chr10	21534418	21740251	gain	NA	KCL22_V1_clincnv	boundary_or_type
+I00007	chr17	7668852	16218190	loss	NA	KCL22_V1_clincnv	boundary_or_type

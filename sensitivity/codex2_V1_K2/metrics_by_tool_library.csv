@@ -1,0 +1,13 @@
+library,tool,type,assessable_truth_events,TP,FN,calls,FP
+BV173_V1,codex2,all,23,10,13,31,21
+BV173_V1,codex2,gain,13,6,7,14,8
+BV173_V1,codex2,loss,10,4,6,17,13
+K562_V1,codex2,all,21,0,21,1,1
+K562_V1,codex2,gain,18,0,18,0,0
+K562_V1,codex2,loss,3,0,3,1,1
+KCL22_V1,codex2,all,31,0,31,0,0
+KCL22_V1,codex2,gain,27,0,27,0,0
+KCL22_V1,codex2,loss,4,0,4,0,0
+OM9_22_V1,codex2,all,13,6,7,34,28
+OM9_22_V1,codex2,gain,3,0,3,17,17
+OM9_22_V1,codex2,loss,10,6,4,17,11

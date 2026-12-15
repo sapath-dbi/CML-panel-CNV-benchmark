@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids
+I00014	chr3	152335084	152415138	loss	NA	KCL22_V1_exomecopy	T00004
+I00047	chr10	21534138	21743662	gain	NA	KCL22_V1_exomecopy	T00020
+I00079	chr17	16029180	16218190	loss	NA	KCL22_V1_exomecopy	T00023

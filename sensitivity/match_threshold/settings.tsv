@@ -1,0 +1,5 @@
+name	measure	min_overlap
+jaccard_0.3	jaccard	0.3
+jaccard_0.5	jaccard	0.5
+jaccard_0.7	jaccard	0.7
+reciprocal_0.5	reciprocal	0.5

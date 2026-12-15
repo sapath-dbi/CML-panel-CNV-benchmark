@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr22	19875595	21952884	gain	NA	K562_V1_decon+exomecopy	low_overlap	0.241

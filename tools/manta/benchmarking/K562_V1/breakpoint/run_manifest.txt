@@ -1,0 +1,10 @@
+cnvbench version : 690e7bcdd4d348d7a1ba5c0202ebf6b357e76b7d
+SOURCE           : caller_events/manta/K562_V1.tsv | 63 bytes | 2 lines | sha256 b75bf7d4c395d2a7bbaad9f9cd4ef68586cc021e9aad4342bf4e229e588d14a8
+INPUT            : tools/manta/benchmarking/K562_V1/input.tsv | 0 bytes | 0 lines | sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+OFF-TARGET       : tools/manta/benchmarking/K562_V1/off_target.tsv | 43 bytes | 1 lines | sha256 1ac90cb4c4145f14dab049bc1399b76b84d181e585d24461bfa5e1beb62d8255
+GT               : scoring_truth/K562.truth.tsv | 19386 bytes | 486 lines | sha256 61a760db10c1a9df48aad6a7dba14fec5d058ae612794672b131a606eed286f9
+BED              : truth/panels/V1.bed | 93257 bytes | 3128 lines | sha256 bd1f227407a1c634d5e4e3b02a9d205d81850d948e1cdab41059be9fe5f71866
+EXCLUDED CALLS   : 0
+OFF-TARGET CALLS : 1
+python scripts/cnv-benchmark/cnvbench/bedify.py --gt scoring_truth/K562.truth.tsv --bed truth/panels/V1.bed --out-dir tools/manta/benchmarking/K562_V1/breakpoint/gt_bedified --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/evaluate.py --truth tools/manta/benchmarking/K562_V1/breakpoint/gt_bedified/bedified.tsv --input tools/manta/benchmarking/K562_V1/input.tsv --out-dir tools/manta/benchmarking/K562_V1/breakpoint/eval_breakpoint --tol 50 --cnv-types gain,loss

@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00002	chr7	50395754	50395935	loss	NA	OM9_22_V1_control_freec+manta	low_overlap	0.019

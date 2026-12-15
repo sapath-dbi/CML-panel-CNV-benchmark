@@ -1,0 +1,3 @@
+tool	panelcn.MOPS
+version	panelcn.mops 1.24.0, cn.mops 1.48.0 (R 4.3.3)
+image	docker/image.tsv

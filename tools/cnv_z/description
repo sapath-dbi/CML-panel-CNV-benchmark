@@ -1,0 +1,3 @@
+CNV-Z
+CNV-Z run as distributed: depth tables made once for the panel with the unmodified CNV-Z.jl, then the default filter of the repository (copy number below 1.2 or above 2.8 and |z| >= 2.3) on those tables; the tested library is part of the background (script_depth_V1.sh). raw/<library> holds the two default-filter tables of each library, both with a header and no rows, and events_<library>.tsv made from the .res.2.3.csv table by scripts/run/adapters/cnvz_default.py (no calls). The leave-one-out calls, in which each library is compared with the other libraries of the panel, are a sensitivity analysis in sensitivity/cnvz_V1_loo.
+Caller details are in Table S9 (paper_figures/code/callers.tsv).

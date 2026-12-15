@@ -1,0 +1,6 @@
+CNVkit 0.9.10
+R (py37_env) Rscript (R) version 4.2.3 (2023-03-15)
+samtools samtools 1.21
+data.table 1.16.4 
+Control-FREEC Control-FREEC v11.6 : a method for automatic detection of copy number alterations, subclones and for accurate estimation of contamination and main ploidy using deep-sequencing data
+julia version 1.9.3

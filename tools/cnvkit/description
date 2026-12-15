@@ -1,0 +1,3 @@
+CNVkit
+CNVkit run on each library against a flat reference built from the panel targets; target bin size from autobin in amplicon mode over the BAM files of the panel; then fix, segment and call with default settings.
+Caller details are in Table S9 (paper_figures/code/callers.tsv).

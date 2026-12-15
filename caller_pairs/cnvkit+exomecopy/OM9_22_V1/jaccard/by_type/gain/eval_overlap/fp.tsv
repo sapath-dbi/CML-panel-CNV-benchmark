@@ -1,0 +1,12 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr17	16057923	16151574	gain	NA	OM9_22_V1_cnvkit+exomecopy	no_overlap	0.000
+I00002	chr22	23290523	23295179	gain	NA	OM9_22_V1_cnvkit+exomecopy	no_overlap	0.000
+I00003	chr22	24414788	24417755	gain	NA	OM9_22_V1_cnvkit+exomecopy	no_overlap	0.000
+I00004	chr22	36282613	36304178	gain	NA	OM9_22_V1_cnvkit+exomecopy	no_overlap	0.000
+I00005	chr22	40322972	40335079	gain	NA	OM9_22_V1_cnvkit+exomecopy	no_overlap	0.000
+I00006	chr4	1978820	1979024	gain	NA	OM9_22_V1_cnvkit+exomecopy	no_overlap	0.000
+I00007	chr8	9777668	9782374	gain	NA	OM9_22_V1_cnvkit+exomecopy	no_overlap	0.000
+I00008	chr9	20413694	20414263	gain	NA	OM9_22_V1_cnvkit+exomecopy	no_overlap	0.000
+I00009	chr9	36835291	36835570	gain	NA	OM9_22_V1_cnvkit+exomecopy	no_overlap	0.000
+I00010	chr9	124351038	124353146	gain	NA	OM9_22_V1_cnvkit+exomecopy	no_overlap	0.000
+I00011	chr9	129006561	129852554	gain	NA	OM9_22_V1_cnvkit+exomecopy	no_overlap	0.000

@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00001	chr13	48452970	48482019	loss	NA	OM9_22_V1_panelcn_mops+savvycnv	T00009(1.000)
+I00003	chr7	50348694	50394158	loss	NA	OM9_22_V1_panelcn_mops+savvycnv	T00002(0.927),raw:chr7:50344826-50395530(0.897)
+I00004	chr9	21967776	21971441	loss	NA	OM9_22_V1_panelcn_mops+savvycnv	T00004(0.500)

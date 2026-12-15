@@ -1,0 +1,15 @@
+libraries	panel V1: BV173_V1, K562_V1, KCL22_V1, OM9_22_V1
+scripts	script_V1.sh
+V1_BED	$ROOT/honours_cell_line/data/cell_line_data/batch1_V1/bed/V1.bed
+V1_REF	$ROOT/ref/GRCh38_masked_v2_decoy_gene.fasta
+V1_COHORT	"BV173_V1 K562_V1 KCL22_V1 OM9_22_V1"
+V1_TARGETS	"BV173_V1 K562_V1 KCL22_V1 OM9_22_V1"
+V1_IMG	review-codex2:test
+V1_SEG	$(cd "$(dirname "$0")/../../scripts/run/pipeline" && pwd)/codex2_segment_targeted.R
+V1_command	$DOCKER --name cml_extra_${PANEL}_${TOOL}_targeted -w "$OUT/raw" "$IMG" Rscript "$OUT/driver.R" "$BED" "$BAMDIR" "$OUT/raw" "$SEG"
+V1_R	qcObj <- qc(Y, samples, ref, cov_thresh = c(20, 4000), length_thresh = c(20, 2000), mapp_thresh = 0.9, gc_thresh = c(20, 80))
+V1_R	K <- 1:3
+V1_R	normObj <- normalize_null(Y_qc = Y_qc, gc_qc = gc_qc, K = K, N = N)
+V1_R	r <- tryCatch(segment_targeted(Y_qc[gi, , drop = FALSE], Yhat[gi, , drop = FALSE], sampname_qc, ref_qc[gi], sub("^[^:]*:", "", g), lmax = length(gi), mode = "fraction"),
+V1_R	res <- res[cn <= 1.7 | cn >= 2.3, , drop = FALSE]
+scoring	scripts/score.py: Jaccard overlap of at least 0.5 with WGS truth events clipped to the capture targets; gains and losses; calls outside chr1-22, X and Y excluded

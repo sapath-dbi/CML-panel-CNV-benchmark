@@ -1,0 +1,7 @@
+Platform,Cell line,Gains,Losses,Total,10–100 kb,100 kb–1 Mb,≥1 Mb
+WGS,BV173,13,10,23,4,7,12
+WGS,K562,18,3,21,0,6,15
+WGS,KCL22,27,4,31,2,5,24
+WGS,OM9;22,3,10,13,5,3,5
+SNP array,BV173,6,8,14,4,2,8
+SNP array,OM9;22,2,8,10,3,3,4

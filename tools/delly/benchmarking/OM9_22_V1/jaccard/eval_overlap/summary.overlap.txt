@@ -1,0 +1,26 @@
+truth (bedified)   : tools/delly/benchmarking/OM9_22_V1/jaccard/gt_bedified/bedified.tsv
+input (caller)     : tools/delly/benchmarking/OM9_22_V1/input.tsv
+cnv types in scope : ['gain', 'loss']
+min overlap (>=)   : 0.500
+exon reportability : OFF
+--- counts ---
+truth events       : 13  (reportable; 0 collapsed as indistinguishable at this threshold)
+input events       : 98  (out-of-scope: 0; record-only/non-exonic: 0)
+TP (input-side)    : 6
+FP (input-side)    : 92
+   duplicate       : 0
+   type_flip       : 0
+   low_overlap     : 17
+   no_overlap      : 75
+FN (truth-side)    : 8
+truth matched      : 5/13
+match rule         : bedified-or-raw, row-counted
+raw truth          : scoring_truth/OM9_22.truth.tsv  (13 events in scope)
+TP via raw truth only          : 4
+truth found via raw truth only : 3
+--- metrics ---
+calls submitted    : 98  (scored: 98; dropped out-of-scope: 0; dropped non-exonic: 0)
+precision (gated)  : 0.0612
+precision (ALL)    : 0.0612   # TP / every submitted call; not gameable by relabelling or relocating noise
+recall             : 0.3846
+f1                 : 0.1056

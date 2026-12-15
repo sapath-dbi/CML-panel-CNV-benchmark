@@ -1,0 +1,11 @@
+cnvbench version : 690e7bcdd4d348d7a1ba5c0202ebf6b357e76b7d
+SOURCE           : caller_events/control_freec/K562_V1.tsv | 2370 bytes | 64 lines | sha256 3f57a6d9994ccef94c2a73f0398f1c54f9e9934ad35d9b4e0c594c1df012ceb2
+INPUT            : tools/control_freec/benchmarking/K562_V1/input.tsv | 3412 bytes | 63 lines | sha256 721207db369941e2ddb8b9d31d909d6eb51fa38f6f1905ad6cbdf93fb5007c3a
+OFF-TARGET       : tools/control_freec/benchmarking/K562_V1/off_target.tsv | 0 bytes | 0 lines | sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+GT               : scoring_truth/K562.truth.tsv | 19386 bytes | 486 lines | sha256 61a760db10c1a9df48aad6a7dba14fec5d058ae612794672b131a606eed286f9
+BED              : truth/panels/V1.bed | 93257 bytes | 3128 lines | sha256 bd1f227407a1c634d5e4e3b02a9d205d81850d948e1cdab41059be9fe5f71866
+EXCLUDED CALLS   : 0
+OFF-TARGET CALLS : 0
+python scripts/cnv-benchmark/cnvbench/bedify.py --gt scoring_truth/K562.truth.tsv --bed truth/panels/V1.bed --out-dir tools/control_freec/benchmarking/K562_V1/breakpoint/gt_bedified --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/evaluate.py --truth tools/control_freec/benchmarking/K562_V1/breakpoint/gt_bedified/bedified.tsv --input tools/control_freec/benchmarking/K562_V1/input.tsv --out-dir tools/control_freec/benchmarking/K562_V1/breakpoint/eval_breakpoint --tol 50 --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/diagnose.py --truth tools/control_freec/benchmarking/K562_V1/breakpoint/gt_bedified/bedified.tsv --input tools/control_freec/benchmarking/K562_V1/input.tsv --out tools/control_freec/benchmarking/K562_V1/breakpoint/eval_breakpoint/near_miss.tsv

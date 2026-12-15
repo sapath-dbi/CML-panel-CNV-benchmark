@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00009	chr17	16029180	16158917	loss	NA	KCL22_V1_panelcn_mops+clincnv	T00023(0.686)

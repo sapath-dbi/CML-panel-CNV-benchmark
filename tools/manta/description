@@ -1,0 +1,3 @@
+Manta
+Manta run on each library alone (single-sample, --exome, --callRegions with the panel BED); deletions and duplications of the diploid VCF converted to losses and gains.
+Caller details are in Table S9 (paper_figures/code/callers.tsv).

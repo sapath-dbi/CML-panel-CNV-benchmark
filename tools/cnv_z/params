@@ -1,0 +1,22 @@
+libraries	panel V1: BV173_V1, K562_V1, KCL22_V1, OM9_22_V1
+scripts	script_depth_V1.sh
+conversion	python3 scripts/run/adapters/cnvz_default.py tools/cnv_z/raw/<library>/*.res.2.3.csv tools/cnv_z/raw/<library>/events_<library>.tsv <library> (run on 2026-12-01 for the four libraries)
+V1_cnvz_depth	mkdir -p "$OUT/cnv_z"
+V1_cnvz_depth	cp "$(dirname "$0")/../docker/Project.toml" "$(dirname "$0")/../docker/Manifest.toml" "$OUT/cnv_z/"
+V1_cnvz_depth	run -w /out/cnv_z -e JULIA_DEPOT_PATH=/env/julia_depot -e JULIA_PROJECT=/out/cnv_z "$PIPE" bash -c "$INIT
+V1_cnvz_depth	julia --version
+V1_cnvz_depth	julia -e 'import Pkg; Pkg.instantiate()'
+V1_cnvz_depth	cp $SCR/CNV-Z.jl $SCR/header.txt .
+V1_cnvz_depth	cp $BED hglft_ICR96target.bed
+V1_cnvz_depth	ids=
+V1_cnvz_depth	for bam in $B/*.bam; do
+V1_cnvz_depth	id=\$(basename \$bam .bam)
+V1_cnvz_depth	ln -sfn \$bam \$id.sorted.bam
+V1_cnvz_depth	ids=\"\$ids \$id\"
+V1_cnvz_depth	done
+V1_cnvz_depth	julia -t 8 CNV-Z.jl \$ids > cnvz_depth.log 2>&1
+V1_cnvz_depth	for id in \$ids; do mv Fx-\$id.csv Fx-mdepth-\$id.h.csv; done"
+V1_cnvz_default	mkdir -p "$OUT/cnv_z/default_filter"
+V1_cnvz_default	run -w /out/cnv_z -e JULIA_DEPOT_PATH=/env/julia_depot "$PIPE" bash -c "$INIT
+V1_cnvz_default	julia -t 8 $SCR/cnvz_default_filter.jl $BED /out/cnv_z /out/cnv_z/default_filter > cnvz_default_filter.log 2>&1"
+scoring	scripts/score.py: Jaccard overlap of at least 0.5 with WGS truth events clipped to the capture targets; gains and losses; calls outside chr1-22, X and Y excluded

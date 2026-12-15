@@ -1,0 +1,12 @@
+cnvbench version : 690e7bcdd4d348d7a1ba5c0202ebf6b357e76b7d
+SOURCE           : caller_events/control_freec/OM9_22_V1.tsv | 2084 bytes | 54 lines | sha256 556cd5f1dafc26e2bcb6e82842ce7c94ca3e125713fa10cda7bea3edb674abb7
+INPUT            : tools/control_freec/benchmarking/OM9_22_V1/input.tsv | 2956 bytes | 53 lines | sha256 9abcf5b6d3c8fadaa907dcd6ac32379d58e04875c0261758548a8eab22a68988
+OFF-TARGET       : tools/control_freec/benchmarking/OM9_22_V1/off_target.tsv | 0 bytes | 0 lines | sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+GT               : scoring_truth/OM9_22.truth.tsv | 21151 bytes | 506 lines | sha256 711e39c1a390bec4e61efef3d976d27f09e4b5ea304092d1164125a924f3fd22
+BED              : truth/panels/V1.bed | 93257 bytes | 3128 lines | sha256 bd1f227407a1c634d5e4e3b02a9d205d81850d948e1cdab41059be9fe5f71866
+EXCLUDED CALLS   : 0
+OFF-TARGET CALLS : 0
+python scripts/cnv-benchmark/cnvbench/bedify.py --gt scoring_truth/OM9_22.truth.tsv --bed truth/panels/V1.bed --out-dir tools/control_freec/benchmarking/OM9_22_V1/jaccard/gt_bedified --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/evaluate_overlap.py --truth tools/control_freec/benchmarking/OM9_22_V1/jaccard/gt_bedified/bedified.tsv --input tools/control_freec/benchmarking/OM9_22_V1/input.tsv --out-dir tools/control_freec/benchmarking/OM9_22_V1/jaccard/eval_overlap --min-overlap 0.5 --cnv-types gain,loss --raw-truth scoring_truth/OM9_22.truth.tsv
+python scripts/cnv-benchmark/cnvbench/evaluate_overlap.py --truth tools/control_freec/benchmarking/OM9_22_V1/jaccard/gt_bedified/bedified.tsv --input tools/control_freec/benchmarking/OM9_22_V1/input.tsv --out-dir tools/control_freec/benchmarking/OM9_22_V1/jaccard/by_type/gain/eval_overlap --min-overlap 0.5 --cnv-types gain --raw-truth scoring_truth/OM9_22.truth.tsv
+python scripts/cnv-benchmark/cnvbench/evaluate_overlap.py --truth tools/control_freec/benchmarking/OM9_22_V1/jaccard/gt_bedified/bedified.tsv --input tools/control_freec/benchmarking/OM9_22_V1/input.tsv --out-dir tools/control_freec/benchmarking/OM9_22_V1/jaccard/by_type/loss/eval_overlap --min-overlap 0.5 --cnv-types loss --raw-truth scoring_truth/OM9_22.truth.tsv

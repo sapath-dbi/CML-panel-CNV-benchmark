@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00003	chr13	48453014	48482019	loss	NA	OM9_22_V1_cnvkit+clincnv	T00012(0.998)
+I00004	chr6	118813411	118932636	loss	NA	OM9_22_V1_cnvkit+clincnv	T00001(0.979)
+I00011	chr7	50398174	50405117	loss	NA	OM9_22_V1_cnvkit+clincnv	T00003(0.742)

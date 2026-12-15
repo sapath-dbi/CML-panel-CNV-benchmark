@@ -1,0 +1,5 @@
+#iid	chr	start	end	cnv	cn	id	reason
+I00001	chr7	50345201	50394400	loss	NA	OM9_22_V1_savvycnv	boundary_or_type
+I00002	chr9	21967601	21975200	loss	NA	OM9_22_V1_savvycnv	boundary_or_type
+I00003	chr9	130731601	130835200	loss	NA	OM9_22_V1_savvycnv	no_overlap
+I00004	chr13	48452801	48482400	loss	NA	OM9_22_V1_savvycnv	boundary_or_type

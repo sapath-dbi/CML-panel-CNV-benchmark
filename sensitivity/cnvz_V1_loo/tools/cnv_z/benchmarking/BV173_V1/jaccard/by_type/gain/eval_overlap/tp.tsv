@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00096	chr8	92102835	103141064	gain	NA	BV173_V1_cnv_z	raw:chr8:95867256-104541311(0.585)

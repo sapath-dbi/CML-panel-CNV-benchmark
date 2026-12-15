@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00007	chr7	50305924	50345191	loss	NA	BV173_V1_exomecopy+delly	T00003(0.539),raw:chr7:50275254-50344825(0.556)
+I00009	chr7	50345192	50373036	loss	NA	BV173_V1_exomecopy+delly	T00004(0.916),raw:chr7:50344826-50372481(0.967)
+I00011	chr7	50373037	50394158	loss	NA	BV173_V1_exomecopy+delly	T00005(0.986),raw:chr7:50372482-50395530(0.916)

@@ -1,0 +1,6 @@
+Callers in the group,Groups,Groups with a true-positive call,Groups with only true-positive calls,Assessable truth events matched
+ClinCNV + DECoN + ExomeDepth,9,9,5,10
+ClinCNV + DECoN,1,0,0,0
+DECoN + ExomeDepth,9,2,2,2
+ClinCNV,19,6,6,6
+DECoN,4,3,3,3

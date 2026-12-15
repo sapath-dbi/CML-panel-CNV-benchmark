@@ -1,0 +1,7 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00020	chr7	50306879	50327772	loss	NA	BV173_V1_control_freec+panelcn_mops	T00003(0.904)
+I00022	chr7	50348694	50370800	loss	NA	BV173_V1_control_freec+panelcn_mops	T00004(0.860),raw:chr7:50344826-50372481(0.799)
+I00024	chr7	50374154	50391955	loss	NA	BV173_V1_control_freec+panelcn_mops	T00005(0.831),raw:chr7:50372482-50395530(0.772)
+I00028	chr8	9555893	9680032	loss	NA	BV173_V1_control_freec+panelcn_mops	T00006(0.548)
+I00038	chr8	92102835	103141064	gain	NA	BV173_V1_control_freec+panelcn_mops	raw:chr8:95867256-104541311(0.585)
+I00042	chr9	128979225	130382339	loss	NA	BV173_V1_control_freec+panelcn_mops	raw:chr9:129265753-130734688(0.636)

@@ -1,0 +1,3 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr2	25228800	25228904	gain	NA	BV173_V1_exomecopy+delly	no_overlap	0.000
+I00002	chr7	102248614	102249267	gain	NA	BV173_V1_exomecopy+delly	no_overlap	0.000

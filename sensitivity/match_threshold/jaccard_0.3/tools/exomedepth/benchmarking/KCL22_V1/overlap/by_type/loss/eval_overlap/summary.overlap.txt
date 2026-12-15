@@ -1,0 +1,26 @@
+truth (bedified)   : tools/exomedepth/benchmarking/KCL22_V1/jaccard/gt_bedified/bedified.tsv
+input (caller)     : tools/exomedepth/benchmarking/KCL22_V1/input.tsv
+cnv types in scope : ['loss']
+min overlap (>=)   : 0.300
+exon reportability : OFF
+--- counts ---
+truth events       : 4  (reportable; 0 collapsed as indistinguishable at this threshold)
+input events       : 4  (out-of-scope: 2; record-only/non-exonic: 0)
+TP (input-side)    : 1
+FP (input-side)    : 3
+   duplicate       : 0
+   type_flip       : 0
+   low_overlap     : 0
+   no_overlap      : 3
+FN (truth-side)    : 3
+truth matched      : 1/4
+match rule         : bedified-or-raw, row-counted
+raw truth          : scoring_truth/KCL22.truth.tsv  (4 events in scope)
+TP via raw truth only          : 0
+truth found via raw truth only : 0
+--- metrics ---
+calls submitted    : 6  (scored: 4; dropped out-of-scope: 2; dropped non-exonic: 0)
+precision (gated)  : 0.2500
+precision (ALL)    : 0.1667   # TP / every submitted call; not gameable by relabelling or relocating noise
+recall             : 0.2500
+f1                 : 0.2500

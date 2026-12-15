@@ -1,0 +1,3 @@
+tool	DECoN
+version	DECoN ef53953 with ExomeDepth 1.1.15 (R 4.1.3)
+image	docker/image.tsv

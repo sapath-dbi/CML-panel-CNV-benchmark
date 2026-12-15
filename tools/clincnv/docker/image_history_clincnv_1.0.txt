@@ -1,0 +1,51 @@
+RUN /bin/sh -c Rscript /opt/ClinCNV/clinCNV.R --help 2>&1 | head -30 || true # buildkit
+WORKDIR /work
+RUN /bin/sh -c git clone --depth 1 https://github.com/imgag/ClinCNV /opt/ClinCNV  && ls /opt/ClinCNV/cytobandsHG38.txt  && chmod -R a+rX /opt/ClinCNV # buildkit
+RUN /bin/sh -c R -q -e 'install.packages(c(       "MASS","R.utils","data.table","dbscan","doParallel","foreach","mclust",       "robustbase","rsvd","umap","optparse","mixtools","modeest","party","qtl",       "quantregForest","RColorBrewer","Rcpp","stringr","ggplot2","scales","gridExtra"     ), repos="https://cloud.r-project.org")'  && R -q -e 'p <- c("MASS","R.utils","data.table","dbscan","doParallel","foreach","mclust","robustbase","rsvd","umap","optparse","mixtools","modeest","party","qtl","quantregForest","RColorBrewer","Rcpp");       miss <- p[!sapply(p, requireNamespace, quietly=TRUE)];       if (length(miss)) stop("still missing: ", paste(miss, collapse=" "));       cat("ClinCNV: all", length(p), "R deps present\n")' # buildkit
+RUN /bin/sh -c apt-get update && apt-get install -y --no-install-recommends       git bedtools samtools  && rm -rf /var/lib/apt/lists/* # buildkit
+ENV DEBIAN_FRONTEND=noninteractive
+CMD ["/init"]
+ENV BIOCONDUCTOR_NAME=bioconductor_docker
+ENV BIOCONDUCTOR_VERSION=3.18
+ENV BIOCONDUCTOR_DOCKER_VERSION=3.18.29
+ENV LIBSBML_LIBS=-lsbml
+ENV LIBSBML_CFLAGS=-I/usr/include
+ENV PLATFORM=linux/amd64
+ENV TARGETPLATFORM=linux/amd64
+ARG TARGETPLATFORM
+ARG BIOCONDUCTOR_DOCKER_VERSION=3.18.29
+ARG BIOCONDUCTOR_PATCH=29
+ARG BIOCONDUCTOR_VERSION=3.18
+LABEL name=bioconductor/bioconductor_docker version= url=https://github.com/Bioconductor/bioconductor_docker vendor=Bioconductor Project maintainer=maintainer@bioconductor.org description=Bioconductor docker image with system dependencies to install all packages. license=Artistic-2.0
+COPY / / # buildkit
+ENV TARGETARCH=amd64
+ARG TARGETARCH
+ENV BIOCONDUCTOR_USE_CONTAINER_REPOSITORY=TRUE
+CMD ["/init"]
+EXPOSE map[8787/tcp:{}]
+RUN /bin/sh -c /rocker_scripts/install_quarto.sh # buildkit
+RUN /bin/sh -c /rocker_scripts/install_pandoc.sh # buildkit
+RUN /bin/sh -c /rocker_scripts/install_rstudio.sh # buildkit
+ENV QUARTO_VERSION=default
+ENV PANDOC_VERSION=default
+ENV DEFAULT_USER=rstudio
+ENV RSTUDIO_VERSION=2023.12.0+369
+ENV S6_VERSION=v2.1.0.2
+LABEL org.opencontainers.image.licenses=GPL-2.0-or-later org.opencontainers.image.source=https://github.com/rocker-org/rocker-versioned2 org.opencontainers.image.vendor=Rocker Project org.opencontainers.image.authors=Carl Boettiger <cboettig@ropensci.org>
+CMD ["R"]
+RUN /bin/sh -c /rocker_scripts/setup_R.sh # buildkit
+COPY scripts /rocker_scripts # buildkit
+ENV LANG=en_US.UTF-8
+ENV CRAN=https://p3m.dev/cran/__linux__/jammy/2024-04-23
+RUN /bin/sh -c /rocker_scripts/install_R_source.sh # buildkit
+COPY scripts/install_R_source.sh /rocker_scripts/install_R_source.sh # buildkit
+ENV TZ=Etc/UTC
+ENV R_HOME=/usr/local/lib/R
+ENV R_VERSION=4.3.3
+LABEL org.opencontainers.image.licenses=GPL-2.0-or-later org.opencontainers.image.source=https://github.com/rocker-org/rocker-versioned2 org.opencontainers.image.vendor=Rocker Project org.opencontainers.image.authors=Carl Boettiger <cboettig@ropensci.org>
+/bin/sh -c #(nop)  CMD ["/bin/bash"]
+/bin/sh -c #(nop) ADD file:3bd10da0673e2e72cb06a1f64a9df49a36341df39b0f762e3d1b38ee4de296fa in / 
+/bin/sh -c #(nop)  LABEL org.opencontainers.image.version=22.04
+/bin/sh -c #(nop)  LABEL org.opencontainers.image.ref.name=ubuntu
+/bin/sh -c #(nop)  ARG LAUNCHPAD_BUILD_ARCH
+/bin/sh -c #(nop)  ARG RELEASE

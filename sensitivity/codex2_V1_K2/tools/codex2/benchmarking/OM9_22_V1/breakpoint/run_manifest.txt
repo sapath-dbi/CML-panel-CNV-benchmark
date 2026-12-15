@@ -1,0 +1,11 @@
+cnvbench version : 690e7bcdd4d348d7a1ba5c0202ebf6b357e76b7d
+SOURCE           : sensitivity/codex2_V1_K2/caller_events/codex2/OM9_22_V1.tsv | 1357 bytes | 35 lines | sha256 7977d422a69eb10253e43322d9cccb5472a3cee85bafba7cfd8bb8229b186a75
+INPUT            : sensitivity/codex2_V1_K2/tools/codex2/benchmarking/OM9_22_V1/input.tsv | 1668 bytes | 34 lines | sha256 0a20791dac8dc142b52c3947c329e8763dc749aba757bae8f2ff1f16943eaf3c
+OFF-TARGET       : sensitivity/codex2_V1_K2/tools/codex2/benchmarking/OM9_22_V1/off_target.tsv | 0 bytes | 0 lines | sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+GT               : scoring_truth/OM9_22.truth.tsv | 21151 bytes | 506 lines | sha256 711e39c1a390bec4e61efef3d976d27f09e4b5ea304092d1164125a924f3fd22
+BED              : truth/panels/V1.bed | 93257 bytes | 3128 lines | sha256 bd1f227407a1c634d5e4e3b02a9d205d81850d948e1cdab41059be9fe5f71866
+EXCLUDED CALLS   : 0
+OFF-TARGET CALLS : 0
+python scripts/cnv-benchmark/cnvbench/bedify.py --gt scoring_truth/OM9_22.truth.tsv --bed truth/panels/V1.bed --out-dir sensitivity/codex2_V1_K2/tools/codex2/benchmarking/OM9_22_V1/breakpoint/gt_bedified --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/evaluate.py --truth sensitivity/codex2_V1_K2/tools/codex2/benchmarking/OM9_22_V1/breakpoint/gt_bedified/bedified.tsv --input sensitivity/codex2_V1_K2/tools/codex2/benchmarking/OM9_22_V1/input.tsv --out-dir sensitivity/codex2_V1_K2/tools/codex2/benchmarking/OM9_22_V1/breakpoint/eval_breakpoint --tol 50 --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/diagnose.py --truth sensitivity/codex2_V1_K2/tools/codex2/benchmarking/OM9_22_V1/breakpoint/gt_bedified/bedified.tsv --input sensitivity/codex2_V1_K2/tools/codex2/benchmarking/OM9_22_V1/input.tsv --out sensitivity/codex2_V1_K2/tools/codex2/benchmarking/OM9_22_V1/breakpoint/eval_breakpoint/near_miss.tsv

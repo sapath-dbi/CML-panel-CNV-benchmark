@@ -1,0 +1,3 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids
+I00022	chr6	118813411	118935174	loss	NA	OM9_22_V1_panelcn_mops	T00001
+I00071	chr13	48452970	48482019	loss	NA	OM9_22_V1_panelcn_mops	T00012

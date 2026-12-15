@@ -1,0 +1,13 @@
+Caller (version)	Year	Evidence	Algorithm or model	Reference used in this study	Designed for	Calling region	Reference	Group
+CNVkit (0.9.10)	2016	Read depth	Bias-corrected log2 ratios; circular binary segmentation	Flat reference	Targeted, WES, WGS	Capture targets (a)	[@Talevich2016]	Reference control-free read-depth callers
+Control-FREEC (11.6)	2012	Read depth	GC-content normalisation; LASSO-based segmentation	None	WGS, WES, targeted	Capture targets	[@Boeva2012]	Reference control-free read-depth callers
+DECoN (ef53953; ExomeDepth 1.1.15)	2016	Read depth	Beta-binomial model; HMM	Other cell lines	Targeted	Capture targets	[@Fowler2016]	Reference control-dependent read-depth callers
+ExomeDepth (1.1.16)	2012	Read depth	Beta-binomial model; HMM	Other cell lines	WES	Capture targets	[@Plagnol2012]	Reference control-dependent read-depth callers
+panelcn.MOPS (1.24.0)	2017	Read depth	Mixture of Poissons	Other cell lines	Targeted	Capture targets	[@Povysil2017]	Reference control-dependent read-depth callers
+exomeCopy (1.36.0)	2011	Read depth	HMM with negative binomial emissions	Other cell lines	WES, targeted	Capture targets	[@Love2011]	Reference control-dependent read-depth callers
+CNV-Z (19b69bc) (b)	2023	Read depth	Per-base depth ratio and z-score	All four cell lines	Targeted, WES	Capture targets	[@Adolfsson2023]	Reference control-dependent read-depth callers
+ClinCNV (1.20.0)	2019	Read depth	Multi-sample normalisation; segmentation combining CBS and HMM	All four cell lines	WES, WGS	Capture targets	[@Demidov2019]	Reference control-dependent read-depth callers
+CODEX2 (1.3.0)	2018	Read depth	Poisson latent factor model; recursive segmentation; targeted workflow: normalisation across all targets, segmentation within genes, fractional mode	All four cell lines	WES, targeted	Capture targets	[@Jiang2018]	Reference control-dependent read-depth callers
+SavvyCNV (2a15928)	2022	Read depth, on- and off-target reads	Singular value decomposition; HMM	All four cell lines	Targeted, WES	Genome-wide	[@Laver2022]	Reference control-dependent read-depth callers
+Manta (1.6.0)	2016	Paired-end and split reads	Breakend graph; local assembly	None	WGS, WES, targeted	Call regions (panel BED) (c)	[@Chen2016]	Structural variant callers
+DELLY (1.2.6)	2012	Paired-end and split reads	Paired-end clustering; split-read refinement	None	WGS	Genome-wide, outside the hg38 exclusion list (d)	[@Rausch2012]	Structural variant callers

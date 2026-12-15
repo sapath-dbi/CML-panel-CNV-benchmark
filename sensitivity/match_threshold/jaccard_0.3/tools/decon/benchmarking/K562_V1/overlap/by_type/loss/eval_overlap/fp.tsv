@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr8	132866935	133134938	loss	NA	K562_V1_decon	no_overlap	0.000

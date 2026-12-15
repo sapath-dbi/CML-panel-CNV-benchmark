@@ -1,0 +1,9 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr22	19875492	19894480	gain	NA	K562_V1_exomedepth+panelcn_mops	low_overlap	0.285
+I00002	chr22	19894642	19894712	gain	NA	K562_V1_exomedepth+panelcn_mops	low_overlap	0.001
+I00003	chr22	19894992	21952884	gain	NA	K562_V1_exomedepth+panelcn_mops	low_overlap	0.235
+I00004	chr22	23180186	23180824	gain	NA	K562_V1_exomedepth+panelcn_mops	low_overlap	0.006
+I00007	chr9	130835044	130884079	gain	NA	K562_V1_exomedepth+panelcn_mops	low_overlap	0.123
+I00008	chr9	131096454	131120389	gain	NA	K562_V1_exomedepth+panelcn_mops	low_overlap	0.060
+I00009	chr9	131125529	131195332	gain	NA	K562_V1_exomedepth+panelcn_mops	low_overlap	0.175
+I00010	chr9	131201599	131234706	gain	NA	K562_V1_exomedepth+panelcn_mops	low_overlap	0.083

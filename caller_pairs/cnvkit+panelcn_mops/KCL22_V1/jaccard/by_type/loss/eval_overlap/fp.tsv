@@ -1,0 +1,15 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr17	7668382	7673855	loss	NA	KCL22_V1_cnvkit+panelcn_mops	low_overlap	0.285
+I00002	chr17	7674152	7676641	loss	NA	KCL22_V1_cnvkit+panelcn_mops	low_overlap	0.130
+I00003	chr17	7677302	7677469	loss	NA	KCL22_V1_cnvkit+panelcn_mops	low_overlap	0.009
+I00005	chr17	16158740	16158917	loss	NA	KCL22_V1_cnvkit+panelcn_mops	low_overlap	0.001
+I00006	chr17	16171780	16194671	loss	NA	KCL22_V1_cnvkit+panelcn_mops	low_overlap	0.121
+I00007	chr17	16215490	16218190	loss	NA	KCL22_V1_cnvkit+panelcn_mops	low_overlap	0.014
+I00008	chr2	1744234	1744539	loss	NA	KCL22_V1_cnvkit+panelcn_mops	no_overlap	0.000
+I00009	chr22	23268430	23287263	loss	NA	KCL22_V1_cnvkit+panelcn_mops	no_overlap	0.000
+I00010	chr22	23310291	23310469	loss	NA	KCL22_V1_cnvkit+panelcn_mops	no_overlap	0.000
+I00011	chr22	23315401	23316703	loss	NA	KCL22_V1_cnvkit+panelcn_mops	no_overlap	0.000
+I00012	chr22	23316751	23317967	loss	NA	KCL22_V1_cnvkit+panelcn_mops	no_overlap	0.000
+I00013	chr22	23317968	23318061	loss	NA	KCL22_V1_cnvkit+panelcn_mops	no_overlap	0.000
+I00014	chr3	58130708	58130922	loss	NA	KCL22_V1_cnvkit+panelcn_mops	no_overlap	0.000
+I00016	chr9	130835044	130835512	loss	NA	KCL22_V1_cnvkit+panelcn_mops	no_overlap	0.000

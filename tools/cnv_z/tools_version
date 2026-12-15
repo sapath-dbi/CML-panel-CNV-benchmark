@@ -1,0 +1,3 @@
+tool	CNV-Z
+version	CNV-Z 19b69bc (julia 1.9.3)
+image	docker/image.tsv

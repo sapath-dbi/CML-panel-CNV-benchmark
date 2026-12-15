@@ -1,0 +1,12 @@
+cnvbench version : 690e7bcdd4d348d7a1ba5c0202ebf6b357e76b7d
+SOURCE           : caller_events/cnvkit/BV173_V1.tsv | 6601 bytes | 174 lines | sha256 3b4acc75bb36d3334ba165e028b68b1a13163e42d1c731e69cd59c4fec3dcc10
+INPUT            : tools/cnvkit/benchmarking/BV173_V1/input.tsv | 8302 bytes | 173 lines | sha256 572536a45cba0d9cd5a1f5be2b922e41f2e8b713ea89f5cd8ecfa17e5ec5a11a
+OFF-TARGET       : tools/cnvkit/benchmarking/BV173_V1/off_target.tsv | 0 bytes | 0 lines | sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+GT               : scoring_truth/BV173.truth.tsv | 21955 bytes | 539 lines | sha256 10428f5e070c35bcbb6e7549023a2eefa845259a8ed02a42e9d0b1489eff4afd
+BED              : truth/panels/V1.bed | 93257 bytes | 3128 lines | sha256 bd1f227407a1c634d5e4e3b02a9d205d81850d948e1cdab41059be9fe5f71866
+EXCLUDED CALLS   : 0
+OFF-TARGET CALLS : 0
+python scripts/cnv-benchmark/cnvbench/bedify.py --gt scoring_truth/BV173.truth.tsv --bed truth/panels/V1.bed --out-dir tools/cnvkit/benchmarking/BV173_V1/jaccard/gt_bedified --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/evaluate_overlap.py --truth tools/cnvkit/benchmarking/BV173_V1/jaccard/gt_bedified/bedified.tsv --input tools/cnvkit/benchmarking/BV173_V1/input.tsv --out-dir tools/cnvkit/benchmarking/BV173_V1/jaccard/eval_overlap --min-overlap 0.5 --cnv-types gain,loss --raw-truth scoring_truth/BV173.truth.tsv
+python scripts/cnv-benchmark/cnvbench/evaluate_overlap.py --truth tools/cnvkit/benchmarking/BV173_V1/jaccard/gt_bedified/bedified.tsv --input tools/cnvkit/benchmarking/BV173_V1/input.tsv --out-dir tools/cnvkit/benchmarking/BV173_V1/jaccard/by_type/gain/eval_overlap --min-overlap 0.5 --cnv-types gain --raw-truth scoring_truth/BV173.truth.tsv
+python scripts/cnv-benchmark/cnvbench/evaluate_overlap.py --truth tools/cnvkit/benchmarking/BV173_V1/jaccard/gt_bedified/bedified.tsv --input tools/cnvkit/benchmarking/BV173_V1/input.tsv --out-dir tools/cnvkit/benchmarking/BV173_V1/jaccard/by_type/loss/eval_overlap --min-overlap 0.5 --cnv-types loss --raw-truth scoring_truth/BV173.truth.tsv

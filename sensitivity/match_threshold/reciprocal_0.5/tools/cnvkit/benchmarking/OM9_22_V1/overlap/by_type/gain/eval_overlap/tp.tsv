@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00028	chr8	116856144	133134938	gain	NA	OM9_22_V1_cnvkit	T00002(0.669),raw:chr8:114637953-128744186(0.730)

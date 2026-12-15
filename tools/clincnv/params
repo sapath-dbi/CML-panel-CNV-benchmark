@@ -1,0 +1,12 @@
+libraries	panel V1: BV173_V1, K562_V1, KCL22_V1, OM9_22_V1
+scripts	script_V1.sh
+V1_BED	$ROOT/honours_cell_line/data/cell_line_data/batch1_V1/bed/V1.bed
+V1_REF	$ROOT/ref/GRCh38_masked_v2_decoy_gene.fasta
+V1_COHORT	"BV173_V1 K562_V1 KCL22_V1 OM9_22_V1"
+V1_TARGETS	"BV173_V1 K562_V1 KCL22_V1 OM9_22_V1"
+V1_IMG	clincnv:1.0
+V1_command	$DOCKER --name cml_extra_${PANEL}_${TOOL}_bed -w "$W" "$IMG" bash -c "bedtools nuc -fi '$REF' -bed '$BED' > '$W/_nuc.tsv'"
+V1_command	$DOCKER --name cml_extra_${PANEL}_${TOOL}_cov -w "$W" "$IMG" bash -c "samtools --version | head -2; samtools bedcov -Q 3 '$W/panel.bed' $BAMS > '$W/_bedcov.tsv'"
+V1_command	$DOCKER --name cml_extra_${PANEL}_${TOOL} -w "$W" "$IMG" Rscript /opt/ClinCNV/clinCNV.R  --normal "$W/normal.cov" --bed "$W/panel.bed" --out "$W/result_default"  --folderWithScript /opt/ClinCNV --numberOfThreads 8 --hg38 2>&1 | tee "$W/attempt1_default.log"
+V1_command	$DOCKER --name cml_extra_${PANEL}_${TOOL} -w "$W" "$IMG" Rscript /opt/ClinCNV/clinCNV.R  --normal "$W/normal.cov" --bed "$W/panel.bed" --out "$W/result"  --folderWithScript /opt/ClinCNV --numberOfThreads 8 --hg38 --clusterProvided "$W/clusters.tsv" 2>&1 | tee "$W/attempt2_clusterProvided.log"
+scoring	scripts/score.py: Jaccard overlap of at least 0.5 with WGS truth events clipped to the capture targets; gains and losses; calls outside chr1-22, X and Y excluded

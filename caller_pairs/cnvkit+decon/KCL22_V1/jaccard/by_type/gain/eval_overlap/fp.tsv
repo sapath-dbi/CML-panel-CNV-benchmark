@@ -1,0 +1,8 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr8	9555893	9575087	gain	NA	KCL22_V1_cnvkit+decon	low_overlap	0.321
+I00002	chr8	9575363	9777667	gain	NA	KCL22_V1_cnvkit+decon	low_overlap	0.472
+I00003	chr8	9777668	9782374	gain	NA	KCL22_V1_cnvkit+decon	low_overlap	0.046
+I00004	chr8	132868085	132887118	gain	NA	KCL22_V1_cnvkit+decon	low_overlap	0.071
+I00005	chr8	132887119	132935876	gain	NA	KCL22_V1_cnvkit+decon	low_overlap	0.182
+I00006	chr8	132941325	132941576	gain	NA	KCL22_V1_cnvkit+decon	low_overlap	0.001
+I00007	chr8	132948755	132972772	gain	NA	KCL22_V1_cnvkit+decon	low_overlap	0.090

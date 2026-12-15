@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00006	chr3	152335084	152445595	loss	NA	KCL22_V1_cnvkit	T00001(0.724),raw:chr3:152334855-152418123(0.751)

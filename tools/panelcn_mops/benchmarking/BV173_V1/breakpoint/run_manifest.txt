@@ -1,0 +1,11 @@
+cnvbench version : 690e7bcdd4d348d7a1ba5c0202ebf6b357e76b7d
+SOURCE           : caller_events/panelcn_mops/BV173_V1.tsv | 4001 bytes | 106 lines | sha256 37bd1035118bafe7983f525b94d9189b59b74acd9104ce7ca1e8c81ef144c618
+INPUT            : tools/panelcn_mops/benchmarking/BV173_V1/input.tsv | 5652 bytes | 105 lines | sha256 4ec0986dad51de75fefc4d1de65fd80b09ddad67a75ec97b9983924c3d4ae7a8
+OFF-TARGET       : tools/panelcn_mops/benchmarking/BV173_V1/off_target.tsv | 0 bytes | 0 lines | sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+GT               : scoring_truth/BV173.truth.tsv | 21955 bytes | 539 lines | sha256 10428f5e070c35bcbb6e7549023a2eefa845259a8ed02a42e9d0b1489eff4afd
+BED              : truth/panels/V1.bed | 93257 bytes | 3128 lines | sha256 bd1f227407a1c634d5e4e3b02a9d205d81850d948e1cdab41059be9fe5f71866
+EXCLUDED CALLS   : 0
+OFF-TARGET CALLS : 0
+python scripts/cnv-benchmark/cnvbench/bedify.py --gt scoring_truth/BV173.truth.tsv --bed truth/panels/V1.bed --out-dir tools/panelcn_mops/benchmarking/BV173_V1/breakpoint/gt_bedified --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/evaluate.py --truth tools/panelcn_mops/benchmarking/BV173_V1/breakpoint/gt_bedified/bedified.tsv --input tools/panelcn_mops/benchmarking/BV173_V1/input.tsv --out-dir tools/panelcn_mops/benchmarking/BV173_V1/breakpoint/eval_breakpoint --tol 50 --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/diagnose.py --truth tools/panelcn_mops/benchmarking/BV173_V1/breakpoint/gt_bedified/bedified.tsv --input tools/panelcn_mops/benchmarking/BV173_V1/input.tsv --out tools/panelcn_mops/benchmarking/BV173_V1/breakpoint/eval_breakpoint/near_miss.tsv

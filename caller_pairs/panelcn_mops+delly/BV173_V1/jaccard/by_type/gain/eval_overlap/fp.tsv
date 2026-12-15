@@ -1,0 +1,11 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr11	118488594	118488796	gain	NA	BV173_V1_panelcn_mops+delly	no_overlap	0.000
+I00002	chr2	1676904	1677076	gain	NA	BV173_V1_panelcn_mops+delly	no_overlap	0.000
+I00003	chr2	1683619	1683753	gain	NA	BV173_V1_panelcn_mops+delly	no_overlap	0.000
+I00004	chr2	1744234	1744539	gain	NA	BV173_V1_panelcn_mops+delly	no_overlap	0.000
+I00005	chr8	91958965	91959225	gain	NA	BV173_V1_panelcn_mops+delly	low_overlap	0.002
+I00006	chr8	91970625	91970881	gain	NA	BV173_V1_panelcn_mops+delly	low_overlap	0.002
+I00007	chr8	91986090	91986337	gain	NA	BV173_V1_panelcn_mops+delly	low_overlap	0.002
+I00008	chr8	92075945	92076159	gain	NA	BV173_V1_panelcn_mops+delly	low_overlap	0.001
+I00010	chr8	116857234	116857487	gain	NA	BV173_V1_panelcn_mops+delly	low_overlap	0.009
+I00011	chr8	116866564	116866765	gain	NA	BV173_V1_panelcn_mops+delly	low_overlap	0.007

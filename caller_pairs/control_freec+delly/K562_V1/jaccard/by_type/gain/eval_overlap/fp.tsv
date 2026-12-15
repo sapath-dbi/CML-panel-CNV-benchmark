@@ -1,0 +1,14 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr1	64833205	114716204	gain	NA	K562_V1_control_freec+delly	no_overlap	0.000
+I00002	chr11	18285042	32387987	gain	NA	K562_V1_control_freec+delly	no_overlap	0.000
+I00003	chr11	118501608	118501884	gain	NA	K562_V1_control_freec+delly	no_overlap	0.000
+I00004	chr22	19730014	19931139	gain	NA	K562_V1_control_freec+delly	low_overlap	0.262
+I00005	chr22	19932337	22245537	gain	NA	K562_V1_control_freec+delly	low_overlap	0.277
+I00006	chr22	21922435	21922784	gain	NA	K562_V1_control_freec+delly	low_overlap	0.010
+I00007	chr22	23180186	23182073	gain	NA	K562_V1_control_freec+delly	low_overlap	0.017
+I00009	chr3	47016682	47126683	gain	NA	K562_V1_control_freec+delly	no_overlap	0.000
+I00010	chr4	186611293	186611552	gain	NA	K562_V1_control_freec+delly	no_overlap	0.000
+I00011	chr6	46997683	118932690	gain	NA	K562_V1_control_freec+delly	low_overlap	0.163
+I00013	chr6	134960346	135042150	gain	NA	K562_V1_control_freec+delly	low_overlap	0.370
+I00014	chr9	131120963	131121244	gain	NA	K562_V1_control_freec+delly	low_overlap	0.001
+I00015	chr9	131189999	131190556	gain	NA	K562_V1_control_freec+delly	low_overlap	0.001

@@ -1,0 +1,2 @@
+image	record
+target_panel_cnv_pipeline:latest	scripts/run/docker/images.tsv; scripts/run/docker/calling_pipeline_Dockerfile; scripts/run/docker/image_history_target_panel_cnv_pipeline.txt

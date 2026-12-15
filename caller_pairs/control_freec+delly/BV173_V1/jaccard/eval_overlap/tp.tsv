@@ -1,0 +1,5 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00011	chr7	50305924	50327772	loss	NA	BV173_V1_control_freec+delly	T00003(0.945)
+I00012	chr7	50345089	50370800	loss	NA	BV173_V1_control_freec+delly	T00004(1.000),raw:chr7:50344826-50372481(0.930)
+I00013	chr7	50345183	50370800	loss	NA	BV173_V1_control_freec+delly	T00004(0.996),raw:chr7:50344826-50372481(0.926)
+I00015	chr7	50372729	50395961	loss	NA	BV173_V1_control_freec+delly	T00005(0.922),raw:chr7:50372482-50395530(0.971)

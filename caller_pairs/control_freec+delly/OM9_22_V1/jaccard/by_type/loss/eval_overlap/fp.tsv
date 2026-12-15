@@ -1,0 +1,15 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr10	21534138	21586386	loss	NA	OM9_22_V1_control_freec+delly	no_overlap	0.000
+I00002	chr13	43922818	48381490	loss	NA	OM9_22_V1_control_freec+delly	low_overlap	0.427
+I00003	chr13	48452970	78603579	loss	NA	OM9_22_V1_control_freec+delly	low_overlap	0.005
+I00004	chr16	3850271	3880721	loss	NA	OM9_22_V1_control_freec+delly	no_overlap	0.000
+I00005	chr18	44680874	45068528	loss	NA	OM9_22_V1_control_freec+delly	no_overlap	0.000
+I00009	chr7	50395754	50395934	loss	NA	OM9_22_V1_control_freec+delly	low_overlap	0.019
+I00011	chr7	50395754	89650777	loss	NA	OM9_22_V1_control_freec+delly	low_overlap	0.001
+I00012	chr7	50395754	111475302	loss	NA	OM9_22_V1_control_freec+delly	low_overlap	0.001
+I00013	chr7	102250008	141349814	loss	NA	OM9_22_V1_control_freec+delly	no_overlap	0.000
+I00014	chr8	91957445	91959402	loss	NA	OM9_22_V1_control_freec+delly	no_overlap	0.000
+I00015	chr9	21950794	21968792	loss	NA	OM9_22_V1_control_freec+delly	low_overlap	0.415
+I00016	chr9	137040250	137040328	loss	NA	OM9_22_V1_control_freec+delly	no_overlap	0.000
+I00017	chrX	15790430	15804243	loss	NA	OM9_22_V1_control_freec+delly	no_overlap	0.000
+I00018	chrX	53377654	53394928	loss	NA	OM9_22_V1_control_freec+delly	no_overlap	0.000

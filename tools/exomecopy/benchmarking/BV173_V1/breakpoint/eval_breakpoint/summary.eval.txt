@@ -1,0 +1,22 @@
+truth (bedified)   : tools/exomecopy/benchmarking/BV173_V1/breakpoint/gt_bedified/bedified.tsv
+input (caller)     : tools/exomecopy/benchmarking/BV173_V1/input.tsv
+cnv types in scope : ['gain', 'loss']
+tolerance (bp, <)  : 50
+exon reportability : OFF
+--- counts ---
+truth events       : 23  (reportable; 0 collapsed as indistinguishable at this tolerance)
+input events       : 36  (out-of-scope: 0; record-only/non-exonic: 0)
+TP (input-side)    : 2
+FP (input-side)    : 34
+   duplicate       : 0
+   type_flip       : 0
+   boundary_or_type: 8
+   no_overlap      : 26
+FN (truth-side)    : 21
+truth matched      : 2/23
+--- metrics ---
+calls submitted    : 36  (scored: 36; dropped out-of-scope: 0; dropped non-exonic: 0)
+precision (gated)  : 0.0556
+precision (ALL)    : 0.0556   # TP / every submitted call; not gameable by relabelling or relocating noise
+recall             : 0.0870
+f1                 : 0.0678

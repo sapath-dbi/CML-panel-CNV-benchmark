@@ -1,0 +1,5 @@
+Cell line	Cellosaurus accession	Disease	Sex	Age at sampling	Derived from	Reference
+BV173	CVCL_0181	CML, blast crisis	Male	45 years	Peripheral blood	[@Pegoraro1983]
+K562	CVCL_0004	CML, blast crisis	Female	53 years	Pleural effusion	[@Lozzio1975]
+KCL22	CVCL_2091	CML, blast crisis	Female	32 years	Pleural effusion	[@Kubonishi1983]
+OM9;22	CVCL_A663	BCR::ABL1-positive B-cell ALL	Female	19 years	Bone marrow	[@Ohyashiki1993]

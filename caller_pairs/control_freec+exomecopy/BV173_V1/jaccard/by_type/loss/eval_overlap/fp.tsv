@@ -1,0 +1,8 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr19	1652267	1652630	loss	NA	BV173_V1_control_freec+exomecopy	no_overlap	0.000
+I00002	chr22	50697496	50697732	loss	NA	BV173_V1_control_freec+exomecopy	no_overlap	0.000
+I00004	chr7	50345089	50345191	loss	NA	BV173_V1_control_freec+exomecopy	low_overlap	0.004
+I00006	chr7	50372729	50373036	loss	NA	BV173_V1_control_freec+exomecopy	low_overlap	0.014
+I00009	chr8	9680693	9772459	loss	NA	BV173_V1_control_freec+exomecopy	low_overlap	0.405
+I00010	chr9	124257939	130480411	loss	NA	BV173_V1_control_freec+exomecopy	low_overlap	0.188
+I00011	chr9	130480419	130501289	loss	NA	BV173_V1_control_freec+exomecopy	low_overlap	0.031

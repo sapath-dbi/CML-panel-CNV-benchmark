@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00004	chr1	207889195	214378149	gain	NA	BV173_V1_control_freec	raw:chr1:211271806-218009152(0.307)
+I00005	chr1	214383282	214551270	gain	NA	BV173_V1_control_freec	T00002(0.829)
+I00018	chr22	17822000	22245537	gain	NA	BV173_V1_control_freec	raw:chr22:18890035-21111753(0.502)

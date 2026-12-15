@@ -1,0 +1,8 @@
+libraries	panel V1: BV173_V1, K562_V1, KCL22_V1, OM9_22_V1
+scripts	script_BV173_V1.sh, script_K562_V1.sh, script_KCL22_V1.sh, script_OM9_22_V1.sh
+V1_decon	mkdir -p "$OUT/decon/plot"
+V1_decon	run -w /out/decon "$DECON" bash -c "export PATH=/opt/conda/envs/decon/bin:\$PATH; set -euo pipefail
+V1_decon	R --version | head -1
+V1_decon	Rscript $SCR/decon_step1.R --bams $B --bed $BED --fasta $REF --out /out/decon/output
+V1_decon	Rscript $SCR/decon_step2.R --RData /out/decon/output.RData --out /out/decon/decon --plot None --plotFolder /out/decon/plot"
+scoring	scripts/score.py: Jaccard overlap of at least 0.5 with WGS truth events clipped to the capture targets; gains and losses; calls outside chr1-22, X and Y excluded

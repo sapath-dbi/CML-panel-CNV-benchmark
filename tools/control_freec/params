@@ -1,0 +1,50 @@
+libraries	each library alone; panel V1: BV173_V1, K562_V1, KCL22_V1, OM9_22_V1
+scripts	script_V1.sh
+V1_freec	mkdir -p "$OUT/control_freec"
+V1_freec	run -w /out/control_freec "$PIPE" bash -c "$INIT
+V1_freec	mkdir -p chr results
+V1_freec	: > chrlen.bed
+V1_freec	n=0
+V1_freec	for c in \$(awk '{print \$1}' $BED | sort | uniq); do
+V1_freec	n=\$((n+1))
+V1_freec	len=\$(awk -v chr=\$c '\$1==chr {print \$2}' $REF.fai)
+V1_freec	printf '%s\t%s\t%s\n' \$n \$c \$len >> chrlen.bed
+V1_freec	samtools faidx $REF \$c > chr/\$c.fasta
+V1_freec	done
+V1_freec	for pair in BV173_DNA:XY K562_DNA:XX KCL22_DNA:XX OM9_22_DNA:XX; do
+V1_freec	lib=\${pair%%:*}; sex=\${pair##*:}
+V1_freec	bam=\$(ls $B/\$lib*.bam)
+V1_freec	p=\$(basename \$bam .bam)
+V1_freec	mkdir -p results/\$p
+V1_freec	cat > \$p.config <<EOF
+V1_freec	[general]
+V1_freec	chrLenFile = /out/control_freec/chrlen.bed
+V1_freec	BedGraphOutput = TRUE
+V1_freec	degree = 4
+V1_freec	forceGCcontentNormalization = 1
+V1_freec	intercept = 1
+V1_freec	minCNAlength = 3
+V1_freec	maxThreads = 8
+V1_freec	noisyData = TRUE
+V1_freec	outputDir = /out/control_freec/results/\$p
+V1_freec	ploidy = 2,3,4
+V1_freec	printNA = FALSE
+V1_freec	readCountThreshold = 100
+V1_freec	sex = \$sex
+V1_freec	window = 0
+V1_freec	breakPointThreshold = 0.8
+V1_freec	chrFiles = /out/control_freec/chr
+V1_freec	[sample]
+V1_freec	mateFile = \$bam
+V1_freec	inputFormat = BAM
+V1_freec	mateOrientation = FR
+V1_freec	[BAF]
+V1_freec	makePileup = $SNP
+V1_freec	SNPfile = $SNP
+V1_freec	fastaFile = $REF
+V1_freec	[target]
+V1_freec	captureRegions = $BED
+V1_freec	EOF
+V1_freec	freec -conf \$p.config
+V1_freec	done"
+scoring	scripts/score.py: Jaccard overlap of at least 0.5 with WGS truth events clipped to the capture targets; gains and losses; calls outside chr1-22, X and Y excluded

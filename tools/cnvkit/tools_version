@@ -1,0 +1,3 @@
+tool	CNVkit
+version	CNVkit 0.9.10
+image	docker/image.tsv

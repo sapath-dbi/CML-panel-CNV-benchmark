@@ -1,0 +1,29 @@
+Resource	Source	Identifier
+BWA-MEM	[@Li2009,@Li2013]	v0.7.17 (alignment of the panel data); v0.7.19 (in silico evaluation); https://github.com/lh3/bwa
+samtools	[@Danecek2021]	v1.13 (sorting of alignments); v1.21 (calling pipeline image and in silico evaluation); https://www.htslib.org
+DRAGEN (WGS copy-number calling)	[@Behera2025]	v4.2.7
+Bionano VIA (SNP array events)	Bionano Genomics	v7.0
+CNVkit	[@Talevich2016]	v0.9.10; https://github.com/etal/cnvkit
+Control-FREEC	[@Boeva2012]	v11.6; https://github.com/BoevaLab/FREEC
+DECoN	[@Fowler2016]	commit ef53953; with ExomeDepth v1.1.15; two lines of makeCNVcalls.R adapted; https://github.com/RahmanTeam/DECoN
+ExomeDepth	[@Plagnol2012]	v1.1.16; https://CRAN.R-project.org/package=ExomeDepth
+panelcn.MOPS	[@Povysil2017]	v1.24.0 (cn.mops v1.48.0); https://bioconductor.org/packages/panelcn.mops
+exomeCopy	[@Love2011]	v1.36.0; https://bioconductor.org/packages/exomeCopy
+ClinCNV	[@Demidov2019]	v1.20.0 (commit 27cb0ddc); https://github.com/imgag/ClinCNV
+SavvyCNV	[@Laver2022]	SavvySuite commit 2a159280; https://github.com/rdemolgen/SavvySuite
+CODEX2	[@Jiang2018]	v1.3.0 (commit 6fb70da9); targeted-sequencing workflow (segment_targeted.R); https://github.com/yuchaojiang/CODEX2
+CNV-Z	[@Adolfsson2023]	commit 19b69bc; https://github.com/eol017/CNV-Z; run with Julia v1.9.3
+Manta	[@Chen2016]	v1.6.0; exome mode with call regions; https://github.com/Illumina/manta
+DELLY	[@Rausch2012]	v1.2.6 (commit e6246db); hg38 exclusion list; https://github.com/dellytools/delly
+bcftools (with DELLY and in the in silico evaluation)	[@Danecek2021]	v1.21; https://github.com/samtools/bcftools
+ClearCNV (considered; not included)	[@May2022]	v0.306; https://github.com/bihealth/clear-cnv
+OFF-PEAK (considered; not included)	[@Quinodoz2024]	commit 5c2b105; https://github.com/mquinodo/OFF-PEAK
+Bamgineer	[@Samadian2018]	commit 5cb12db; https://github.com/pughlab/bamgineer
+sra-tools	NCBI	v3.2.1 (in silico evaluation); https://github.com/ncbi/sra-tools
+WhatsHap	WhatsHap developers	v2.8 (in silico evaluation); https://github.com/whatshap/whatshap
+R	R Core Team	v4.1.3 (DECoN); v4.2.3 (calling pipeline image); v4.3.3 (ExomeDepth, panelcn.MOPS, exomeCopy, CODEX2); https://www.r-project.org
+Julia; CSV.jl; DataFrames.jl; Glob.jl (CNV-Z)	The Julia Project	v1.9.3; v0.10.15; v1.7.0; v1.3.1; https://julialang.org
+Python	Python Software Foundation	v3.13.13 (scoring, figures and tables); https://www.python.org
+matplotlib; numpy; openpyxl; python-docx	PyPI	v3.11.1; v2.5.1; v3.1.5; v1.2.0
+cnv-benchmark	This paper	v1.1.1; https://github.com/sapath-dbi/CML-panel-CNV-benchmark (folder scripts/cnv-benchmark)
+Ensembl REST API (GRCh37 to GRCh38 assembly mapping)	Ensembl	https://rest.ensembl.org (release 116, accessed 27 November 2026)

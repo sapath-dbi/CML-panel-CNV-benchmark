@@ -1,0 +1,17 @@
+input gt           : scoring_truth/OM9_22.truth.tsv
+input bed          : truth/panels/V1.bed
+bed normalized     : 3128 raw -> 3128 unified (overlap 0, book-ended 0)
+normalized bed out : tools/codex2/benchmarking/OM9_22_V1/breakpoint/gt_bedified/normalized_capture.bed
+cnv types kept     : ['gain', 'loss']
+exon reportability : OFF
+output dir         : tools/codex2/benchmarking/OM9_22_V1/breakpoint/gt_bedified
+gt events (raw)    : 506
+  type-excluded    : 0
+  entering bedify  : 506
+kept (bedified)    : 13  (reportable truth used by ALL metrics)
+  start snapped    : 13
+  end   snapped    : 12
+dropped out-of-cov : 189  (incl. chr-not-in-bed: 0)
+dropped intronic   : 304  (snapped into a capture gap)
+dropped non-exonic : 0  (in capture, off every canonical exon)
+collapsed duplicate: 0  (distinct truth events snapped onto identical coords; collapsed so the recall denominator counts events, not rows)

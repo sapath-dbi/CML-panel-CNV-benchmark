@@ -1,0 +1,10 @@
+libraries	panel V1: BV173_V1, K562_V1, KCL22_V1, OM9_22_V1
+scripts	script_V1.sh
+V1_BED	$ROOT/honours_cell_line/data/cell_line_data/batch1_V1/bed/V1.bed
+V1_REF	$ROOT/ref/GRCh38_masked_v2_decoy_gene.fasta
+V1_COHORT	"BV173_V1 K562_V1 KCL22_V1 OM9_22_V1"
+V1_TARGETS	"BV173_V1 K562_V1 KCL22_V1 OM9_22_V1"
+V1_IMG	savvycnv:1.0
+V1_command	$DOCKER --name cml_extra_${PANEL}_${TOOL} -w "$W" "$IMG" java -XX:ParallelGCThreads=2 -XX:ConcGCThreads=2 -Xmx7g SavvyCNV -d 400 -headers $BINS > "$W/attempt1_default.tsv" 2> "$W/attempt1_default.log"
+V1_command	$DOCKER --name cml_extra_${PANEL}_${TOOL} -w "$W" "$IMG" java -XX:ParallelGCThreads=2 -XX:ConcGCThreads=2 -Xmx7g SavvyCNV -d 400 -sv $SV -headers $BINS > "$W/cnv_list.tsv" 2> "$W/savvy.log"
+scoring	scripts/score.py: Jaccard overlap of at least 0.5 with WGS truth events clipped to the capture targets; gains and losses; calls outside chr1-22, X and Y excluded

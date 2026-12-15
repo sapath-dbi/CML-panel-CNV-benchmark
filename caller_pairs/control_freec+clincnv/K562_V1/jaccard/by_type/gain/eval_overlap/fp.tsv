@@ -1,0 +1,6 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr1	114704438	114716204	gain	NA	K562_V1_control_freec+clincnv	no_overlap	0.000
+I00003	chr22	19932337	22245537	gain	NA	K562_V1_control_freec+clincnv	low_overlap	0.277
+I00005	chr3	47016682	47126683	gain	NA	K562_V1_control_freec+clincnv	no_overlap	0.000
+I00006	chr7	102205069	148847335	gain	NA	K562_V1_control_freec+clincnv	low_overlap	0.009
+I00007	chr9	130854039	130878611	gain	NA	K562_V1_control_freec+clincnv	low_overlap	0.061

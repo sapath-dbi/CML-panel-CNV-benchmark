@@ -1,0 +1,5 @@
+#iid	chr	start	end	cnv	cn	id	reason
+I00001	chr8	132866935	133134938	loss	NA	K562_V1_decon	no_overlap
+I00003	chr9	129849790	129881846	gain	NA	K562_V1_decon	boundary_or_type
+I00005	chr22	19875492	21952884	gain	NA	K562_V1_decon	boundary_or_type
+I00006	chr22	23180186	23290933	gain	NA	K562_V1_decon	boundary_or_type

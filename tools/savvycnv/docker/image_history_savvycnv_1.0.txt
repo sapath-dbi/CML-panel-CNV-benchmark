@@ -1,0 +1,55 @@
+CMD ["bash"]
+ENTRYPOINT []
+WORKDIR /work
+ENV CLASSPATH=/opt/SavvySuite.jar:/gatk/gatk-package-4.5.0.0-local.jar
+RUN /bin/sh -c cd /opt/SavvySuite && javac -cp "$GATK_JAR" *.java &&     jar cf /opt/SavvySuite.jar -C /opt/SavvySuite . # buildkit
+ENV GATK_JAR=/gatk/gatk-package-4.5.0.0-local.jar
+RUN /bin/sh -c git clone --depth 1 https://github.com/rdemolgen/SavvySuite.git # buildkit
+WORKDIR /opt
+RUN /bin/sh -c apt-get update && apt-get install -y --no-install-recommends git  && rm -rf /var/lib/apt/lists/* # buildkit
+ENV DEBIAN_FRONTEND=noninteractive
+USER root
+/bin/sh -c #(nop)  ENV PATH=/gatk:/opt/miniconda/envs/gatk/bin:/opt/miniconda/bin:/opt/miniconda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+/bin/sh -c #(nop)  CMD ["bash" "--init-file" "/gatk/gatkenv.rc"]
+/bin/sh -c conda env create -n gatk -f /gatk/gatkcondaenv.yml &&     echo "source activate gatk" >> /gatk/gatkenv.rc &&     echo "source /gatk/gatk-completion.sh" >> /gatk/gatkenv.rc &&     conda clean -afy &&     rm -rf /root/.cache/pip
+/bin/sh -c #(nop)  ENV PATH=/opt/miniconda/envs/gatk/bin:/opt/miniconda/bin:/opt/miniconda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+/bin/sh -c #(nop) WORKDIR /gatk
+/bin/sh -c #(nop)  ENV CLASSPATH=/gatk/gatk.jar:
+/bin/sh -c cp -r gatk.jar /gatk
+/bin/sh -c cp -r /root/run_unit_tests.sh /gatk
+/bin/sh -c #(nop) WORKDIR /root
+/bin/sh -c echo "source activate gatk" > /root/run_unit_tests.sh &&     echo "export GATK_DOCKER_CONTAINER=true" >> /root/run_unit_tests.sh &&     echo "export TEST_JAR=\$( find /jars -name \"gatk*test.jar\" )" >> /root/run_unit_tests.sh &&     echo "export TEST_DEPENDENCY_JAR=\$( find /jars -name \"gatk*testDependencies.jar\" )" >> /root/run_unit_tests.sh &&     echo "export GATK_JAR=$( find /gatk -name "gatk*local.jar" )" >> /root/run_unit_tests.sh &&     echo "export GATK_LAUNCH_SCRIPT=/gatk/gatk" >> /root/run_unit_tests.sh &&     echo "mkdir /gatk/srcdir" >> /root/run_unit_tests.sh &&     echo "cp -rp /gatkCloneMountPoint/src/main/java/* /gatk/srcdir" >> /root/run_unit_tests.sh &&     echo "export SOURCE_DIR=/gatk/srcdir" >> /root/run_unit_tests.sh &&     echo "export GRADLE_OPTS=\"-Xmx1024m -Dorg.gradle.daemon=false --add-opens java.prefs/java.util.prefs=ALL-UNNAMED\"" >> /root/run_unit_tests.sh &&     echo "export CP_DIR=/gatk/testClasses" >> /root/run_unit_tests.sh &&     echo "ln -s /gatkCloneMountPoint/src/ /gatkCloneMountPoint/scripts/docker/src" >> /root/run_unit_tests.sh &&     echo "ln -s /gatkCloneMountPoint/build/ /gatkCloneMountPoint/scripts/docker/build" >> /root/run_unit_tests.sh &&     echo "cd /gatk/ && /gatkCloneMountPoint/gradlew -Dfile.encoding=UTF-8 -b /gatkCloneMountPoint/dockertest.gradle testOnPackagedReleaseJar jacocoTestReportOnPackagedReleaseJar -a -p /gatkCloneMountPoint" >> /root/run_unit_tests.sh
+/bin/sh -c #(nop)  ENV CI=true
+/bin/sh -c #(nop) WORKDIR /gatk
+/bin/sh -c mkdir .gradle
+/bin/sh -c mkdir /jars
+/bin/sh -c mkdir /gatkCloneMountPoint
+/bin/sh -c java -jar gatk.jar -h
+/bin/sh -c #(nop) WORKDIR /root
+/bin/sh -c ln -s $( find /gatk -name "gatk*spark.jar" ) gatk-spark.jar
+/bin/sh -c ln -s $( find /gatk -name "gatk*local.jar" ) /root/gatk.jar
+/bin/sh -c ln -s $( find /gatk -name "gatk*local.jar" ) gatk.jar
+/bin/sh -c #(nop) COPY dir:09a895dc0a04195a24fd3ee2985b37acc9fc9e639e456ab58578a375cf71fd2f in . 
+/bin/sh -c chmod -R a+rw /gatk
+/bin/sh -c #(nop) WORKDIR /gatk
+/bin/sh -c rm /etc/apt/sources.list.d/google-cloud-sdk.list &&     apt update &&     apt-key list &&     apt-get -y clean  &&     apt-get -y autoclean  &&     apt-get -y autoremove &&     rm -rf /var/lib/apt/lists/*
+/bin/sh -c mkdir $DOWNLOAD_DIR &&     wget -nv -O $DOWNLOAD_DIR/miniconda.sh $CONDA_URL &&     test "$(sha256sum $DOWNLOAD_DIR/miniconda.sh | awk -v FS=' ' -v ORS='' '{print $1}')" = "$CONDA_SHA256" &&     bash $DOWNLOAD_DIR/miniconda.sh -p $CONDA_PATH -b &&     rm $DOWNLOAD_DIR/miniconda.sh &&     conda clean -afy &&     conda config --set auto_update_conda false &&     conda config --set solver libmamba &&     rm -rf /root/.cache/pip
+/bin/sh -c #(nop)  ENV PATH=/opt/miniconda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+/bin/sh -c #(nop)  ENV CONDA_PATH=/opt/miniconda
+/bin/sh -c #(nop)  ENV CONDA_SHA256=c7a34df472feb69805b64df6e8db58363c5ccab41cd3b40b07e3e6dfb924359a
+/bin/sh -c #(nop)  ENV CONDA_URL=https://repo.anaconda.com/miniconda/Miniconda3-py310_23.10.0-1-Linux-x86_64.sh
+/bin/sh -c #(nop)  ENV DOWNLOAD_DIR=/downloads
+/bin/sh -c #(nop)  ENV JAVA_LIBRARY_PATH=/usr/lib/jni
+/bin/sh -c #(nop)  CMD ["bash"]
+/bin/sh -c #(nop) WORKDIR /root
+/bin/sh -c #(nop)  ENV HOME=/root
+/bin/sh -c echo "deb [signed-by=/usr/share/keyrings/cloud.google.gpg] http://packages.cloud.google.com/apt cloud-sdk main"     | tee -a /etc/apt/sources.list.d/google-cloud-sdk.list && curl https://packages.cloud.google.com/apt/doc/apt-key.gpg     | apt-key --keyring /usr/share/keyrings/cloud.google.gpg  add - &&     apt update -y &&     apt install -y --no-install-recommends google-cloud-cli &&     apt -y clean  &&     apt -y autoclean  &&     apt -y autoremove &&     rm -rf /var/lib/apt/lists/* &&     rm -rf /usr/lib/google-cloud-sdk/bin/anthoscli /usr/lib/google-cloud-sdk/platform/anthoscli_licenses /usr/lib/google-cloud-sdk/platform/bundledpythonunix &&     find / -wholename "*__pycache__/*.pyc" -exec rm {} +
+/bin/sh -c java -version
+/bin/sh -c apt update &&     apt full-upgrade -y &&     apt install -y --no-install-recommends     python3     python3-pip     wget     curl     bc     unzip     bzip2     less     bedtools     samtools     bcftools     tabix     jq     git     gpg-agent     build-essential     openjdk-17-jdk     vim     software-properties-common &&     apt -y clean  &&     apt -y autoclean  &&     apt -y autoremove &&     rm -rf /var/lib/apt/lists/*
+/bin/sh -c #(nop)  ENV DEBIAN_FRONTEND=noninteractive
+/bin/sh -c #(nop)  CMD ["/bin/bash"]
+/bin/sh -c #(nop) ADD file:36d444e2cede3abe58191dcf28890b874c0908f5259bf7e8855338555701c4c5 in / 
+/bin/sh -c #(nop)  LABEL org.opencontainers.image.version=22.04
+/bin/sh -c #(nop)  LABEL org.opencontainers.image.ref.name=ubuntu
+/bin/sh -c #(nop)  ARG LAUNCHPAD_BUILD_ARCH
+/bin/sh -c #(nop)  ARG RELEASE

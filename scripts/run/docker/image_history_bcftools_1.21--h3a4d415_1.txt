@@ -1,0 +1,6 @@
+/bin/sh
+/bin/sh
+/bin/sh -c #(nop) CMD [ "bash" ]
+/bin/sh -c #(nop) ENTRYPOINT [ "/usr/local/env-execute" ]
+/bin/sh -c #(nop) ENV LANG=C.UTF-8
+/bin/sh -c #(nop) COPY dir:3a8b1cd372b63dbf4c1918fe1f3ae3130b224507d67a15c9e2ee90babfe4d25d in / 

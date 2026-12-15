@@ -1,0 +1,3 @@
+cell_line,wgs_and_array,wgs_only,array_only,detected_by_wgs,detected_by_array,truth_events
+OM9;22,11,2,0,13,11,13
+BV173,23,0,0,23,23,23

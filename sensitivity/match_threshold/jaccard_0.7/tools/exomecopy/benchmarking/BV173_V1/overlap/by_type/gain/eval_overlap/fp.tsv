@@ -1,0 +1,17 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr2	1631971	1634135	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00002	chr2	25228800	25228904	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00003	chr2	208255033	208255148	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00004	chr4	1899311	1899436	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00005	chr6	118911054	118935069	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00006	chr7	102248614	102249267	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00008	chr9	5021930	20414263	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00009	chr9	21967776	21967876	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00010	chr9	36833248	36840253	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00011	chr12	92144039	92144246	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00012	chr13	48303750	48482019	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00013	chr17	7668382	16186702	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00014	chr17	16194440	16218190	gain	NA	BV173_V1_exomecopy	low_overlap	0.120
+I00015	chr22	23315623	23317958	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00016	chr22	50720156	50720963	gain	NA	BV173_V1_exomecopy	no_overlap	0.000
+I00017	chr22	50730803	50731136	gain	NA	BV173_V1_exomecopy	no_overlap	0.000

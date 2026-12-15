@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	reason
+I00001	chr7	50304649	50373343	loss	NA	BV173_V1_decon	boundary_or_type
+I00004	chr17	7668382	7677469	gain	NA	BV173_V1_decon	no_overlap
+I00005	chr17	16029180	16218190	gain	NA	BV173_V1_decon	boundary_or_type

@@ -1,0 +1,22 @@
+truth (bedified)   : tools/delly/benchmarking/K562_V1/breakpoint/gt_bedified/bedified.tsv
+input (caller)     : tools/delly/benchmarking/K562_V1/input.tsv
+cnv types in scope : ['gain', 'loss']
+tolerance (bp, <)  : 50
+exon reportability : OFF
+--- counts ---
+truth events       : 21  (reportable; 0 collapsed as indistinguishable at this tolerance)
+input events       : 66  (out-of-scope: 0; record-only/non-exonic: 0)
+TP (input-side)    : 0
+FP (input-side)    : 66
+   duplicate       : 0
+   type_flip       : 0
+   boundary_or_type: 20
+   no_overlap      : 46
+FN (truth-side)    : 21
+truth matched      : 0/21
+--- metrics ---
+calls submitted    : 66  (scored: 66; dropped out-of-scope: 0; dropped non-exonic: 0)
+precision (gated)  : 0.0000
+precision (ALL)    : 0.0000   # TP / every submitted call; not gameable by relabelling or relocating noise
+recall             : 0.0000
+f1                 : 0.0000

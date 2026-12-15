@@ -1,0 +1,36 @@
+FROM continuumio/miniconda3
+
+WORKDIR /workspace
+
+RUN conda config --add channels defaults && \
+    conda config --add channels bioconda && \
+    conda config --add channels conda-forge
+
+RUN conda create -n py37_env python=3.7 --override-channels -c conda-forge -c defaults
+
+RUN conda run -n py37_env conda install -y pomegranate pandas=1.0.5 cnvkit bedtools samtools
+
+RUN apt-get update && apt-get install -y build-essential wget
+RUN conda install -y -c conda-forge r-base
+RUN wget https://github.com/BoevaLab/FREEC/archive/refs/tags/v11.6.tar.gz && \
+    tar -zxvf v11.6.tar.gz && \
+    cd FREEC-11.6/src && \
+    make
+RUN wget https://cloud.inf.ethz.ch/s/idTaGpZdnS9To5c/download/dbSNP151.hg38-commonSNP_minFreq5Perc_with_CHR.vcf.gz
+RUN echo 'export PATH=/workspace/FREEC-11.6/src:$PATH' >> ~/.bashrc
+ENV PATH="/opt/conda/envs/py37_env/bin:/workspace/FREEC-11.6/src:$PATH"
+RUN mkdir -p $CONDA_PREFIX/lib/R/etc/ && \
+    echo 'options(repos = c(CRAN="https://cloud.r-project.org/"))' >> $CONDA_PREFIX/lib/R/etc/Rprofile.site
+RUN R -e "install.packages('BiocManager', repos='https://cloud.r-project.org/')"
+RUN R -e "BiocManager::install(version = '3.16', ask=FALSE)"
+RUN R -e "install.packages(c('R.utils', 'optparse', 'data.table'), repos='https://cloud.r-project.org/')"
+
+RUN R -e "BiocManager::install(c('panelcn.mops', 'CNVPanelizer', 'ExomeDepth'), ask=FALSE)"
+
+RUN apt-get update && apt-get install -y wget ca-certificates && \
+    wget -q https://julialang-s3.julialang.org/bin/linux/x64/1.9/julia-1.9.3-linux-x86_64.tar.gz && \
+    tar -xzf julia-1.9.3-linux-x86_64.tar.gz -C /usr/local/ && \
+    ln -s /usr/local/julia-1.9.3/bin/julia /usr/local/bin/julia && \
+    rm julia-1.9.3-linux-x86_64.tar.gz
+CMD ["/bin/bash"]
+	

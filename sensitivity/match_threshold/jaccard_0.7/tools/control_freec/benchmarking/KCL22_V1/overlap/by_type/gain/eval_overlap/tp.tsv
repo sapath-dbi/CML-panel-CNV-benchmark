@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00023	chr8	92014740	116866765	gain	NA	KCL22_V1_control_freec	raw:chr8:95597691-114621410(0.765)
+I00024	chr8	116874184	127741132	gain	NA	KCL22_V1_control_freec	raw:chr8:115539671-126179578(0.763)
+I00028	chr9	137877767	138124655	gain	NA	KCL22_V1_control_freec	T00017(0.812)

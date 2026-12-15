@@ -1,0 +1,26 @@
+truth (bedified)   : tools/cnvkit/benchmarking/K562_V1/jaccard/gt_bedified/bedified.tsv
+input (caller)     : tools/cnvkit/benchmarking/K562_V1/input.tsv
+cnv types in scope : ['loss']
+min overlap (>=)   : 0.500
+exon reportability : OFF
+--- counts ---
+truth events       : 3  (reportable; 0 collapsed as indistinguishable at this threshold)
+input events       : 80  (out-of-scope: 83; record-only/non-exonic: 0)
+TP (input-side)    : 2
+FP (input-side)    : 78
+   duplicate       : 0
+   type_flip       : 0
+   low_overlap     : 3
+   no_overlap      : 75
+FN (truth-side)    : 1
+truth matched      : 2/3
+match rule         : bedified-or-raw, row-counted
+raw truth          : scoring_truth/K562.truth.tsv  (3 events in scope)
+TP via raw truth only          : 1
+truth found via raw truth only : 1
+--- metrics ---
+calls submitted    : 163  (scored: 80; dropped out-of-scope: 83; dropped non-exonic: 0)
+precision (gated)  : 0.0250
+precision (ALL)    : 0.0123   # TP / every submitted call; not gameable by relabelling or relocating noise
+recall             : 0.6667
+f1                 : 0.0482

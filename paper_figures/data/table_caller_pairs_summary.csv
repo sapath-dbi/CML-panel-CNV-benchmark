@@ -1,0 +1,22 @@
+Type,Quantity,Value
+gains and losses,Highest F1 of a single caller,0.2321
+gains and losses,Pairs of callers,66
+gains and losses,Pairs without calls,21
+gains and losses,Pairs with an F1 above both callers alone,9
+gains and losses,Pairs with an F1 above the best single caller,1
+gains and losses,Highest F1 of a pair,0.2346
+gains and losses,Pair with the highest F1,Control-FREEC + exomeCopy
+gains,Highest F1 of a single caller,0.1548
+gains,Pairs of callers,66
+gains,Pairs without calls,38
+gains,Pairs with an F1 above both callers alone,7
+gains,Pairs with an F1 above the best single caller,2
+gains,Highest F1 of a pair,0.2085
+gains,Pair with the highest F1,CNVkit + Control-FREEC
+losses,Highest F1 of a single caller,0.4390
+losses,Pairs of callers,66
+losses,Pairs without calls,21
+losses,Pairs with an F1 above both callers alone,12
+losses,Pairs with an F1 above the best single caller,2
+losses,Highest F1 of a pair,0.4762
+losses,Pair with the highest F1,DECoN + exomeCopy

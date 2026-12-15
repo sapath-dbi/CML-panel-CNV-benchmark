@@ -1,0 +1,3 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00001	chr13	48452970	48482019	loss	NA	OM9_22_V1_control_freec+exomedepth	T00012(1.000)
+I00002	chr7	50345089	50394158	loss	NA	OM9_22_V1_control_freec+exomedepth	T00002(1.000),raw:chr7:50344826-50395530(0.968)

@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids
+I00001	chr1	207880940	207911431	gain	NA	BV173_V1_codex2	T00001
+I00007	chr8	41929446	42052008	gain	NA	BV173_V1_codex2	T00007
+I00018	chr22	17787620	18024569	gain	NA	BV173_V1_codex2	T00019

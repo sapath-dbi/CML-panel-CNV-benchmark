@@ -1,0 +1,26 @@
+truth (bedified)   : tools/panelcn_mops/benchmarking/BV173_V1/jaccard/gt_bedified/bedified.tsv
+input (caller)     : tools/panelcn_mops/benchmarking/BV173_V1/input.tsv
+cnv types in scope : ['gain', 'loss']
+min overlap (>=)   : 0.700
+exon reportability : OFF
+--- counts ---
+truth events       : 23  (reportable; 0 collapsed as indistinguishable at this threshold)
+input events       : 105  (out-of-scope: 0; record-only/non-exonic: 0)
+TP (input-side)    : 4
+FP (input-side)    : 101
+   duplicate       : 0
+   type_flip       : 2
+   low_overlap     : 22
+   no_overlap      : 77
+FN (truth-side)    : 19
+truth matched      : 4/23
+match rule         : bedified-or-raw, row-counted
+raw truth          : scoring_truth/BV173.truth.tsv  (23 events in scope)
+TP via raw truth only          : 0
+truth found via raw truth only : 0
+--- metrics ---
+calls submitted    : 105  (scored: 105; dropped out-of-scope: 0; dropped non-exonic: 0)
+precision (gated)  : 0.0381
+precision (ALL)    : 0.0381   # TP / every submitted call; not gameable by relabelling or relocating noise
+recall             : 0.1739
+f1                 : 0.0625

@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00027	chr8	107092065	127735621	gain	NA	KCL22_V1_delly	raw:chr8:115539671-126179578(0.515)

@@ -1,0 +1,76 @@
+{
+ "tables": [
+  {
+   "file": "table_truth.csv",
+   "title": "Table 1. Copy number events within the capture regions of the panel, detected by WGS in the four cell lines and by SNP array in BV173 and OM9;22.",
+   "note": "Numbers of gains and losses by platform and cell line. The length classes refer to the events as reported by each platform. The truth set was derived from WGS.\n*At its higher resolution, WGS detected small events within large ones, so that one large SNP array event can correspond to several shorter truth events; the {array_events} SNP array events supported {array_truth} of the {truth_events} truth events in BV173 and OM9;22 (Figure 1A and Figure S3).",
+   "abbreviations": "SNP, single nucleotide polymorphism; WGS, whole-genome sequencing."
+  },
+  {
+   "file": "table_calls.csv",
+   "title": "Table 2. Number of events each caller reported from the targeted panel sequencing data of each cell line.",
+   "note": "Callers are grouped into reference control-free read-depth callers, reference control-dependent read-depth callers and structural variant callers. Total, number of events over the four cell lines.",
+   "abbreviations": ""
+  },
+  {
+   "file": "table_goi_detection.csv",
+   "title": "Table 3. Detection of the truth events at *IKZF1*, *CDKN2A/B*, *BTG1* and *RB1* by each caller.",
+   "note": "Each row is one truth event, with the GRCh38 coordinates, copy number and size reported by WGS. Targets, number of capture targets the event spans after trimming to the capture regions. A check mark indicates that the caller detected the event. Callers are grouped as in Table 2. Pair, the pair of callers with the highest overall F1, scored on the regions reported by both callers. KCL22 has no truth event at these genes.",
+   "abbreviations": ""
+  }
+ ],
+ "figures": [
+  {
+   "file": "figure_array_wgs_loci.png",
+   "caption": "Figure 1. SNP array and WGS events of OM9;22 and BV173 within the capture regions. (A) Number of truth events detected by both platforms or by WGS only. Circle and overlap areas are proportional to the numbers of events within each cell line. (B) Events at genes of interest. Each plot shows one gene whose capture targets overlap an event of either platform, on its own horizontal scale. Thick bars show events trimmed to the capture targets and thin bars the events as reported, with arrowheads where they extend beyond the window. Array events reported as mosaic are coloured as copy number 1. Genes row: the MANE Select transcript from Ensembl release 116, with exons as boxes. Targets row: capture targets of the panel.",
+   "paragraph_starts": [],
+   "remove": "",
+   "abbreviations": "CN, copy number; WGS, whole-genome sequencing."
+  },
+  {
+   "file": "figure_overall_performance.png",
+   "caption": "Figure 2. Overall performance of the CNV callers against the truth set, gains and losses combined. Colours mark the caller groups: magenta, reference control-free read-depth callers; purple, reference control-dependent read-depth callers; dark red, structural variant callers. (A) Overall precision versus overall recall of each caller, calculated from the true positives, false negatives and false positives summed over the four cell lines. Dashed lines indicate the F1 that corresponds to a given precision and recall. CODEX2 and CNV-Z reported no events and are not shown. (B) F1 of each caller in each cell line (left) and its recall, precision and F1 over the four cell lines (Overall, right), with callers ordered by overall F1. Cells are shaded by F1 on a scale from 0 to 0.5, and bar lengths share one scale. The strip beside the caller names marks the caller group. n, number of truth events; NA, precision not defined because the caller reported no events. (C) Spider plot of the overall performance of each caller. Each axis is one caller, with precision shown in blue, recall in orange and F1 in green on a scale from 0 to 1; higher values indicate better performance.",
+   "paragraph_starts": [],
+   "remove": "",
+   "abbreviations": "CNV, copy-number variant; WGS, whole-genome sequencing."
+  },
+  {
+   "file": "figure_events.png",
+   "caption": "Figure 3. Events detected by each caller and the WGS and SNP array events across the capture regions of each cell line. Each panel shows one cell line. The framed rows at the top are the WGS events and, for BV173 and OM9;22, the SNP array events, both before trimming. The remaining rows are the events of the 12 callers as scored. Capture regions are shown in genome order with equal width, so the horizontal axis is not to genomic scale; vertical lines separate chromosomes, which are numbered below each panel. A region is coloured when an event of that row overlaps it by at least one base: purple, loss; orange, gain; grey, a gain and a loss both overlap the region. Rows without colour have no events in the capture regions. Colour indicates the presence of an event, not a match to a truth event.",
+   "paragraph_starts": [
+    "Capture regions are shown in genome order",
+    "A region is coloured when"
+   ],
+   "remove": "",
+   "abbreviations": "WGS, whole-genome sequencing."
+  },
+  {
+   "file": "figure_performance_by_type.png",
+   "caption": "Figure 4. Performance of the CNV callers against the truth set for (A) gains and (B) losses. Each symbol shows the overall precision and recall of one caller, calculated from the true positives, false negatives and false positives summed over the four cell lines. Dashed lines indicate the F1 that corresponds to a given precision and recall. Colours mark the caller groups as in Figure 2. The number of truth events of each type is given in the panel title. SavvyCNV, Manta, CODEX2 and CNV-Z reported no gains and are absent from (A), and CODEX2 and CNV-Z reported no events at all.",
+   "paragraph_starts": [],
+   "remove": "",
+   "abbreviations": "CNV, copy-number variant; WGS, whole-genome sequencing."
+  },
+  {
+   "file": "figure_caller_pairs.png",
+   "caption": "Figure 5. Precision and recall of pairs of callers. Each pair of callers was scored on the regions reported by both of its callers, gains and losses together; precision, recall and F1 are overall values, calculated from the true positives, false negatives and false positives summed over the four cell lines. Filled circles, pairs with an overall F1 above that of both callers alone, numbered by overall F1 and listed below the plot with their F1; open circles, the other pairs; coloured symbols, the callers alone, with colours marking the caller groups as in Figure 2. Dashed lines indicate the F1 that corresponds to a given precision and recall. Pairs without shared events are not shown. The pairs of Manta with ClinCNV, DECoN, DELLY, ExomeDepth or SavvyCNV had the same result as Manta alone and are hidden under its symbol.",
+   "paragraph_starts": [],
+   "remove": "",
+   "abbreviations": ""
+  },
+  {
+   "file": "figure_backbone_simulation.png",
+   "caption": "Figure 6. Detection of simulated copy number events at *CDKN2A/B* (A) and *IKZF1* (B) on the panel with and without backbone probes. CNVs reported by CNVkit on simulated data sets with a one copy loss, a three copy gain or no event at each locus. Each block is one capture design, and each row within a block is one of ten replicates. Genes row: the MANE Select transcript of each gene (Ensembl release 116), with exons as boxes, taller for the coding sequence. Marks above a block show the targets of that design: panel targets in dark grey and the added backbone probes in green, not to scale. All called segments in the window with a copy number other than 2 are drawn; an arrowhead indicates that the segment continues beyond the axis. Vertical lines mark the simulated event. The number to the right of each block is the number of replicates in which the event was detected (Jaccard overlap of at least 0.5 between a reported CNV and the event); where it differs, the number of replicates with a reported CNV of that type on the event is given in parentheses. For the data sets without an event, the number is that of replicates with a reported CNV on the interval.",
+   "paragraph_starts": [],
+   "remove": "",
+   "abbreviations": "CNV, copy-number variant."
+  },
+  {
+   "file": "figure_resources.png",
+   "caption": "Figure 7. Run time and peak memory of the CNV callers on the panel. Each symbol shows the wall time, on a logarithmic scale, and the peak memory of one caller for the analysis of the four cell lines. Symbols are as in Figure 2A. The CNV-Z values are those of the read-depth computation; its default filter was not timed separately.",
+   "paragraph_starts": [],
+   "remove": "",
+   "abbreviations": ""
+  }
+ ]
+}

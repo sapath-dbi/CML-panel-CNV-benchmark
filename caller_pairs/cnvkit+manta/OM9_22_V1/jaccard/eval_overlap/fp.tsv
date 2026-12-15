@@ -1,0 +1,6 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr7	50345310	50367373	loss	NA	OM9_22_V1_cnvkit+manta	low_overlap	0.450
+I00002	chr7	50367374	50379364	loss	NA	OM9_22_V1_cnvkit+manta	low_overlap	0.244
+I00003	chr7	50382494	50382727	loss	NA	OM9_22_V1_cnvkit+manta	low_overlap	0.005
+I00004	chr7	50387324	50395893	loss	NA	OM9_22_V1_cnvkit+manta	low_overlap	0.161
+I00005	chr7	50395894	50395935	loss	NA	OM9_22_V1_cnvkit+manta	low_overlap	0.004

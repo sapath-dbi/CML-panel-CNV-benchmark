@@ -1,0 +1,13 @@
+tool,wall_min,peak_GiB
+CNVkit,13.2,0.2
+Control-FREEC,5.7,0.5
+DECoN,3.9,1.2
+CNV-Z,1.0,0.9
+ExomeDepth,4.3,1.4
+panelcn.MOPS,2.1,0.7
+exomeCopy,1.7,0.7
+ClinCNV,2.9,1.7
+SavvyCNV,0.8,1.1
+CODEX2,4.2,2.4
+Manta,2.0,0.3
+DELLY,13.7,1.2

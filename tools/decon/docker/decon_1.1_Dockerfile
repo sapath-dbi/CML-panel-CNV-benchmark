@@ -1,0 +1,14 @@
+FROM decon:1.0
+
+RUN cd /opt/DECoN/Linux \
+ && cp makeCNVcalls.R makeCNVcalls.R.orig \
+ && sed -i 's/^for(i in 1:nrow(cnv\.calls_ids)){/for(i in integer(0)){   # PATCHED (see Dockerfile.patch): upstream loop mutates the frame it iterates ## /' makeCNVcalls.R \
+ && echo "--- patched region ---" \
+ && sed -n '136,142p' makeCNVcalls.R \
+ && echo "--- diff ---" \
+ && diff makeCNVcalls.R.orig makeCNVcalls.R || true
+
+RUN cd /opt/DECoN/Linux \
+ && grep -q 'for(i in integer(0))' makeCNVcalls.R \
+ && test "$(diff makeCNVcalls.R.orig makeCNVcalls.R | grep -c '^<')" = "1" \
+ && R -q -e 'invisible(parse("/opt/DECoN/Linux/makeCNVcalls.R")); cat("makeCNVcalls.R parses OK\n")'

@@ -1,0 +1,3 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00001	chr9	4985225	20622577	loss	NA	K562_V1_exomecopy	raw:chr9:114001-17909718(0.726)
+I00002	chr9	21967776	22009378	loss	NA	K562_V1_exomecopy	T00003(1.000)

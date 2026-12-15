@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids
+I00002	chr8	9555893	9782374	loss	NA	BV173_V1_decon	T00006
+I00003	chr9	21974651	22006292	loss	NA	BV173_V1_decon	T00014
+I00006	chrX	1198538	1212666	loss	NA	BV173_V1_decon	T00023

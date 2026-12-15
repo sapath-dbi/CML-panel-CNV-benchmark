@@ -1,0 +1,99 @@
+[start] Sat Nov 21 23:21:54 ACDT 2026 tool=codex2 panel=V1 image=review-codex2:test cohort=BV173_V1 K562_V1 KCL22_V1 OM9_22_V1 targets=BV173_V1 K562_V1 KCL22_V1 OM9_22_V1
+CODEX2 1.3.0 
+cohort: BV173_V1 K562_V1 KCL22_V1 OM9_22_V1 
+Getting mappability for chr1
+Getting mappability for chr10
+Getting mappability for chr11
+Getting mappability for chr12
+Getting mappability for chr13
+Getting mappability for chr14
+Getting mappability for chr15
+Getting mappability for chr16
+Getting mappability for chr17
+Getting mappability for chr18
+Getting mappability for chr19
+Getting mappability for chr2
+Getting mappability for chr20
+Getting mappability for chr21
+Getting mappability for chr22
+Getting mappability for chr3
+Getting mappability for chr4
+Getting mappability for chr5
+Getting mappability for chr6
+Getting mappability for chr7
+Getting mappability for chr8
+Getting mappability for chr9
+Getting mappability for chrX
+Getting mappability for chrY
+Getting coverage for sample BV173_V1: read length 145.
+Getting coverage for sample K562_V1: read length 146.
+Getting coverage for sample KCL22_V1: read length 147.
+Getting coverage for sample OM9_22_V1: read length 144.
+Excluded 299 exons due to extreme coverage.
+Excluded 43 exons due to extreme exonic length.
+Excluded 28 exons due to extreme mappability.
+Excluded 21 exons due to extreme GC content.
+After taking union, excluded 339 out of 3128 exons in QC.
+targets before qc: 3128  after qc: 2789  samples after qc: BV173_V1,K562_V1,KCL22_V1,OM9_22_V1 
+
+ chr1 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19  chr2 chr20 
+   80   108   147   184    56    34    23    88   208     9   123   133    15 
+chr21 chr22  chr3  chr4  chr5  chr6  chr7  chr8  chr9  chrX 
+   26   257   145   131    42    91   156   142   422   169 
+library size factors: 0.539 2.219 1.652 0.531 
+targets without a gene name: 0 
+Computing normalization with k = 1 latent factors ...
+Iteration 1	beta diff =0.488	f(GC) diff =3.1e-07
+Iteration 2	beta diff =0.00908	f(GC) diff =4.64e-11
+Iteration 3	beta diff =0.000166	f(GC) diff =3.15e-12
+Iteration 4	beta diff =1.95e-05	f(GC) diff =2.86e-12
+Stop at Iteration 4.
+AIC1 = 113383865.802
+BIC1 = 113371490.382
+RSS1 = 9240.654
+
+	AIC1 = 174396158.945
+	BIC1 = 174375714.931
+	RSS1 = 19924.766
+
+Computing normalization with k = 2 latent factors ...
+Iteration 1	beta diff =0.503	f(GC) diff =2.2e-07
+Iteration 2	beta diff =0.0132	f(GC) diff =6.18e-11
+Iteration 3	beta diff =0.000179	f(GC) diff =4.17e-11
+Iteration 4	beta diff =3.15e-05	f(GC) diff =4.38e-12
+Stop at Iteration 4.
+AIC2 = 138656152.051
+BIC2 = 138625094.001
+RSS2 = 452
+
+	AIC2 = 174536519.15
+	BIC2 = 174495631.123
+	RSS2 = 3137.53
+
+Computing normalization with k = 3 latent factors ...
+Iteration 1	beta diff =0.501	f(GC) diff =1.34e-07
+Iteration 2	beta diff =0.0163	f(GC) diff =7.84e-11
+Iteration 3	beta diff =0.000489	f(GC) diff =1.79e-11
+Iteration 4	beta diff =0.000126	f(GC) diff =1.11e-11
+Stop at Iteration 4.
+AIC3 = 173041962.177
+BIC3 = 172981303.758
+RSS3 = 1.853
+
+	AIC3 = 174600426.025
+	BIC3 = 174539093.984
+	RSS3 = 0
+
+There were 19 warnings (use warnings() to see them)
+BIC: 174375714.9 174495631.1 174539094  optK: 3 
+genes: 133  failed: 0 
+calls before copy-number filter: 0  after: 0 
+total calls: 0 
+done
+[driver rc=0] Sat Nov 21 23:26:07 ACDT 2026
+[adapter] BV173_V1: 0 events
+[adapter] K562_V1: 0 events
+[adapter] KCL22_V1: 0 events
+[adapter] OM9_22_V1: 0 events
+[adapter] rows per library in raw table: {}
+[adapter rc=0] Sat Nov 21 23:26:07 ACDT 2026

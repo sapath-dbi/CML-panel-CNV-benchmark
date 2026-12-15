@@ -1,0 +1,3 @@
+#iid	chr	start	end	cnv	cn	id	reason
+I00002	chr7	50345089	50396033	loss	NA	OM9_22_V1_exomedepth	boundary_or_type
+I00005	chr17	16029180	16194671	gain	NA	OM9_22_V1_exomedepth	no_overlap

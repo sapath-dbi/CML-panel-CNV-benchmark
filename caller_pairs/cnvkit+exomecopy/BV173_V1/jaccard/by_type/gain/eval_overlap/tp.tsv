@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00008	chr8	41980816	42049729	gain	NA	BV173_V1_cnvkit+exomecopy	T00003(0.562)

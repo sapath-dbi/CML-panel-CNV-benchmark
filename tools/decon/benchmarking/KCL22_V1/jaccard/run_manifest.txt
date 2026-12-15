@@ -1,0 +1,12 @@
+cnvbench version : 690e7bcdd4d348d7a1ba5c0202ebf6b357e76b7d
+SOURCE           : caller_events/decon/KCL22_V1.tsv | 293 bytes | 8 lines | sha256 23bfd1688545c00e6e9bc40327728b952034a636075c2fac3c8348795168bb79
+INPUT            : tools/decon/benchmarking/KCL22_V1/input.tsv | 327 bytes | 7 lines | sha256 08f436b38baae9fb174180e758a460c76ab748d076d551fb5b070b50ff45220d
+OFF-TARGET       : tools/decon/benchmarking/KCL22_V1/off_target.tsv | 0 bytes | 0 lines | sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+GT               : scoring_truth/KCL22.truth.tsv | 24265 bytes | 594 lines | sha256 b3279710393b1a0066946bad0cf7768e190b143c167fd707978399b82be89d56
+BED              : truth/panels/V1.bed | 93257 bytes | 3128 lines | sha256 bd1f227407a1c634d5e4e3b02a9d205d81850d948e1cdab41059be9fe5f71866
+EXCLUDED CALLS   : 0
+OFF-TARGET CALLS : 0
+python scripts/cnv-benchmark/cnvbench/bedify.py --gt scoring_truth/KCL22.truth.tsv --bed truth/panels/V1.bed --out-dir tools/decon/benchmarking/KCL22_V1/jaccard/gt_bedified --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/evaluate_overlap.py --truth tools/decon/benchmarking/KCL22_V1/jaccard/gt_bedified/bedified.tsv --input tools/decon/benchmarking/KCL22_V1/input.tsv --out-dir tools/decon/benchmarking/KCL22_V1/jaccard/eval_overlap --min-overlap 0.5 --cnv-types gain,loss --raw-truth scoring_truth/KCL22.truth.tsv
+python scripts/cnv-benchmark/cnvbench/evaluate_overlap.py --truth tools/decon/benchmarking/KCL22_V1/jaccard/gt_bedified/bedified.tsv --input tools/decon/benchmarking/KCL22_V1/input.tsv --out-dir tools/decon/benchmarking/KCL22_V1/jaccard/by_type/gain/eval_overlap --min-overlap 0.5 --cnv-types gain --raw-truth scoring_truth/KCL22.truth.tsv
+python scripts/cnv-benchmark/cnvbench/evaluate_overlap.py --truth tools/decon/benchmarking/KCL22_V1/jaccard/gt_bedified/bedified.tsv --input tools/decon/benchmarking/KCL22_V1/input.tsv --out-dir tools/decon/benchmarking/KCL22_V1/jaccard/by_type/loss/eval_overlap --min-overlap 0.5 --cnv-types loss --raw-truth scoring_truth/KCL22.truth.tsv

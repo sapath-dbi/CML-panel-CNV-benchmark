@@ -1,0 +1,14 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr1	156480618	156480796	gain	NA	KCL22_V1_panelcn_mops+clincnv	low_overlap	0.005
+I00002	chr1	156490478	156500837	gain	NA	KCL22_V1_panelcn_mops+clincnv	low_overlap	0.279
+I00003	chr10	21534418	21538938	gain	NA	KCL22_V1_panelcn_mops+clincnv	low_overlap	0.022
+I00004	chr10	21614808	21614940	gain	NA	KCL22_V1_panelcn_mops+clincnv	low_overlap	0.001
+I00005	chr10	21670423	21681414	gain	NA	KCL22_V1_panelcn_mops+clincnv	low_overlap	0.052
+I00006	chr10	21713748	21726388	gain	NA	KCL22_V1_panelcn_mops+clincnv	low_overlap	0.060
+I00007	chr10	21730878	21733118	gain	NA	KCL22_V1_panelcn_mops+clincnv	low_overlap	0.011
+I00008	chr2	61537530	61538299	gain	NA	KCL22_V1_panelcn_mops+clincnv	no_overlap	0.000
+I00009	chr9	137041042	137041212	gain	NA	KCL22_V1_panelcn_mops+clincnv	low_overlap	0.000
+I00010	chr9	137045857	137046238	gain	NA	KCL22_V1_panelcn_mops+clincnv	low_overlap	0.001
+I00011	chr9	137879022	137882890	gain	NA	KCL22_V1_panelcn_mops+clincnv	low_overlap	0.019
+I00012	chr9	137955672	137955822	gain	NA	KCL22_V1_panelcn_mops+clincnv	low_overlap	0.001
+I00013	chr9	138124437	138124655	gain	NA	KCL22_V1_panelcn_mops+clincnv	low_overlap	0.008

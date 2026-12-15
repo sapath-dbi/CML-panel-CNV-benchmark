@@ -1,0 +1,3 @@
+#in_chr	in_start	in_end	in_cnv	t_start	t_end	t_cnv	overlap_bp	start_diff	end_diff	type_match
+chr9	21967601	22009600	loss	21967776	22009378	loss	41603	-175	222	True
+chr9	130735201	130835600	loss	130835044	131234706	gain	557	-99843	-399106	False

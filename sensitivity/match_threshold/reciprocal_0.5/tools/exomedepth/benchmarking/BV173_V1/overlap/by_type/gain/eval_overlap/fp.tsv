@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr17	16029180	16218190	gain	NA	BV173_V1_exomedepth	low_overlap	0.058

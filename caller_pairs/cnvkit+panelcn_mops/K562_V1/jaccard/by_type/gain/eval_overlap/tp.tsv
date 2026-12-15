@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00014	chr22	21919870	21946096	gain	NA	K562_V1_cnvkit+panelcn_mops	T00016(0.783)
+I00020	chr22	23199136	23287263	gain	NA	K562_V1_cnvkit+panelcn_mops	T00018(0.796)
+I00037	chr7	148817197	148883515	gain	NA	K562_V1_cnvkit+panelcn_mops	T00009(0.862)

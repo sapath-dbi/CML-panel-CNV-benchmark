@@ -1,0 +1,39 @@
+RUN /usr/local/bin/_dockerfile_shell.sh cd /opt/DECoN/Linux  && grep -q 'for(i in integer(0))' makeCNVcalls.R  && test "$(diff makeCNVcalls.R.orig makeCNVcalls.R | grep -c '^<')" = "1"  && R -q -e 'invisible(parse("/opt/DECoN/Linux/makeCNVcalls.R")); cat("makeCNVcalls.R parses OK\n")' # buildkit
+RUN /usr/local/bin/_dockerfile_shell.sh cd /opt/DECoN/Linux  && cp makeCNVcalls.R makeCNVcalls.R.orig  && sed -i 's/^for(i in 1:nrow(cnv\.calls_ids)){/for(i in integer(0)){   # PATCHED (see Dockerfile.patch): upstream loop mutates the frame it iterates ## /' makeCNVcalls.R  && echo "--- patched region ---"  && sed -n '136,142p' makeCNVcalls.R  && echo "--- diff ---"  && diff makeCNVcalls.R.orig makeCNVcalls.R || true # buildkit
+RUN /usr/local/bin/_dockerfile_shell.sh R -q -e 'library(ExomeDepth); library(optparse); cat("DECoN deps OK, ExomeDepth", as.character(packageVersion("ExomeDepth")), "\n")' # buildkit
+WORKDIR /work
+ENV DECON=/opt/DECoN/Linux
+ENV PATH=/opt/conda/envs/decon/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+RUN /usr/local/bin/_dockerfile_shell.sh git clone --depth 1 https://github.com/RahmanTeam/DECoN.git /opt/DECoN  && cd /opt/DECoN/Linux  && sed -i 's/^renv::restore()/#renv::restore()/' ReadInBams.R IdentifyFailures.R makeCNVcalls.R  && grep -n 'renv::restore' ReadInBams.R IdentifyFailures.R makeCNVcalls.R || true  && chmod -R a+rX /opt/DECoN # buildkit
+USER root
+RUN /usr/local/bin/_dockerfile_shell.sh micromamba create -y -n decon -c conda-forge -c bioconda       r-base=4.1 'bioconda::r-exomedepth=1.1.15'       r-optparse r-r.utils r-ggplot2 r-reshape  && micromamba clean -ay # buildkit
+USER mambauser
+RUN /usr/local/bin/_dockerfile_shell.sh apt-get update && apt-get install -y --no-install-recommends git ca-certificates  && rm -rf /var/lib/apt/lists/* # buildkit
+USER root
+SHELL [/usr/local/bin/_dockerfile_shell.sh]
+COPY _dockerfile_shell.sh /usr/local/bin/_dockerfile_shell.sh # buildkit
+CMD ["/bin/bash"]
+ENTRYPOINT ["/usr/local/bin/_entrypoint.sh"]
+COPY _activate_current_env.sh /usr/local/bin/_activate_current_env.sh # buildkit
+COPY _entrypoint.sh /usr/local/bin/_entrypoint.sh # buildkit
+COPY _apptainer_shell.sh /usr/local/bin/_apptainer_shell.sh # buildkit
+WORKDIR /tmp
+USER mambauser
+RUN |3 MAMBA_USER=mambauser MAMBA_USER_ID=57439 MAMBA_USER_GID=57439 /bin/sh -c /usr/local/bin/_dockerfile_initialize_user_accounts.sh &&     /usr/local/bin/_dockerfile_setup_root_prefix.sh # buildkit
+COPY _dockerfile_setup_root_prefix.sh /usr/local/bin/_dockerfile_setup_root_prefix.sh # buildkit
+COPY _dockerfile_initialize_user_accounts.sh /usr/local/bin/_dockerfile_initialize_user_accounts.sh # buildkit
+ENV MAMBA_USER_GID=57439
+ENV MAMBA_USER_ID=57439
+ENV MAMBA_USER=mambauser
+ARG MAMBA_USER_GID=57439
+ARG MAMBA_USER_ID=57439
+ARG MAMBA_USER=mambauser
+RUN /bin/sh -c { grep -q '^ID=alpine$' /etc/os-release && apk add --no-cache bash; } || true # buildkit
+COPY /tmp/bin/micromamba /bin/micromamba # buildkit
+COPY /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt # buildkit
+ENV MAMBA_EXE=/bin/micromamba
+ENV MAMBA_ROOT_PREFIX=/opt/conda
+ENV ENV_NAME=base
+ENV LANG=C.UTF-8 LC_ALL=C.UTF-8
+/bin/sh -c #(nop)  CMD ["bash"]
+/bin/sh -c #(nop) ADD file:3d9897cfe027ecc7cbdb16e74a676ed143725ea2d08dbb0dde23309e041de0f3 in / 

@@ -1,0 +1,7 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00002	chr10	21670423	21740251	gain	NA	KCL22_V1_control_freec+clincnv	low_overlap	0.333
+I00003	chr17	7668852	16215475	loss	NA	KCL22_V1_control_freec+clincnv	low_overlap	0.037
+I00004	chr17	16215490	16218190	loss	NA	KCL22_V1_control_freec+clincnv	low_overlap	0.014
+I00005	chr6	134964836	134986212	gain	NA	KCL22_V1_control_freec+clincnv	low_overlap	0.097
+I00006	chr9	137042907	137046238	gain	NA	KCL22_V1_control_freec+clincnv	low_overlap	0.006
+I00008	chr9	138121442	138124655	gain	NA	KCL22_V1_control_freec+clincnv	low_overlap	0.114

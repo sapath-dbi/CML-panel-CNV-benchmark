@@ -1,0 +1,11 @@
+cnvbench version : 690e7bcdd4d348d7a1ba5c0202ebf6b357e76b7d
+SOURCE           : caller_events/delly/OM9_22_V1.tsv | 7472 bytes | 191 lines | sha256 697935754812eced5172a3a5eeb40147a57327fdc61656b70de6923251877426
+INPUT            : tools/delly/benchmarking/OM9_22_V1/input.tsv | 4698 bytes | 98 lines | sha256 1d484e1075e26860cd014678676a2f1c78c9d90730ac0fe33bb72fe198c642c1
+OFF-TARGET       : tools/delly/benchmarking/OM9_22_V1/off_target.tsv | 4323 bytes | 90 lines | sha256 83fa2add6f9c57455cc4d949b32a864d87d93295b6576a136d87be9da13ddd3c
+GT               : scoring_truth/OM9_22.truth.tsv | 21151 bytes | 506 lines | sha256 711e39c1a390bec4e61efef3d976d27f09e4b5ea304092d1164125a924f3fd22
+BED              : truth/panels/V1.bed | 93257 bytes | 3128 lines | sha256 bd1f227407a1c634d5e4e3b02a9d205d81850d948e1cdab41059be9fe5f71866
+EXCLUDED CALLS   : 2
+OFF-TARGET CALLS : 90
+python scripts/cnv-benchmark/cnvbench/bedify.py --gt scoring_truth/OM9_22.truth.tsv --bed truth/panels/V1.bed --out-dir tools/delly/benchmarking/OM9_22_V1/breakpoint/gt_bedified --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/evaluate.py --truth tools/delly/benchmarking/OM9_22_V1/breakpoint/gt_bedified/bedified.tsv --input tools/delly/benchmarking/OM9_22_V1/input.tsv --out-dir tools/delly/benchmarking/OM9_22_V1/breakpoint/eval_breakpoint --tol 50 --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/diagnose.py --truth tools/delly/benchmarking/OM9_22_V1/breakpoint/gt_bedified/bedified.tsv --input tools/delly/benchmarking/OM9_22_V1/input.tsv --out tools/delly/benchmarking/OM9_22_V1/breakpoint/eval_breakpoint/near_miss.tsv

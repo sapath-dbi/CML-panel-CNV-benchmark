@@ -1,0 +1,8 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00002	chr17	16171780	16172020	loss	NA	KCL22_V1_exomedepth+panelcn_mops	low_overlap	0.001
+I00003	chr22	19880587	19880734	loss	NA	KCL22_V1_exomedepth+panelcn_mops	no_overlap	0.000
+I00004	chr22	19898982	19918245	loss	NA	KCL22_V1_exomedepth+panelcn_mops	no_overlap	0.000
+I00005	chr22	19919497	19919633	loss	NA	KCL22_V1_exomedepth+panelcn_mops	no_overlap	0.000
+I00006	chr22	21919400	21952884	loss	NA	KCL22_V1_exomedepth+panelcn_mops	no_overlap	0.000
+I00007	chr22	23180186	23290933	loss	NA	KCL22_V1_exomedepth+panelcn_mops	no_overlap	0.000
+I00008	chr9	130835044	131234706	loss	NA	KCL22_V1_exomedepth+panelcn_mops	no_overlap	0.000

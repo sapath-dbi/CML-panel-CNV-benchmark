@@ -1,0 +1,14 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr1	64886230	114708228	loss	NA	BV173_V1_control_freec+delly	no_overlap	0.000
+I00002	chr10	103153537	110567835	loss	NA	BV173_V1_control_freec+delly	no_overlap	0.000
+I00003	chr10	110580883	110590001	loss	NA	BV173_V1_control_freec+delly	no_overlap	0.000
+I00004	chr2	7258018	25240755	loss	NA	BV173_V1_control_freec+delly	no_overlap	0.000
+I00005	chr2	61477825	61498822	gain	NA	BV173_V1_control_freec+delly	no_overlap	0.000
+I00006	chr2	120982687	160277115	gain	NA	BV173_V1_control_freec+delly	no_overlap	0.000
+I00007	chr2	120982687	180508989	gain	NA	BV173_V1_control_freec+delly	no_overlap	0.000
+I00008	chr2	208253862	208255148	loss	NA	BV173_V1_control_freec+delly	no_overlap	0.000
+I00009	chr6	118932694	118935174	loss	NA	BV173_V1_control_freec+delly	no_overlap	0.000
+I00010	chr7	50275689	50306412	loss	NA	BV173_V1_control_freec+delly	low_overlap	0.442
+I00014	chr7	50372729	50373131	loss	NA	BV173_V1_control_freec+delly	low_overlap	0.019
+I00016	chr8	48298373	133133689	gain	NA	BV173_V1_control_freec+delly	low_overlap	0.143
+I00017	chr9	137040250	137040328	loss	NA	BV173_V1_control_freec+delly	no_overlap	0.000

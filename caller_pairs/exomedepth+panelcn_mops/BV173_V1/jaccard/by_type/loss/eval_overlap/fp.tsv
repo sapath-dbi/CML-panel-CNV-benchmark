@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr7	50304649	50306004	loss	NA	BV173_V1_exomedepth+panelcn_mops	low_overlap	0.059
+I00002	chr7	50306309	50306484	loss	NA	BV173_V1_exomedepth+panelcn_mops	low_overlap	0.008
+I00006	chr9	21994791	22006292	loss	NA	BV173_V1_exomedepth+panelcn_mops	low_overlap	0.364

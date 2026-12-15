@@ -1,0 +1,3 @@
+tool	ClinCNV
+version	ClinCNV v1.20.0 git 27cb0ddc
+image	docker/image.tsv

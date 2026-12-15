@@ -1,0 +1,22 @@
+truth (bedified)   : sensitivity/cnvz_V1_loo/tools/cnv_z/benchmarking/OM9_22_V1/breakpoint/gt_bedified/bedified.tsv
+input (caller)     : sensitivity/cnvz_V1_loo/tools/cnv_z/benchmarking/OM9_22_V1/input.tsv
+cnv types in scope : ['gain', 'loss']
+tolerance (bp, <)  : 50
+exon reportability : OFF
+--- counts ---
+truth events       : 13  (reportable; 0 collapsed as indistinguishable at this tolerance)
+input events       : 269  (out-of-scope: 0; record-only/non-exonic: 0)
+TP (input-side)    : 1
+FP (input-side)    : 268
+   duplicate       : 0
+   type_flip       : 0
+   boundary_or_type: 6
+   no_overlap      : 262
+FN (truth-side)    : 12
+truth matched      : 1/13
+--- metrics ---
+calls submitted    : 269  (scored: 269; dropped out-of-scope: 0; dropped non-exonic: 0)
+precision (gated)  : 0.0037
+precision (ALL)    : 0.0037   # TP / every submitted call; not gameable by relabelling or relocating noise
+recall             : 0.0769
+f1                 : 0.0071

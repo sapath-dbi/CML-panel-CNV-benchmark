@@ -1,0 +1,3 @@
+tool	CODEX2
+version	CODEX2 1.3.0 git 6fb70da9 (R 4.3.3)
+image	docker/image.tsv

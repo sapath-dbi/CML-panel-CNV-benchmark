@@ -1,0 +1,6 @@
+chr1	1050	3080	gain	5	IN
+chr5	3000	5000	loss	3	IN
+chr7	9300	11050	gain	2	IN
+chr1	1050	3080	loss	1	IN
+chr1	1700	1900	gain	1	IN
+chr2	500	800	loss	1	IN

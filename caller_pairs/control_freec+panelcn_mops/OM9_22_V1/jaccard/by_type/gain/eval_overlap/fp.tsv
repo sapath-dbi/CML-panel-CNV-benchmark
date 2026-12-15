@@ -1,0 +1,12 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr13	28015123	28018619	gain	NA	OM9_22_V1_control_freec+panelcn_mops	no_overlap	0.000
+I00002	chr13	28028148	28034450	gain	NA	OM9_22_V1_control_freec+panelcn_mops	no_overlap	0.000
+I00003	chr13	28035913	28037304	gain	NA	OM9_22_V1_control_freec+panelcn_mops	no_overlap	0.000
+I00004	chr13	28049613	28052687	gain	NA	OM9_22_V1_control_freec+panelcn_mops	no_overlap	0.000
+I00005	chr13	28061838	28070607	gain	NA	OM9_22_V1_control_freec+panelcn_mops	no_overlap	0.000
+I00006	chr2	197397963	197398135	gain	NA	OM9_22_V1_control_freec+panelcn_mops	no_overlap	0.000
+I00007	chr2	197407968	197408147	gain	NA	OM9_22_V1_control_freec+panelcn_mops	no_overlap	0.000
+I00008	chr5	158697285	158697765	gain	NA	OM9_22_V1_control_freec+panelcn_mops	no_overlap	0.000
+I00009	chr5	158698835	158699181	gain	NA	OM9_22_V1_control_freec+panelcn_mops	no_overlap	0.000
+I00010	chr5	158714070	158714215	gain	NA	OM9_22_V1_control_freec+panelcn_mops	no_overlap	0.000
+I00011	chr8	103140684	103141064	gain	NA	OM9_22_V1_control_freec+panelcn_mops	low_overlap	0.000

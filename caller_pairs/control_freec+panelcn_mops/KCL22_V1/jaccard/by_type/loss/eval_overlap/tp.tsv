@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00003	chr17	16029180	16158917	loss	NA	KCL22_V1_control_freec+panelcn_mops	T00004(0.686)

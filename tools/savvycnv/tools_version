@@ -1,0 +1,3 @@
+tool	SavvyCNV
+version	SavvySuite git 2a159280
+image	docker/image.tsv

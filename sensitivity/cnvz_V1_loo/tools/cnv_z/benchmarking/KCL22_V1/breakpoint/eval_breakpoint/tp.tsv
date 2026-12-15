@@ -1,0 +1,4 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids
+I00087	chr19	33299911	33302594	gain	NA	KCL22_V1_cnv_z	T00024
+I00100	chr21	34880527	35049377	gain	NA	KCL22_V1_cnv_z	T00026
+I00119	chr3	152335084	152415138	loss	NA	KCL22_V1_cnv_z	T00004

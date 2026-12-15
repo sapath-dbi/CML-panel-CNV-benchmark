@@ -1,0 +1,241 @@
+scope	locus	state	design	seed	run_dir	exit_code	seconds	tumour_md5_run	md5_matches_check_table	callcns_segments_on_interval	benchmark_converted_calls_on_interval	panel_targets_by_segment_cn	backbone_targets_by_segment_cn	median_log2_panel_bins	n_panel_bins	median_log2_backbone_bins	n_backbone_bins
+WG_nocen	cdkn2a	cn1	V1	1	cn123/nocen_runs/cdkn2a/V1/cn1_s1	0	114	2c2524d05858cc28f845df3faa627ecc	yes	21967775-22006292:cn1:-0.935	21967776-22006292:loss:1	cn1:11		-0.925	10		0
+WG_nocen	cdkn2a	cn1	V1	2	cn123/nocen_runs/cdkn2a/V1/cn1_s2	0	116	e2f46d5eeb6f564c99ee4dd26c400637	yes	21967775-22006292:cn1:-0.905	21967776-22006292:loss:1	cn1:11		-0.901	10		0
+WG_nocen	cdkn2a	cn1	V1	3	cn123/nocen_runs/cdkn2a/V1/cn1_s3	0	114	6df4550b2266a324c326df19227f08cc	yes	21967775-22006292:cn1:-0.881	21967776-22006292:loss:1	cn1:11		-0.822	10		0
+WG_nocen	cdkn2a	cn1	V1	4	cn123/nocen_runs/cdkn2a/V1/cn1_s4	0	117	a4db4fdc3b623cad0fbd0f4c08c4eef0	yes	21967775-22006292:cn1:-0.969	21967776-22006292:loss:1	cn1:11		-0.973	10		0
+WG_nocen	cdkn2a	cn1	V1	5	cn123/nocen_runs/cdkn2a/V1/cn1_s5	0	100	7ead030ecc008e76691fa247a8aefb8f	yes	21967775-22006292:cn1:-0.885	21967776-22006292:loss:1	cn1:11		-0.832	10		0
+WG_nocen	cdkn2a	cn1	V1	6	cn123/nocen_runs/cdkn2a/V1/cn1_s6	0	100	62dd0ede78456c9105ec7c4fdfb51324	yes	21967775-22006292:cn1:-0.857	21967776-22006292:loss:1	cn1:11		-0.829	10		0
+WG_nocen	cdkn2a	cn1	V1	7	cn123/nocen_runs/cdkn2a/V1/cn1_s7	0	99	578a06a7fe11f9a2028bc2ee58ff42f7	yes	21967775-22006292:cn1:-0.823	21967776-22006292:loss:1	cn1:11		-0.794	10		0
+WG_nocen	cdkn2a	cn1	V1	8	cn123/nocen_runs/cdkn2a/V1/cn1_s8	0	100	bcd145d66bc04c9f961d595cf5f0dadf	yes	21967775-22006292:cn1:-0.901	21967776-22006292:loss:1	cn1:11		-0.924	10		0
+WG_nocen	cdkn2a	cn1	V1	9	cn123/nocen_runs/cdkn2a/V1/cn1_s9	0	99	6bc11fad64472055d8d60f8abca04ad4	yes	21967775-22006292:cn1:-0.914	21967776-22006292:loss:1	cn1:11		-0.950	10		0
+WG_nocen	cdkn2a	cn1	V1	10	cn123/nocen_runs/cdkn2a/V1/cn1_s10	0	99	bd5fe41f728e4a5254c4c6f351846af3	yes	21967775-22006292:cn1:-0.944	21967776-22006292:loss:1	cn1:11		-0.948	10		0
+WG_nocen	cdkn2a	cn2	V1	1	cn123/nocen_runs/shared/V1/cn2_s1	0	111	58a2fe2cd41e0763947e8d2e67ca6920	yes	4985904-37034093:cn2:0.119	none	cn2:11		0.096	10		0
+WG_nocen	cdkn2a	cn2	V1	2	cn123/nocen_runs/shared/V1/cn2_s2	0	111	e46b99382cc30346ae26ca6253329665	yes	4985904-37034093:cn2:0.128	none	cn2:11		0.062	10		0
+WG_nocen	cdkn2a	cn2	V1	3	cn123/nocen_runs/shared/V1/cn2_s3	0	114	6747dc9576d279c4df2e65cc817ef777	yes	4985904-37034093:cn2:0.115	none	cn2:11		0.063	10		0
+WG_nocen	cdkn2a	cn2	V1	4	cn123/nocen_runs/shared/V1/cn2_s4	0	117	0f640741f1256eb01664809b88feb21c	yes	4985904-37034093:cn2:0.116	none	cn2:11		0.074	10		0
+WG_nocen	cdkn2a	cn2	V1	5	cn123/nocen_runs/shared/V1/cn2_s5	0	98	7f206f45ac8c7651369179b63fb48bd2	yes	4985904-37034093:cn2:0.152	none	cn2:11		0.016	10		0
+WG_nocen	cdkn2a	cn2	V1	6	cn123/nocen_runs/shared/V1/cn2_s6	0	99	1d7893e9a7d3ed19f56e6c8137c7b54c	yes	4985904-37034093:cn2:0.123	none	cn2:11		0.164	10		0
+WG_nocen	cdkn2a	cn2	V1	7	cn123/nocen_runs/shared/V1/cn2_s7	0	98	957edbed0838ec62242f34882e5022d1	yes	4985904-37034093:cn2:0.107	none	cn2:11		0.105	10		0
+WG_nocen	cdkn2a	cn2	V1	8	cn123/nocen_runs/shared/V1/cn2_s8	0	98	821df4add7ce163205129b368901129c	yes	4985904-37034093:cn2:0.119	none	cn2:11		0.038	10		0
+WG_nocen	cdkn2a	cn2	V1	9	cn123/nocen_runs/shared/V1/cn2_s9	0	100	6101c7590314549d7b1358c938f60c9b	yes	4985904-37034093:cn2:0.141	none	cn2:11		-0.029	10		0
+WG_nocen	cdkn2a	cn2	V1	10	cn123/nocen_runs/shared/V1/cn2_s10	0	92	6b5d7729d8ad36b9f7137d243f8c6c77	yes	4985904-37034093:cn2:0.104	none	cn2:11		0.041	10		0
+WG_nocen	cdkn2a	cn3	V1	1	cn123/nocen_runs/cdkn2a/V1/cn3_s1	0	95	785e2813d7ac5b4fbbbc4985dc697f74	yes	20622477-37034093:cn3:0.351	20622478-37034093:gain:3	cn3:11		0.570	10		0
+WG_nocen	cdkn2a	cn3	V1	2	cn123/nocen_runs/cdkn2a/V1/cn3_s2	0	112	881402d15010712bb4c208a1333740e8	yes	4985904-21968281:cn2:0.098;21968545-37034093:cn3:0.375	21968546-37034093:gain:3	cn2:1,cn3:10		0.624	10		0
+WG_nocen	cdkn2a	cn3	V1	3	cn123/nocen_runs/cdkn2a/V1/cn3_s3	0	114	dca7d8b44ac00d16e734ae09a34796be	yes	20622477-37034093:cn3:0.329	20622478-37034093:gain:3	cn3:11		0.568	10		0
+WG_nocen	cdkn2a	cn3	V1	4	cn123/nocen_runs/cdkn2a/V1/cn3_s4	0	117	8ec8ee4462638dc56c1cdde6bc35216a	yes	21967775-22006292:cn3:0.594	21967776-22006292:gain:3	cn3:11		0.692	10		0
+WG_nocen	cdkn2a	cn3	V1	5	cn123/nocen_runs/cdkn2a/V1/cn3_s5	0	99	e5a14164171224b3b1895640758dcc70	yes	4985904-37034093:cn3:0.222	4985905-37034093:gain:3	cn3:11		0.627	10		0
+WG_nocen	cdkn2a	cn3	V1	6	cn123/nocen_runs/cdkn2a/V1/cn3_s6	0	100	76b4a3e52c496680767dff2c8f37978e	yes	21967775-22006292:cn3:0.590	21967776-22006292:gain:3	cn3:11		0.569	10		0
+WG_nocen	cdkn2a	cn3	V1	7	cn123/nocen_runs/cdkn2a/V1/cn3_s7	0	99	fea2e59ba34bd09f1f04a41220e215de	yes	20622477-37034093:cn3:0.351	20622478-37034093:gain:3	cn3:11		0.654	10		0
+WG_nocen	cdkn2a	cn3	V1	8	cn123/nocen_runs/cdkn2a/V1/cn3_s8	0	99	3e76f536d41253eddd824c84ddc3e490	yes	20622477-22006292:cn3:0.635	20622478-22006292:gain:3	cn3:11		0.662	10		0
+WG_nocen	cdkn2a	cn3	V1	9	cn123/nocen_runs/cdkn2a/V1/cn3_s9	0	99	7d195127ee65359fc2ce046df5e39a4f	yes	20622477-37034093:cn3:0.417	20622478-37034093:gain:3	cn3:11		0.672	10		0
+WG_nocen	cdkn2a	cn3	V1	10	cn123/nocen_runs/cdkn2a/V1/cn3_s10	0	93	2a750b5d6746f35f1bc3dc4c4dcf4601	yes	4985904-37034093:cn2:0.173	none	cn2:11		0.547	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist25kb	1	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn1_s1	0	227	101b247812bc8d214fb7b729b719d78d	yes	21890515-22006292:cn1:-0.939	21890516-22006292:loss:1	cn1:11	cn1:2	-0.930	10	-0.847	2
+WG_nocen	cdkn2a	cn1	V1_Twist25kb	2	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn1_s2	0	215	83c81163aabd083cce55fd81293946cb	yes	21890515-22006292:cn1:-0.937	21890516-22006292:loss:1	cn1:11	cn1:2	-0.918	10	-0.965	2
+WG_nocen	cdkn2a	cn1	V1_Twist25kb	3	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn1_s3	0	216	f15c8a6ddb2b485faabf4dee59f799f5	yes	21890515-22006292:cn1:-0.940	21890516-22006292:loss:1	cn1:11	cn1:2	-0.832	10	-1.004	2
+WG_nocen	cdkn2a	cn1	V1_Twist25kb	4	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn1_s4	0	217	f2d571e02cd194c99f69f03b12ddb7bc	yes	21890515-22006292:cn1:-1.028	21890516-22006292:loss:1	cn1:11	cn1:2	-1.019	10	-1.187	2
+WG_nocen	cdkn2a	cn1	V1_Twist25kb	5	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn1_s5	0	224	48660dedc3b0bd2a8ec98d7004690e40	yes	21890515-22006292:cn1:-0.905	21890516-22006292:loss:1	cn1:11	cn1:2	-0.871	10	-0.863	2
+WG_nocen	cdkn2a	cn1	V1_Twist25kb	6	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn1_s6	0	195	eeadee6e8107c89e2889da48a382af79	yes	21890515-22006292:cn1:-0.903	21890516-22006292:loss:1	cn1:11	cn1:2	-0.881	10	-0.945	2
+WG_nocen	cdkn2a	cn1	V1_Twist25kb	7	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn1_s7	0	194	552af864e9e67f211d417d1648cdf89e	yes	21890515-22006292:cn1:-0.906	21890516-22006292:loss:1	cn1:11	cn1:2	-0.801	10	-1.183	2
+WG_nocen	cdkn2a	cn1	V1_Twist25kb	8	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn1_s8	0	197	72aad18a3979837256c4f893ae7ff2cb	yes	21890515-22006292:cn1:-0.946	21890516-22006292:loss:1	cn1:11	cn1:2	-0.919	10	-1.010	2
+WG_nocen	cdkn2a	cn1	V1_Twist25kb	9	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn1_s9	0	196	d1f299aa27c976db1d47453765be8868	yes	21890515-22006292:cn1:-0.984	21890516-22006292:loss:1	cn1:11	cn1:2	-0.995	10	-1.101	2
+WG_nocen	cdkn2a	cn1	V1_Twist25kb	10	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn1_s10	0	199	527aa4cbbb541736f6b615f0b6bfb255	yes	21890515-22006292:cn1:-0.975	21890516-22006292:loss:1	cn1:11	cn1:2	-0.931	10	-1.053	2
+WG_nocen	cdkn2a	cn2	V1_Twist25kb	1	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s1	0	228	1cced924488c2b75bcd2b0081858c2cf	yes	25224-38208783:cn2:0.054	none	cn2:11	cn2:2	0.094	10	0.055	2
+WG_nocen	cdkn2a	cn2	V1_Twist25kb	2	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s2	0	216	6f98e18b583276cf31321f72cbe68a6f	yes	25224-38208783:cn2:0.053	none	cn2:11	cn2:2	0.055	10	0.056	2
+WG_nocen	cdkn2a	cn2	V1_Twist25kb	3	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s3	0	216	602b4df276e880323176be35502a3f95	yes	25224-38208783:cn2:0.051	none	cn2:11	cn2:2	0.047	10	-0.099	2
+WG_nocen	cdkn2a	cn2	V1_Twist25kb	4	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s4	0	219	561b4111c14aa9e3ad47e3e5300c7ff1	yes	25224-38208783:cn2:0.052	none	cn2:11	cn2:2	0.066	10	-0.192	2
+WG_nocen	cdkn2a	cn2	V1_Twist25kb	5	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s5	0	212	73a858e427323f502d331e8343fafc6e	yes	25224-38208783:cn2:0.050	none	cn2:11	cn2:2	0.028	10	0.005	2
+WG_nocen	cdkn2a	cn2	V1_Twist25kb	6	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s6	0	195	6c6bc3b8837b277434ac8f148b941844	yes	25224-38208783:cn2:0.049	none	cn2:11	cn2:2	0.092	10	0.047	2
+WG_nocen	cdkn2a	cn2	V1_Twist25kb	7	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s7	0	194	4952e0cfd52c0c9be3fb0a3c3734ed57	yes	25224-38208783:cn2:0.057	none	cn2:11	cn2:2	0.108	10	-0.189	2
+WG_nocen	cdkn2a	cn2	V1_Twist25kb	8	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s8	0	193	31d0ba808e996b00da8bb009db25e2dc	yes	25224-38208783:cn2:0.056	none	cn2:11	cn2:2	0.007	10	-0.022	2
+WG_nocen	cdkn2a	cn2	V1_Twist25kb	9	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s9	0	195	d7be7df190d0522bebc14894e076de79	yes	25224-38208783:cn2:0.060	none	cn2:11	cn2:2	-0.001	10	0.043	2
+WG_nocen	cdkn2a	cn2	V1_Twist25kb	10	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s10	0	195	5e40e721b83750741e9203a295a3a35e	yes	25224-38208783:cn2:0.047	none	cn2:11	cn2:2	0.058	10	-0.060	2
+WG_nocen	cdkn2a	cn3	V1_Twist25kb	1	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn3_s1	0	228	acd78ee66c9a27b654f7bdb6025951d9	yes	25224-38208783:cn2:0.061	none	cn2:11	cn2:2	0.546	10	0.666	2
+WG_nocen	cdkn2a	cn3	V1_Twist25kb	2	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn3_s2	0	215	c42e37144f5a8a7b83dba28e6be5852b	yes	25224-38208783:cn2:0.061	none	cn2:11	cn2:2	0.605	10	0.589	2
+WG_nocen	cdkn2a	cn3	V1_Twist25kb	3	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn3_s3	0	216	99100c2fe23168bac67a265c37488332	yes	21890515-22145797:cn3:0.502	21890516-22145797:gain:3	cn3:11	cn3:2	0.575	10	0.619	2
+WG_nocen	cdkn2a	cn3	V1_Twist25kb	4	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn3_s4	0	218	98b5a4f319bc21aba0124d774a0ccb68	yes	21764076-22006292:cn3:0.581	21764077-22006292:gain:3	cn3:11	cn3:2	0.654	10	0.643	2
+WG_nocen	cdkn2a	cn3	V1_Twist25kb	5	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn3_s5	0	221	a647a18bd70cc4128dbd6a8f2c765a45	yes	25224-38208783:cn2:0.056	none	cn2:11	cn2:2	0.690	10	0.451	2
+WG_nocen	cdkn2a	cn3	V1_Twist25kb	6	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn3_s6	0	195	a43bc4f873e47d307b1d1da0e4b43b66	yes	21764076-22244341:cn3:0.497	21764077-22244341:gain:3	cn3:11	cn3:2	0.604	10	0.570	2
+WG_nocen	cdkn2a	cn3	V1_Twist25kb	7	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn3_s7	0	194	c3a81d15baa3fd9186c06477fb270df2	yes	21890515-22006292:cn3:0.589	21890516-22006292:gain:3	cn3:11	cn3:2	0.673	10	0.563	2
+WG_nocen	cdkn2a	cn3	V1_Twist25kb	8	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn3_s8	0	195	18e2ccb813f246fe3e5e1c5d89e7acbc	yes	25224-21890635:cn2:0.069;21909919-22006292:cn3:0.629	21909920-22006292:gain:3	cn3:11	cn2:1,cn3:1	0.699	10	0.408	2
+WG_nocen	cdkn2a	cn3	V1_Twist25kb	9	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn3_s9	0	195	42e9c71974db17a9dae6a128cac41b60	yes	25224-21890635:cn2:0.065;21909919-22006292:cn3:0.599	21909920-22006292:gain:3	cn3:11	cn2:1,cn3:1	0.631	10	0.309	2
+WG_nocen	cdkn2a	cn3	V1_Twist25kb	10	cn123/nocen_runs/cdkn2a/V1_Twist25kb/cn3_s10	0	194	41f79a05516f06b83d5f1939afcfbfaa	yes	25224-38208783:cn2:0.055	none	cn2:11	cn2:2	0.562	10	0.598	2
+WG_nocen	cdkn2a	cn1	V1_Twist50kb	1	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn1_s1	0	165	ea3a60b210265be40c359d5e73a05238	yes	21967775-22006292:cn1:-0.954	21967776-22006292:loss:1	cn1:11		-0.919	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist50kb	2	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn1_s2	0	158	75f9cab10970488e82db4048ec711df7	yes	21967775-22006292:cn1:-0.928	21967776-22006292:loss:1	cn1:11		-0.902	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist50kb	3	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn1_s3	0	161	cfff6cb8e019ef7961cd3591668754d9	yes	21967775-22006292:cn1:-0.928	21967776-22006292:loss:1	cn1:11		-0.838	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist50kb	4	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn1_s4	0	164	e4977293dd241a8d6305ca9ddb3460eb	yes	21967775-22006292:cn1:-0.993	21967776-22006292:loss:1	cn1:11		-1.011	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist50kb	5	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn1_s5	0	159	be83a9954bb34f67f003c84657635e44	yes	21967775-22006292:cn1:-0.905	21967776-22006292:loss:1	cn1:11		-0.829	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist50kb	6	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn1_s6	0	141	c492e2033d1a643ebcb78e9272cbd66f	yes	21967775-22006292:cn1:-0.902	21967776-22006292:loss:1	cn1:11		-0.881	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist50kb	7	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn1_s7	0	141	a8b57e2038411eefa3b3e884fc89ea33	yes	21967775-22006292:cn1:-0.860	21967776-22006292:loss:1	cn1:11		-0.843	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist50kb	8	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn1_s8	0	141	45a5de9b8bbea7e169f9a65afb695935	yes	21721555-22006292:cn1:-0.865	21721556-22006292:loss:1	cn1:11		-0.911	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist50kb	9	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn1_s9	0	143	f4eeaea2c47e95ad9aa2b5f53bcf34e4	yes	21967775-22006292:cn1:-0.966	21967776-22006292:loss:1	cn1:11		-1.008	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist50kb	10	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn1_s10	0	142	542c726e93ea6f2ef6a55c9e69775fc6	yes	21967775-22006292:cn1:-0.967	21967776-22006292:loss:1	cn1:11		-0.939	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist50kb	1	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s1	0	161	094d578bf599504ba59e6095e7b2534a	yes	518695-38179117:cn2:0.036	none	cn2:11		0.100	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist50kb	2	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s2	0	166	ce7a9d1d86e01e62ac3526bf63ed5a1b	yes	518695-38179117:cn2:0.035	none	cn2:11		0.050	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist50kb	3	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s3	0	165	32ef4d67992b512b7ccd2b27daaf5edd	yes	518695-38179117:cn2:0.041	none	cn2:11		0.030	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist50kb	4	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s4	0	166	c7b6534b51c316489e646e9ea27085a0	yes	518695-38179117:cn2:0.038	none	cn2:11		0.058	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist50kb	5	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s5	0	148	2479e8f6ab67c5724c77d1c504a68b0a	yes	518695-38179117:cn2:0.045	none	cn2:11		0.035	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist50kb	6	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s6	0	145	7cf12c338bd3e1c93f6f0fb2666fe949	yes	518695-38179117:cn2:0.027	none	cn2:11		0.102	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist50kb	7	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s7	0	145	1e0e11e8fad6e04215d4813feb9421e0	yes	518695-38179117:cn2:0.037	none	cn2:11		0.064	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist50kb	8	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s8	0	145	9ec558f14e35e7573b1c49713cc2fc54	yes	518695-38179117:cn2:0.042	none	cn2:11		0.004	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist50kb	9	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s9	0	145	4b8dccb26067ece8b45e4d12ab99e8b1	yes	518695-38179117:cn2:0.037	none	cn2:11		-0.025	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist50kb	10	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s10	0	145	00996f94c0668963af90494fd8edd779	yes	518695-38179117:cn2:0.020	none	cn2:11		0.034	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist50kb	1	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn3_s1	0	165	daeb4fe4174c7d2487dfd4c0c1d9e69e	yes	518695-38179117:cn2:0.047	none	cn2:11		0.549	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist50kb	2	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn3_s2	0	160	de24d38f4ec2d75f48824ab04103d7f5	yes	518695-38179117:cn2:0.048	none	cn2:11		0.632	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist50kb	3	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn3_s3	0	163	09c6775ac0c187104cdc612895651041	yes	518695-38179117:cn2:0.052	none	cn2:11		0.563	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist50kb	4	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn3_s4	0	163	d05d421a8d16414949e8b57d38bf93c9	yes	21764076-22006292:cn3:0.571	21764077-22006292:gain:3	cn3:11		0.630	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist50kb	5	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn3_s5	0	160	65e8784576f3c40caadeacf016407a3f	yes	518695-38179117:cn2:0.057	none	cn2:11		0.679	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist50kb	6	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn3_s6	0	142	477fe29f040e9d69e801d8f52b6f5b69	yes	21764076-22211263:cn3:0.504	21764077-22211263:gain:3	cn3:11		0.606	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist50kb	7	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn3_s7	0	143	9b7d9f8181523598a8c7a55cbb8087b8	yes	21967775-22006292:cn3:0.589	21967776-22006292:gain:3	cn3:11		0.673	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist50kb	8	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn3_s8	0	141	02c011a902ef2b299a0a2536242530a1	yes	21967775-22211263:cn3:0.567	21967776-22211263:gain:3	cn3:11		0.686	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist50kb	9	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn3_s9	0	142	821f360f342182f1bfaba6412cd76398	yes	21764076-22006292:cn3:0.572	21764077-22006292:gain:3	cn3:11		0.610	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist50kb	10	cn123/nocen_runs/cdkn2a/V1_Twist50kb/cn3_s10	0	142	5e7e785ee960b1a3632418eb1be84ff6	yes	518695-38179117:cn2:0.032	none	cn2:11		0.562	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist100kb	1	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn1_s1	0	141	d5594487bad5e3c0670076641a132634	yes	21721555-22006292:cn1:-0.925	21721556-22006292:loss:1	cn1:11		-0.933	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist100kb	2	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn1_s2	0	146	86e7fe6f6acb93a1b87bdb0a2127802f	yes	21967775-22006292:cn1:-0.932	21967776-22006292:loss:1	cn1:11		-0.900	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist100kb	3	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn1_s3	0	144	484aa325645f3a6cb520dba909d42c56	yes	21721555-22006292:cn1:-0.885	21721556-22006292:loss:1	cn1:11		-0.825	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist100kb	4	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn1_s4	0	146	a85f0643ce210515e82cddf331f6d429	yes	21721555-22006292:cn1:-0.959	21721556-22006292:loss:1	cn1:11		-1.009	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist100kb	5	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn1_s5	0	129	ea44d143a5b98ef8bf8974ca6f637263	yes	21967775-22006292:cn1:-0.915	21967776-22006292:loss:1	cn1:11		-0.822	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist100kb	6	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn1_s6	0	126	2b210a8326747d02ee37b1c11abbc9c5	yes	21721555-22006292:cn1:-0.852	21721556-22006292:loss:1	cn1:11		-0.884	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist100kb	7	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn1_s7	0	125	06271127d4ac976bbb584d0334fec452	yes	21721555-22006292:cn1:-0.830	21721556-22006292:loss:1	cn1:11		-0.820	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist100kb	8	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn1_s8	0	126	c2e75c2ed8f7ac7e3dd6589812c7bfb1	yes	21721555-22006292:cn1:-0.949	21721556-22006292:loss:1	cn1:11		-0.926	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist100kb	9	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn1_s9	0	126	4fbae09c61577634fa051736da7602c0	yes	21721555-22006292:cn1:-0.911	21721556-22006292:loss:1	cn1:11		-1.002	10		0
+WG_nocen	cdkn2a	cn1	V1_Twist100kb	10	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn1_s10	0	128	fa6d21ec27b438f7787939dc88ee63d0	yes	21721555-22006292:cn1:-0.930	21721556-22006292:loss:1	cn1:11		-0.934	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist100kb	1	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s1	0	144	1c0f44996cde6a3553ad98ee3e043296	yes	555593-38142208:cn2:0.060	none	cn2:11		0.067	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist100kb	2	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s2	0	146	6649208966eecf5b551d4cc12ecb48b7	yes	555593-38142208:cn2:0.068	none	cn2:11		0.031	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist100kb	3	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s3	0	144	4502517b4a6d05053d6940cc32f8df81	yes	555593-38142208:cn2:0.077	none	cn2:11		0.039	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist100kb	4	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s4	0	146	293c1a421db9b03d24b796f15400b5b4	yes	555593-38142208:cn2:0.079	none	cn2:11		0.060	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist100kb	5	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s5	0	127	baae96ba195b43ade899eda088c609df	yes	555593-38142208:cn2:0.082	none	cn2:11		0.012	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist100kb	6	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s6	0	126	bafa2957ab927f23fa9b47595b7c25c8	yes	555593-38142208:cn2:0.061	none	cn2:11		0.121	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist100kb	7	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s7	0	126	7e91ea751ea4f9e5bbc56d17e4ecd53c	yes	555593-38142208:cn2:0.066	none	cn2:11		0.073	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist100kb	8	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s8	0	127	49e01ae9d3e98d369e1bf1e745ff64fd	yes	555593-38142208:cn2:0.065	none	cn2:11		-0.015	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist100kb	9	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s9	0	127	19686a670bed605423e17fa145bb3a66	yes	555593-38142208:cn2:0.071	none	cn2:11		-0.029	10		0
+WG_nocen	cdkn2a	cn2	V1_Twist100kb	10	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s10	0	127	ff7e0d606a1fa3e3b8029bca412b46db	yes	555593-38142208:cn2:0.061	none	cn2:11		0.012	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist100kb	1	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn3_s1	0	144	2c1f6718b0586fb944412d4829d11927	yes	555593-38142208:cn2:0.082	none	cn2:11		0.511	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist100kb	2	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn3_s2	0	146	acb0c4816f54818549809bf02c9f272f	yes	555593-38142208:cn2:0.091	none	cn2:11		0.650	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist100kb	3	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn3_s3	0	144	1075af938ec616c236a266de56ae3a81	yes	21967775-22211263:cn3:0.497	21967776-22211263:gain:3	cn3:11		0.562	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist100kb	4	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn3_s4	0	146	2d5eda123ef8b8eeb20a2d1702ccce68	yes	21967775-22006292:cn3:0.571	21967776-22006292:gain:3	cn3:11		0.619	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist100kb	5	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn3_s5	0	127	97a2895c004f1c0181a4daa85b0f0cf1	yes	555593-38142208:cn2:0.106	none	cn2:11		0.648	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist100kb	6	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn3_s6	0	126	123ac4dd30405ee7ce9d60b579b95891	yes	21967775-22211263:cn3:0.537	21967776-22211263:gain:3	cn3:11		0.593	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist100kb	7	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn3_s7	0	126	518758d9ff64f7002de4b0f63fad64a5	yes	21967775-22006292:cn3:0.589	21967776-22006292:gain:3	cn3:11		0.671	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist100kb	8	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn3_s8	0	127	f8a5e357adb19978a6c13e94d4229790	yes	21967775-22006292:cn3:0.622	21967776-22006292:gain:3	cn3:11		0.679	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist100kb	9	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn3_s9	0	126	c3b7ff4829a241af5b07234310fa3c73	yes	21967775-22006292:cn3:0.602	21967776-22006292:gain:3	cn3:11		0.615	10		0
+WG_nocen	cdkn2a	cn3	V1_Twist100kb	10	cn123/nocen_runs/cdkn2a/V1_Twist100kb/cn3_s10	0	127	09b17fb078d68a529adc3e3c6d2448a3	yes	555593-38142208:cn2:0.085	none	cn2:11		0.552	10		0
+WG_nocen	ikzf1	cn1	V1	1	cn123/nocen_runs/ikzf1/V1/cn1_s1	0	112	64a53b37edee4596a6fca276cfd28a05	yes	50304648-50393867:cn1:-0.947;50394023-50405117:cn2:-0.119	50304649-50393867:loss:1	cn1:49,cn2:1		-0.899	49		0
+WG_nocen	ikzf1	cn1	V1	2	cn123/nocen_runs/ikzf1/V1/cn1_s2	0	112	8b51877c9a9309f8081418ada2c7db70	yes	50304648-50393867:cn1:-0.905;50394023-50405117:cn2:-0.128	50304649-50393867:loss:1	cn1:49,cn2:1		-0.907	49		0
+WG_nocen	ikzf1	cn1	V1	3	cn123/nocen_runs/ikzf1/V1/cn1_s3	0	114	3c2415ab0b0ed644f397638b11aba677	yes	50304648-50393867:cn1:-0.923;50394023-50405117:cn2:-0.061	50304649-50393867:loss:1	cn1:49,cn2:1		-0.926	49		0
+WG_nocen	ikzf1	cn1	V1	4	cn123/nocen_runs/ikzf1/V1/cn1_s4	0	117	0b8c606f8dc3c6c1a103cfedac89baa7	yes	50304648-50393867:cn1:-0.943;50394023-50405117:cn2:-0.124	50304649-50393867:loss:1	cn1:49,cn2:1		-0.879	49		0
+WG_nocen	ikzf1	cn1	V1	5	cn123/nocen_runs/ikzf1/V1/cn1_s5	0	99	8765a48270181ff9606711e09dbabc1c	yes	50304648-50393867:cn1:-0.946;50394023-50405117:cn2:-0.159	50304649-50393867:loss:1	cn1:49,cn2:1		-0.925	49		0
+WG_nocen	ikzf1	cn1	V1	6	cn123/nocen_runs/ikzf1/V1/cn1_s6	0	98	71f5b171320ee612e3a8bdc15f4713e1	yes	50304648-50394158:cn1:-0.910	50304649-50394158:loss:1	cn1:50		-0.864	49		0
+WG_nocen	ikzf1	cn1	V1	7	cn123/nocen_runs/ikzf1/V1/cn1_s7	0	99	8f10a28dc7bdfab31025169da8f4e0f4	yes	50304648-50394158:cn1:-0.882	50304649-50394158:loss:1	cn1:50		-0.875	49		0
+WG_nocen	ikzf1	cn1	V1	8	cn123/nocen_runs/ikzf1/V1/cn1_s8	0	100	9d46d64aeaa10b3ca3ba61340c845647	yes	50304648-50394158:cn1:-0.957	50304649-50394158:loss:1	cn1:50		-0.921	49		0
+WG_nocen	ikzf1	cn1	V1	9	cn123/nocen_runs/ikzf1/V1/cn1_s9	0	100	dae36dc143f027646fe722dc692c802d	yes	50304648-50394158:cn1:-0.919	50304649-50394158:loss:1	cn1:50		-0.871	49		0
+WG_nocen	ikzf1	cn1	V1	10	cn123/nocen_runs/ikzf1/V1/cn1_s10	0	93	25be35270819988a2a72ba26af174888	yes	50304648-50394158:cn1:-0.939	50304649-50394158:loss:1	cn1:50		-0.916	49		0
+WG_nocen	ikzf1	cn2	V1	1	cn123/nocen_runs/shared/V1/cn2_s1	0	111	58a2fe2cd41e0763947e8d2e67ca6920	yes	2906109-50405117:cn2:-0.014	none	cn2:50		0.012	49		0
+WG_nocen	ikzf1	cn2	V1	2	cn123/nocen_runs/shared/V1/cn2_s2	0	111	e46b99382cc30346ae26ca6253329665	yes	2906109-50405117:cn2:-0.014	none	cn2:50		0.049	49		0
+WG_nocen	ikzf1	cn2	V1	3	cn123/nocen_runs/shared/V1/cn2_s3	0	114	6747dc9576d279c4df2e65cc817ef777	yes	2906109-50405117:cn2:-0.019	none	cn2:50		0.003	49		0
+WG_nocen	ikzf1	cn2	V1	4	cn123/nocen_runs/shared/V1/cn2_s4	0	117	0f640741f1256eb01664809b88feb21c	yes	2906109-50405117:cn2:-0.017	none	cn2:50		0.069	49		0
+WG_nocen	ikzf1	cn2	V1	5	cn123/nocen_runs/shared/V1/cn2_s5	0	98	7f206f45ac8c7651369179b63fb48bd2	yes	2906109-50405117:cn2:-0.025	none	cn2:50		0.050	49		0
+WG_nocen	ikzf1	cn2	V1	6	cn123/nocen_runs/shared/V1/cn2_s6	0	99	1d7893e9a7d3ed19f56e6c8137c7b54c	yes	2906109-50405117:cn2:-0.014	none	cn2:50		0.044	49		0
+WG_nocen	ikzf1	cn2	V1	7	cn123/nocen_runs/shared/V1/cn2_s7	0	98	957edbed0838ec62242f34882e5022d1	yes	2906109-50405117:cn2:0.001	none	cn2:50		0.060	49		0
+WG_nocen	ikzf1	cn2	V1	8	cn123/nocen_runs/shared/V1/cn2_s8	0	98	821df4add7ce163205129b368901129c	yes	2906109-50405117:cn2:-0.038	none	cn2:50		0.013	49		0
+WG_nocen	ikzf1	cn2	V1	9	cn123/nocen_runs/shared/V1/cn2_s9	0	100	6101c7590314549d7b1358c938f60c9b	yes	2906109-50405117:cn2:-0.010	none	cn2:50		0.052	49		0
+WG_nocen	ikzf1	cn2	V1	10	cn123/nocen_runs/shared/V1/cn2_s10	0	92	6b5d7729d8ad36b9f7137d243f8c6c77	yes	2906109-50405117:cn2:-0.025	none	cn2:50		0.053	49		0
+WG_nocen	ikzf1	cn3	V1	1	cn123/nocen_runs/ikzf1/V1/cn3_s1	0	112	960ae1b1cf030ae11873d7fc395e013b	yes	2906109-50304983:cn2:-0.048;50305533-50396033:cn3:0.615	50305534-50396033:gain:3	cn2:1,cn3:49		0.618	49		0
+WG_nocen	ikzf1	cn3	V1	2	cn123/nocen_runs/ikzf1/V1/cn3_s2	0	112	be2b07177c8fc409a65eb7c0b5b8a6e4	yes	2906109-50304983:cn2:-0.070;50305533-50396033:cn3:0.598	50305534-50396033:gain:3	cn2:1,cn3:49		0.564	49		0
+WG_nocen	ikzf1	cn3	V1	3	cn123/nocen_runs/ikzf1/V1/cn3_s3	0	113	6a4d46aa4680d2c247964dbd99ba10e8	yes	2906109-50304983:cn2:-0.076;50305533-50396033:cn3:0.624	50305534-50396033:gain:3	cn2:1,cn3:49		0.599	49		0
+WG_nocen	ikzf1	cn3	V1	4	cn123/nocen_runs/ikzf1/V1/cn3_s4	0	117	a909e49d28ea86d40cee7b0157b0f47f	yes	2906109-50304983:cn2:-0.073;50305533-50396033:cn3:0.592	50305534-50396033:gain:3	cn2:1,cn3:49		0.619	49		0
+WG_nocen	ikzf1	cn3	V1	5	cn123/nocen_runs/ikzf1/V1/cn3_s5	0	97	bbaf52cebd5033180fb586ecb9b0e38e	yes	2906109-50304983:cn2:-0.068;50305533-50396033:cn3:0.572	50305534-50396033:gain:3	cn2:1,cn3:49		0.594	49		0
+WG_nocen	ikzf1	cn3	V1	6	cn123/nocen_runs/ikzf1/V1/cn3_s6	0	99	2af14fe048ffd1b7eee6ea139616318f	yes	2906109-50304983:cn2:-0.058;50305533-50396033:cn3:0.627	50305534-50396033:gain:3	cn2:1,cn3:49		0.665	49		0
+WG_nocen	ikzf1	cn3	V1	7	cn123/nocen_runs/ikzf1/V1/cn3_s7	0	99	199b7247938c30a07fe17720f07a19e0	yes	2906109-50304983:cn2:-0.059;50305533-50396033:cn3:0.602	50305534-50396033:gain:3	cn2:1,cn3:49		0.612	49		0
+WG_nocen	ikzf1	cn3	V1	8	cn123/nocen_runs/ikzf1/V1/cn3_s8	0	100	b1d08c11867d714958a5de4a2e2c38c5	yes	2906109-50304983:cn2:-0.058;50305533-50396033:cn3:0.565	50305534-50396033:gain:3	cn2:1,cn3:49		0.599	49		0
+WG_nocen	ikzf1	cn3	V1	9	cn123/nocen_runs/ikzf1/V1/cn3_s9	0	100	20567f1afddaf5f42c8db31be3458b62	yes	2906109-50304983:cn2:-0.061;50305533-50396033:cn3:0.622	50305534-50396033:gain:3	cn2:1,cn3:49		0.651	49		0
+WG_nocen	ikzf1	cn3	V1	10	cn123/nocen_runs/ikzf1/V1/cn3_s10	0	92	208572f4a3b1b23289d9d34e5efa20a8	yes	2906109-50304983:cn2:-0.082;50305533-50396033:cn3:0.595	50305534-50396033:gain:3	cn2:1,cn3:49		0.606	49		0
+WG_nocen	ikzf1	cn1	V1_Twist25kb	1	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn1_s1	0	228	69ad822e99fb699e315eb5412b9a4c3e	yes	50283176-50393867:cn1:-0.962;50394023-53148974:cn2:-0.084	50283177-50393867:loss:1	cn1:49,cn2:1	cn1:2	-0.848	49	-1.502	2
+WG_nocen	ikzf1	cn1	V1_Twist25kb	2	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn1_s2	0	216	a906700d146542713dfc874029ea609d	yes	50283176-50394158:cn1:-0.927	50283177-50394158:loss:1	cn1:50	cn1:2	-0.901	49	-1.514	2
+WG_nocen	ikzf1	cn1	V1_Twist25kb	3	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn1_s3	0	216	900332e663cb1d61264e6f8d4726758d	yes	50283176-50393867:cn1:-0.960;50394023-53148974:cn2:-0.076	50283177-50393867:loss:1	cn1:49,cn2:1	cn1:2	-0.883	49	-1.715	2
+WG_nocen	ikzf1	cn1	V1_Twist25kb	4	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn1_s4	0	218	c4b28d18d91f64584a5cac0cd4eacccf	yes	50283176-50393867:cn1:-0.979;50394023-53148974:cn2:-0.072	50283177-50393867:loss:1	cn1:49,cn2:1	cn1:2	-0.925	49	-1.988	2
+WG_nocen	ikzf1	cn1	V1_Twist25kb	5	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn1_s5	0	221	06e029c2e709b94a0111123bf740ec4a	yes	50283176-50393867:cn1:-0.965;50394023-53148974:cn2:-0.099	50283177-50393867:loss:1	cn1:49,cn2:1	cn1:2	-0.919	49	-1.558	2
+WG_nocen	ikzf1	cn1	V1_Twist25kb	6	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn1_s6	0	195	1fb6f90ab1c1423ba7b11acf380ada45	yes	50283176-50394158:cn1:-0.938	50283177-50394158:loss:1	cn1:50	cn1:2	-0.868	49	-1.802	2
+WG_nocen	ikzf1	cn1	V1_Twist25kb	7	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn1_s7	0	194	4480e1e8c4b041e5011d64b0c357ba8b	yes	50283176-50394158:cn1:-0.903	50283177-50394158:loss:1	cn1:50	cn1:2	-0.872	49	-1.557	2
+WG_nocen	ikzf1	cn1	V1_Twist25kb	8	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn1_s8	0	195	22cd3c4f3c78ad13c411c681c6d1d66a	yes	50283176-50394158:cn1:-0.968	50283177-50394158:loss:1	cn1:50	cn1:2	-0.901	49	-1.496	2
+WG_nocen	ikzf1	cn1	V1_Twist25kb	9	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn1_s9	0	195	23127d30d6c3e574ffa732064c48eb0a	yes	50283176-50394158:cn1:-0.943	50283177-50394158:loss:1	cn1:50	cn1:2	-0.868	49	-1.519	2
+WG_nocen	ikzf1	cn1	V1_Twist25kb	10	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn1_s10	0	194	0adac1ffdadeb6b11d9a4c5179f41fc6	yes	50283176-50394158:cn1:-0.948	50283177-50394158:loss:1	cn1:50	cn1:2	-0.887	49	-1.548	2
+WG_nocen	ikzf1	cn2	V1_Twist25kb	1	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s1	0	228	1cced924488c2b75bcd2b0081858c2cf	yes	57173-53148974:cn2:-0.018	none	cn2:50	cn2:2	0.030	49	-0.101	2
+WG_nocen	ikzf1	cn2	V1_Twist25kb	2	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s2	0	216	6f98e18b583276cf31321f72cbe68a6f	yes	57173-53148974:cn2:-0.029	none	cn2:50	cn2:2	0.078	49	-0.060	2
+WG_nocen	ikzf1	cn2	V1_Twist25kb	3	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s3	0	216	602b4df276e880323176be35502a3f95	yes	57173-53148974:cn2:-0.034	none	cn2:50	cn2:2	0.057	49	-0.323	2
+WG_nocen	ikzf1	cn2	V1_Twist25kb	4	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s4	0	219	561b4111c14aa9e3ad47e3e5300c7ff1	yes	57173-53148974:cn2:-0.026	none	cn2:50	cn2:2	0.091	49	-0.355	2
+WG_nocen	ikzf1	cn2	V1_Twist25kb	5	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s5	0	212	73a858e427323f502d331e8343fafc6e	yes	57173-53148974:cn2:-0.031	none	cn2:50	cn2:2	0.069	49	-0.083	2
+WG_nocen	ikzf1	cn2	V1_Twist25kb	6	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s6	0	195	6c6bc3b8837b277434ac8f148b941844	yes	57173-53148974:cn2:-0.029	none	cn2:50	cn2:2	0.084	49	-0.151	2
+WG_nocen	ikzf1	cn2	V1_Twist25kb	7	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s7	0	194	4952e0cfd52c0c9be3fb0a3c3734ed57	yes	57173-53148974:cn2:-0.016	none	cn2:50	cn2:2	0.064	49	-0.057	2
+WG_nocen	ikzf1	cn2	V1_Twist25kb	8	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s8	0	193	31d0ba808e996b00da8bb009db25e2dc	yes	57173-53148974:cn2:-0.026	none	cn2:50	cn2:2	0.036	49	-0.139	2
+WG_nocen	ikzf1	cn2	V1_Twist25kb	9	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s9	0	195	d7be7df190d0522bebc14894e076de79	yes	57173-53148974:cn2:-0.027	none	cn2:50	cn2:2	0.084	49	-0.043	2
+WG_nocen	ikzf1	cn2	V1_Twist25kb	10	cn123/nocen_runs/shared/V1_Twist25kb/cn2_s10	0	195	5e40e721b83750741e9203a295a3a35e	yes	57173-53148974:cn2:-0.029	none	cn2:50	cn2:2	0.089	49	-0.051	2
+WG_nocen	ikzf1	cn3	V1_Twist25kb	1	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn3_s1	0	227	0606b66f6a801dc93187e1f486b606a0	yes	57173-50304983:cn2:-0.018;50305533-50396033:cn3:0.638	50305534-50396033:gain:3	cn2:1,cn3:49	cn2:1,cn3:1	0.640	49	-0.036	2
+WG_nocen	ikzf1	cn3	V1_Twist25kb	2	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn3_s2	0	216	60356dcd4f19bee48f3a2609fefe86c3	yes	57173-50304983:cn2:-0.028;50305533-50396033:cn3:0.628	50305534-50396033:gain:3	cn2:1,cn3:49	cn2:1,cn3:1	0.614	49	0.315	2
+WG_nocen	ikzf1	cn3	V1_Twist25kb	3	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn3_s3	0	215	c00a0816d6a37dbee17fdaf10127f090	yes	57173-50304983:cn2:-0.035;50305533-50396033:cn3:0.639	50305534-50396033:gain:3	cn2:1,cn3:49	cn2:1,cn3:1	0.654	49	-0.041	2
+WG_nocen	ikzf1	cn3	V1_Twist25kb	4	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn3_s4	0	219	2c4367eeece75cf020aceb2dac2bef84	yes	57173-50304983:cn2:-0.027;50305533-50396033:cn3:0.617	50305534-50396033:gain:3	cn2:1,cn3:49	cn2:1,cn3:1	0.667	49	0.015	2
+WG_nocen	ikzf1	cn3	V1_Twist25kb	5	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn3_s5	0	217	e165b499cb6d8876cfd07c524a6cb0b9	yes	57173-50304983:cn2:-0.030;50305533-50396033:cn3:0.605	50305534-50396033:gain:3	cn2:1,cn3:49	cn2:1,cn3:1	0.655	49	0.168	2
+WG_nocen	ikzf1	cn3	V1_Twist25kb	6	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn3_s6	0	195	2a5972edb3d3d46d8ea6cc5ddecbcdb2	yes	57173-50304983:cn2:-0.029;50305533-50396033:cn3:0.666	50305534-50396033:gain:3	cn2:1,cn3:49	cn2:1,cn3:1	0.692	49	0.136	2
+WG_nocen	ikzf1	cn3	V1_Twist25kb	7	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn3_s7	0	193	3359a24d6810d22e3d708a21c906494f	yes	57173-50304983:cn2:-0.020;50305533-50396033:cn3:0.637	50305534-50396033:gain:3	cn2:1,cn3:49	cn2:1,cn3:1	0.687	49	-0.148	2
+WG_nocen	ikzf1	cn3	V1_Twist25kb	8	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn3_s8	0	192	9d6669da0afa72724f09b4e1d65c6aa0	yes	57173-50304983:cn2:-0.024;50305533-50396033:cn3:0.612	50305534-50396033:gain:3	cn2:1,cn3:49	cn2:1,cn3:1	0.633	49	0.275	2
+WG_nocen	ikzf1	cn3	V1_Twist25kb	9	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn3_s9	0	194	8476f838e48b503e1f16571fe83684df	yes	57173-50304983:cn2:-0.027;50305533-50396033:cn3:0.645	50305534-50396033:gain:3	cn2:1,cn3:49	cn2:1,cn3:1	0.680	49	0.253	2
+WG_nocen	ikzf1	cn3	V1_Twist25kb	10	cn123/nocen_runs/ikzf1/V1_Twist25kb/cn3_s10	0	194	922f4f8fbd6b409d911b08461b392b0c	yes	57173-50304983:cn2:-0.031;50305533-50396033:cn3:0.634	50305534-50396033:gain:3	cn2:1,cn3:49	cn2:1,cn3:1	0.654	49	0.177	2
+WG_nocen	ikzf1	cn1	V1_Twist50kb	1	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn1_s1	0	165	1ca3108d619f28025914ac9f610454cb	yes	50304648-50393867:cn1:-0.943;50394023-53120118:cn2:-0.087	50304649-50393867:loss:1	cn1:49,cn2:1		-0.872	49		0
+WG_nocen	ikzf1	cn1	V1_Twist50kb	2	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn1_s2	0	159	721bcd679c402830f388ff48104c148d	yes	50304648-50394158:cn1:-0.905	50304649-50394158:loss:1	cn1:50		-0.898	49		0
+WG_nocen	ikzf1	cn1	V1_Twist50kb	3	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn1_s3	0	162	dc2ff06aa0ce45f025d2f5b4e444fc23	yes	50304648-50393867:cn1:-0.924;50394023-53120118:cn2:-0.082	50304649-50393867:loss:1	cn1:49,cn2:1		-0.874	49		0
+WG_nocen	ikzf1	cn1	V1_Twist50kb	4	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn1_s4	0	162	d306b743f0728acbe71568b9f63dbcd6	yes	50304648-50393867:cn1:-0.937;50394023-53120118:cn2:-0.102	50304649-50393867:loss:1	cn1:49,cn2:1		-0.907	49		0
+WG_nocen	ikzf1	cn1	V1_Twist50kb	5	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn1_s5	0	159	3fc959bb8950e81cfb872a81cbf0e075	yes	50304648-50393867:cn1:-0.938;50394023-53120118:cn2:-0.107	50304649-50393867:loss:1	cn1:49,cn2:1		-0.904	49		0
+WG_nocen	ikzf1	cn1	V1_Twist50kb	6	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn1_s6	0	142	453b682c871a1e693dd4ab835c1c9470	yes	50304648-50394158:cn1:-0.911	50304649-50394158:loss:1	cn1:50		-0.871	49		0
+WG_nocen	ikzf1	cn1	V1_Twist50kb	7	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn1_s7	0	142	6a35dd54ac6773bff55a5661f3b4e8c2	yes	50304648-50394158:cn1:-0.884	50304649-50394158:loss:1	cn1:50		-0.881	49		0
+WG_nocen	ikzf1	cn1	V1_Twist50kb	8	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn1_s8	0	141	33bb0328c44f1ef66f334600d00fec5d	yes	50304648-50394158:cn1:-0.944	50304649-50394158:loss:1	cn1:50		-0.905	49		0
+WG_nocen	ikzf1	cn1	V1_Twist50kb	9	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn1_s9	0	143	5dca71527378e72523ff3b1da6266794	yes	50304648-50394158:cn1:-0.922	50304649-50394158:loss:1	cn1:50		-0.882	49		0
+WG_nocen	ikzf1	cn1	V1_Twist50kb	10	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn1_s10	0	142	d8c1548bbb83a35526bac60f4bfd531c	yes	50304648-50394158:cn1:-0.929	50304649-50394158:loss:1	cn1:50		-0.916	49		0
+WG_nocen	ikzf1	cn2	V1_Twist50kb	1	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s1	0	161	094d578bf599504ba59e6095e7b2534a	yes	82811-53120118:cn2:-0.003	none	cn2:50		0.027	49		0
+WG_nocen	ikzf1	cn2	V1_Twist50kb	2	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s2	0	166	ce7a9d1d86e01e62ac3526bf63ed5a1b	yes	82811-53120118:cn2:-0.023	none	cn2:50		0.065	49		0
+WG_nocen	ikzf1	cn2	V1_Twist50kb	3	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s3	0	165	32ef4d67992b512b7ccd2b27daaf5edd	yes	82811-53120118:cn2:-0.038	none	cn2:50		0.059	49		0
+WG_nocen	ikzf1	cn2	V1_Twist50kb	4	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s4	0	166	c7b6534b51c316489e646e9ea27085a0	yes	82811-53120118:cn2:-0.021	none	cn2:50		0.081	49		0
+WG_nocen	ikzf1	cn2	V1_Twist50kb	5	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s5	0	148	2479e8f6ab67c5724c77d1c504a68b0a	yes	82811-53120118:cn2:-0.025	none	cn2:50		0.068	49		0
+WG_nocen	ikzf1	cn2	V1_Twist50kb	6	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s6	0	145	7cf12c338bd3e1c93f6f0fb2666fe949	yes	82811-53120118:cn2:-0.023	none	cn2:50		0.044	49		0
+WG_nocen	ikzf1	cn2	V1_Twist50kb	7	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s7	0	145	1e0e11e8fad6e04215d4813feb9421e0	yes	82811-53120118:cn2:-0.011	none	cn2:50		0.065	49		0
+WG_nocen	ikzf1	cn2	V1_Twist50kb	8	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s8	0	145	9ec558f14e35e7573b1c49713cc2fc54	yes	82811-53120118:cn2:-0.028	none	cn2:50		0.048	49		0
+WG_nocen	ikzf1	cn2	V1_Twist50kb	9	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s9	0	145	4b8dccb26067ece8b45e4d12ab99e8b1	yes	82811-53120118:cn2:-0.029	none	cn2:50		0.070	49		0
+WG_nocen	ikzf1	cn2	V1_Twist50kb	10	cn123/nocen_runs/shared/V1_Twist50kb/cn2_s10	0	145	00996f94c0668963af90494fd8edd779	yes	82811-53120118:cn2:-0.029	none	cn2:50		0.092	49		0
+WG_nocen	ikzf1	cn3	V1_Twist50kb	1	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn3_s1	0	163	51ccc9930d1780f17f39a7387278e6ad	yes	82811-50304983:cn2:-0.001;50305533-50396033:cn3:0.636	50305534-50396033:gain:3	cn2:1,cn3:49		0.641	49		0
+WG_nocen	ikzf1	cn3	V1_Twist50kb	2	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn3_s2	0	166	fd84f78935e8da4bd663e1188191a635	yes	82811-50304983:cn2:-0.027;50305533-50396033:cn3:0.623	50305534-50396033:gain:3	cn2:1,cn3:49		0.570	49		0
+WG_nocen	ikzf1	cn3	V1_Twist50kb	3	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn3_s3	0	165	8b458f23a6a9867620233602ee05371d	yes	82811-50304983:cn2:-0.043;50305533-50396033:cn3:0.648	50305534-50396033:gain:3	cn2:1,cn3:49		0.670	49		0
+WG_nocen	ikzf1	cn3	V1_Twist50kb	4	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn3_s4	0	166	c9cfb4f0e8d602c7a7b9e0a8a9f8571b	yes	82811-50304983:cn2:-0.023;50305533-50396033:cn3:0.620	50305534-50396033:gain:3	cn2:1,cn3:49		0.650	49		0
+WG_nocen	ikzf1	cn3	V1_Twist50kb	5	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn3_s5	0	148	29f3fe33f89a4684faf2b5a60315e4f9	yes	82811-50304983:cn2:-0.026;50305533-50396033:cn3:0.601	50305534-50396033:gain:3	cn2:1,cn3:49		0.661	49		0
+WG_nocen	ikzf1	cn3	V1_Twist50kb	6	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn3_s6	0	144	ce4a2fecca6ab7c435b8f04a27262728	yes	82811-50304983:cn2:-0.025;50305533-50396033:cn3:0.658	50305534-50396033:gain:3	cn2:1,cn3:49		0.675	49		0
+WG_nocen	ikzf1	cn3	V1_Twist50kb	7	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn3_s7	0	144	7a7cfe6c812d2237425b3d94c30cfde8	yes	82811-50304983:cn2:-0.018;50305533-50396033:cn3:0.628	50305534-50396033:gain:3	cn2:1,cn3:49		0.659	49		0
+WG_nocen	ikzf1	cn3	V1_Twist50kb	8	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn3_s8	0	146	563c922c0899f678538f8718a778547a	yes	82811-50304983:cn2:-0.027;50305533-50396033:cn3:0.604	50305534-50396033:gain:3	cn2:1,cn3:49		0.657	49		0
+WG_nocen	ikzf1	cn3	V1_Twist50kb	9	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn3_s9	0	145	851532d0848bb6ebb08fe1533397b740	yes	82811-50304983:cn2:-0.032;50305533-50396033:cn3:0.638	50305534-50396033:gain:3	cn2:1,cn3:49		0.680	49		0
+WG_nocen	ikzf1	cn3	V1_Twist50kb	10	cn123/nocen_runs/ikzf1/V1_Twist50kb/cn3_s10	0	145	8866f27eda3acb81b701d85b4e45f85c	yes	82811-50304983:cn2:-0.034;50305533-50396033:cn3:0.623	50305534-50396033:gain:3	cn2:1,cn3:49		0.641	49		0
+WG_nocen	ikzf1	cn1	V1_Twist100kb	1	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn1_s1	0	143	92b2cf2c03d222e52da6731ba5e29880	yes	50304648-50393867:cn1:-0.951;50394023-53120118:cn2:-0.017	50304649-50393867:loss:1	cn1:49,cn2:1		-0.897	49		0
+WG_nocen	ikzf1	cn1	V1_Twist100kb	2	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn1_s2	0	145	122aaa1da49a71754c9afdb4d7ece959	yes	50304648-50394158:cn1:-0.908	50304649-50394158:loss:1	cn1:50		-0.906	49		0
+WG_nocen	ikzf1	cn1	V1_Twist100kb	3	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn1_s3	0	144	190605c195303590b7544a4bb32ad799	yes	50304648-50393867:cn1:-0.932;50394023-53120118:cn2:0.023	50304649-50393867:loss:1	cn1:49,cn2:1		-0.896	49		0
+WG_nocen	ikzf1	cn1	V1_Twist100kb	4	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn1_s4	0	145	3791a76761fa8ccf3e25956d341bbab1	yes	50304648-50393867:cn1:-0.936;50394023-53120118:cn2:0.005	50304649-50393867:loss:1	cn1:49,cn2:1		-0.902	49		0
+WG_nocen	ikzf1	cn1	V1_Twist100kb	5	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn1_s5	0	128	e941ed406a8e65a90e9a8a225ad9f99c	yes	50304648-50393867:cn1:-0.943;50394023-53120118:cn2:-0.012	50304649-50393867:loss:1	cn1:49,cn2:1		-0.905	49		0
+WG_nocen	ikzf1	cn1	V1_Twist100kb	6	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn1_s6	0	126	1c86a2f5b4ff6f88ba739e930633ed75	yes	50304648-50394158:cn1:-0.912	50304649-50394158:loss:1	cn1:50		-0.870	49		0
+WG_nocen	ikzf1	cn1	V1_Twist100kb	7	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn1_s7	0	126	19eb7ef9eb8f0a56c33670c76cc3193b	yes	50304648-50394158:cn1:-0.890	50304649-50394158:loss:1	cn1:50		-0.904	49		0
+WG_nocen	ikzf1	cn1	V1_Twist100kb	8	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn1_s8	0	126	5e0049c47fb4d5c98e2e493651ba1892	yes	50304648-50394158:cn1:-0.959	50304649-50394158:loss:1	cn1:50		-0.925	49		0
+WG_nocen	ikzf1	cn1	V1_Twist100kb	9	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn1_s9	0	126	3ba6f1b5e6ee424521a691791add460d	yes	50304648-50394158:cn1:-0.923	50304649-50394158:loss:1	cn1:50		-0.886	49		0
+WG_nocen	ikzf1	cn1	V1_Twist100kb	10	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn1_s10	0	126	39a0351439ed86e95376f10117b8f22f	yes	50304648-50394158:cn1:-0.928	50304649-50394158:loss:1	cn1:50		-0.896	49		0
+WG_nocen	ikzf1	cn2	V1_Twist100kb	1	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s1	0	144	1c0f44996cde6a3553ad98ee3e043296	yes	1307458-53120118:cn2:-0.008	none	cn2:50		0.022	49		0
+WG_nocen	ikzf1	cn2	V1_Twist100kb	2	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s2	0	146	6649208966eecf5b551d4cc12ecb48b7	yes	1307458-53120118:cn2:-0.016	none	cn2:50		0.063	49		0
+WG_nocen	ikzf1	cn2	V1_Twist100kb	3	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s3	0	144	4502517b4a6d05053d6940cc32f8df81	yes	1307458-53120118:cn2:-0.012	none	cn2:50		0.033	49		0
+WG_nocen	ikzf1	cn2	V1_Twist100kb	4	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s4	0	146	293c1a421db9b03d24b796f15400b5b4	yes	1307458-53120118:cn2:-0.018	none	cn2:50		0.061	49		0
+WG_nocen	ikzf1	cn2	V1_Twist100kb	5	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s5	0	127	baae96ba195b43ade899eda088c609df	yes	1307458-53120118:cn2:-0.011	none	cn2:50		0.046	49		0
+WG_nocen	ikzf1	cn2	V1_Twist100kb	6	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s6	0	126	bafa2957ab927f23fa9b47595b7c25c8	yes	1307458-53120118:cn2:-0.016	none	cn2:50		0.035	49		0
+WG_nocen	ikzf1	cn2	V1_Twist100kb	7	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s7	0	126	7e91ea751ea4f9e5bbc56d17e4ecd53c	yes	1307458-53120118:cn2:-0.005	none	cn2:50		0.068	49		0
+WG_nocen	ikzf1	cn2	V1_Twist100kb	8	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s8	0	127	49e01ae9d3e98d369e1bf1e745ff64fd	yes	1307458-53120118:cn2:-0.016	none	cn2:50		0.011	49		0
+WG_nocen	ikzf1	cn2	V1_Twist100kb	9	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s9	0	127	19686a670bed605423e17fa145bb3a66	yes	1307458-53120118:cn2:-0.017	none	cn2:50		0.059	49		0
+WG_nocen	ikzf1	cn2	V1_Twist100kb	10	cn123/nocen_runs/shared/V1_Twist100kb/cn2_s10	0	127	ff7e0d606a1fa3e3b8029bca412b46db	yes	1307458-53120118:cn2:-0.010	none	cn2:50		0.083	49		0
+WG_nocen	ikzf1	cn3	V1_Twist100kb	1	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn3_s1	0	144	2780c8f11437b2ac124207348b14c446	yes	1307458-50304983:cn2:-0.016;50305533-50396033:cn3:0.624	50305534-50396033:gain:3	cn2:1,cn3:49		0.625	49		0
+WG_nocen	ikzf1	cn3	V1_Twist100kb	2	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn3_s2	0	145	99ac0143bfa308daa076bae011346364	yes	1307458-50304983:cn2:-0.036;50305533-50396033:cn3:0.616	50305534-50396033:gain:3	cn2:1,cn3:49		0.601	49		0
+WG_nocen	ikzf1	cn3	V1_Twist100kb	3	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn3_s3	0	144	8ad3cc9b72beca9a0471a75e902838e7	yes	1307458-50304983:cn2:-0.038;50305533-50396033:cn3:0.637	50305534-50396033:gain:3	cn2:1,cn3:49		0.634	49		0
+WG_nocen	ikzf1	cn3	V1_Twist100kb	4	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn3_s4	0	147	da1d3038f65a2b07959da77666ffb775	yes	1307458-50304983:cn2:-0.045;50305533-50396033:cn3:0.610	50305534-50396033:gain:3	cn2:1,cn3:49		0.618	49		0
+WG_nocen	ikzf1	cn3	V1_Twist100kb	5	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn3_s5	0	127	1eb0380c1ecb8779c23578b283b68a5f	yes	1307458-50304983:cn2:-0.029;50305533-50396033:cn3:0.593	50305534-50396033:gain:3	cn2:1,cn3:49		0.645	49		0
+WG_nocen	ikzf1	cn3	V1_Twist100kb	6	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn3_s6	0	126	249038b4712c6ddfa2ab6d67190b9ff0	yes	1307458-50304983:cn2:-0.036;50305533-50396033:cn3:0.648	50305534-50396033:gain:3	cn2:1,cn3:49		0.678	49		0
+WG_nocen	ikzf1	cn3	V1_Twist100kb	7	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn3_s7	0	126	1c2c857d50731b0b910b7ce01313ac12	yes	1307458-50304983:cn2:-0.030;50305533-50396033:cn3:0.619	50305534-50396033:gain:3	cn2:1,cn3:49		0.638	49		0
+WG_nocen	ikzf1	cn3	V1_Twist100kb	8	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn3_s8	0	128	cb4600dca48295b3a920abb1f146356c	yes	1307458-50304983:cn2:-0.021;50305533-50396033:cn3:0.587	50305534-50396033:gain:3	cn2:1,cn3:49		0.620	49		0
+WG_nocen	ikzf1	cn3	V1_Twist100kb	9	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn3_s9	0	127	d16df32248aa00388e2f9fd47de23b0b	yes	1307458-50304983:cn2:-0.042;50305533-50396033:cn3:0.630	50305534-50396033:gain:3	cn2:1,cn3:49		0.645	49		0
+WG_nocen	ikzf1	cn3	V1_Twist100kb	10	cn123/nocen_runs/ikzf1/V1_Twist100kb/cn3_s10	0	127	5401b3a03677c42f16350b69e3ffdb7f	yes	1307458-50304983:cn2:-0.031;50305533-50396033:cn3:0.617	50305534-50396033:gain:3	cn2:1,cn3:49		0.617	49		0

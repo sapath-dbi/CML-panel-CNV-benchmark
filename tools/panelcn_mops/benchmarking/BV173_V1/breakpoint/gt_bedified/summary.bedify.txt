@@ -1,0 +1,17 @@
+input gt           : scoring_truth/BV173.truth.tsv
+input bed          : truth/panels/V1.bed
+bed normalized     : 3128 raw -> 3128 unified (overlap 0, book-ended 0)
+normalized bed out : tools/panelcn_mops/benchmarking/BV173_V1/breakpoint/gt_bedified/normalized_capture.bed
+cnv types kept     : ['gain', 'loss']
+exon reportability : OFF
+output dir         : tools/panelcn_mops/benchmarking/BV173_V1/breakpoint/gt_bedified
+gt events (raw)    : 539
+  type-excluded    : 0
+  entering bedify  : 539
+kept (bedified)    : 23  (reportable truth used by ALL metrics)
+  start snapped    : 23
+  end   snapped    : 22
+dropped out-of-cov : 193  (incl. chr-not-in-bed: 0)
+dropped intronic   : 323  (snapped into a capture gap)
+dropped non-exonic : 0  (in capture, off every canonical exon)
+collapsed duplicate: 0  (distinct truth events snapped onto identical coords; collapsed so the recall denominator counts events, not rows)

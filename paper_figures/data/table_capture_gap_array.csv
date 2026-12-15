@@ -1,0 +1,13 @@
+Tool,Events outside capture regions in BV173 and OM9;22,Overlapping an SNP array event of the same type,Matched to an SNP array event
+CNVkit,0,0,0
+Control-FREEC,0,0,0
+CNV-Z,0,0,0
+DECoN,0,0,0
+ExomeDepth,0,0,0
+panelcn.MOPS,0,0,0
+exomeCopy,0,0,0
+ClinCNV,0,0,0
+SavvyCNV,4,1,0
+CODEX2,0,0,0
+Manta,2,0,0
+DELLY,169,11,0

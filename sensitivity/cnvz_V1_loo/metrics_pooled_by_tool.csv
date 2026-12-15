@@ -1,0 +1,4 @@
+tool,type,TP,FN,FP,precision,recall,f1
+cnv_z,all,16,72,839,0.0187,0.1818,0.0339
+cnv_z,gain,9,52,539,0.0164,0.1475,0.0296
+cnv_z,loss,7,20,300,0.0228,0.2593,0.0419

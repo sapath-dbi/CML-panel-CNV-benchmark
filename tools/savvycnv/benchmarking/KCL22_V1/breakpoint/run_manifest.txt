@@ -1,0 +1,10 @@
+cnvbench version : 690e7bcdd4d348d7a1ba5c0202ebf6b357e76b7d
+SOURCE           : caller_events/savvycnv/KCL22_V1.tsv | 1418 bytes | 38 lines | sha256 ccf3e83451709cc77966be80dd655b6564d99b18cc20fd5dd6a5cfa69bbd4c41
+INPUT            : tools/savvycnv/benchmarking/KCL22_V1/input.tsv | 0 bytes | 0 lines | sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+OFF-TARGET       : tools/savvycnv/benchmarking/KCL22_V1/off_target.tsv | 1833 bytes | 37 lines | sha256 781e3c14575c8c16f4e6567cc0e3d12070673fc67fbf81710c36cddfc0e9e52e
+GT               : scoring_truth/KCL22.truth.tsv | 24265 bytes | 594 lines | sha256 b3279710393b1a0066946bad0cf7768e190b143c167fd707978399b82be89d56
+BED              : truth/panels/V1.bed | 93257 bytes | 3128 lines | sha256 bd1f227407a1c634d5e4e3b02a9d205d81850d948e1cdab41059be9fe5f71866
+EXCLUDED CALLS   : 0
+OFF-TARGET CALLS : 37
+python scripts/cnv-benchmark/cnvbench/bedify.py --gt scoring_truth/KCL22.truth.tsv --bed truth/panels/V1.bed --out-dir tools/savvycnv/benchmarking/KCL22_V1/breakpoint/gt_bedified --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/evaluate.py --truth tools/savvycnv/benchmarking/KCL22_V1/breakpoint/gt_bedified/bedified.tsv --input tools/savvycnv/benchmarking/KCL22_V1/input.tsv --out-dir tools/savvycnv/benchmarking/KCL22_V1/breakpoint/eval_breakpoint --tol 50 --cnv-types gain,loss

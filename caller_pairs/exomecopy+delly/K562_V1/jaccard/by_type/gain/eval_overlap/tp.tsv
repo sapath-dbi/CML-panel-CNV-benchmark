@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00013	chr22	22676532	23182073	gain	NA	K562_V1_exomecopy+delly	raw:chr22:22333852-23290873(0.528)

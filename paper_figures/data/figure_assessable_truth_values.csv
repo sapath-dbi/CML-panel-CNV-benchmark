@@ -1,0 +1,5 @@
+library,name,wgs_events,detectable_events,detectable_percent,out_of_capture,capture_gap,collapsed,captured_bases_in_truth,gain,loss,CN0,CN1,CN3,CN4,CN5,CN6+,<1 kb,1-10 kb,10-100 kb,>=100 kb
+BV173_V1,BV173,539,23,4.3,193,323,0,0.176,13,10,2,8,7,6,0,0,0,3,12,8
+K562_V1,K562,486,21,4.3,226,239,0,0.163,18,3,1,2,13,0,1,4,1,0,9,11
+KCL22_V1,KCL22,594,31,5.2,206,357,0,0.243,27,4,0,4,19,8,0,0,0,3,11,17
+OM9_22_V1,OM9;22,506,13,2.6,189,304,0,0.071,3,10,3,7,3,0,0,0,1,3,5,4

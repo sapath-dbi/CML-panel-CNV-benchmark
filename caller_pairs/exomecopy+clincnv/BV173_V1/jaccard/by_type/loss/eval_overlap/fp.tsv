@@ -1,0 +1,5 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00002	chr7	50345089	50345191	loss	NA	BV173_V1_exomecopy+clincnv	low_overlap	0.004
+I00004	chr7	50373037	50373343	loss	NA	BV173_V1_exomecopy+clincnv	low_overlap	0.014
+I00005	chr9	21994791	22006292	loss	NA	BV173_V1_exomecopy+clincnv	low_overlap	0.364
+I00006	chr9	124261439	130501289	loss	NA	BV173_V1_exomecopy+clincnv	low_overlap	0.191

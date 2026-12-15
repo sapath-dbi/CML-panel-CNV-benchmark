@@ -1,0 +1,282 @@
+{
+ "heading": "Supplementary Materials",
+ "title": "Copy Number Variation Detection in Tumour-Only Targeted Sequencing of BCR::ABL1-Positive Leukaemia",
+ "methods": {
+  "title": "Supplementary Methods",
+  "sections": [
+   {
+    "heading": "Panel, samples and sequencing",
+    "paragraphs": [
+     "Reads were aligned to GRCh38 with masked alternate contigs and decoy sequences using BWA-MEM (v0.7.17) and sorted with samtools (v1.13); the alignments had undergone base-quality recalibration and deduplication according to GATK best practice [1]. The samples were captured with an xGen Custom Hyb Panel and the xGen Hybridization Capture Core reagents from Integrated DNA Technologies and sequenced on an Illumina NextSeq 500/550 with paired-end reads of 150 bp."
+    ]
+   },
+   {
+    "heading": "WGS-derived truth events",
+    "paragraphs": [
+     "Whole-genome sequencing libraries of the four cell lines were prepared with the Illumina DNA PCR-Free Prep, Tagmentation kit and sequenced on one S4 flow cell of an Illumina NovaSeq 6000 with paired-end reads of 151 bp. Adapter trimming, alignment to the alt-masked GRCh38 graph reference of DRAGEN and duplicate marking were performed with DRAGEN (v4.2.7). Copy-number variants were called with DRAGEN in self-normalisation mode, without a matched normal sample. For each cell line, the WGS of one of two sequenced sublines was used.",
+     "Gain and loss records on chromosomes 1–22, X and Y that passed all DRAGEN filters were retained. Records that failed only the high-copy-number filter were also retained when they were at least 100 kb long and did not recur among the high-copy-number records of other cell lines; a record recurred when a record of another cell line had both ends within 1 kb of its ends, or when records of at least two other cell lines overlapped it reciprocally by at least 50%. Records overlapping *BCR* or *ABL1* were exempt from the recurrence criterion. Recurrence was assessed among the DRAGEN records of {wgs_samples} WGS samples: two sublines of each of the four cell lines of this study and of {wgs_further} further BCR::ABL1-positive cell lines ({wgs_further_names}), called with the same DRAGEN workflow. The {wgs_further} further cell lines served only to recognise recurrent records and were not benchmarked. This rule added {rescued_K562} records to the K562 WGS events and none to those of the other cell lines.",
+     "Records whose copy number equalled the number expected for the donor sex were removed: two copies of each autosome; one copy of chromosomes X and Y in the male donor, except two copies in the pseudoautosomal regions of chromosome X (GRCh38 chrX:10,001–2,781,479 and chrX:155,701,383–156,030,895), where a record crossing a region boundary kept only its part that differed from the expected number; two copies of chromosome X and none of chromosome Y in female donors. Donor sex was taken from the Cellosaurus cell line knowledge resource [2]: BV173 male; K562, KCL22 and OM9;22 female (Table S10).",
+     "Each WGS event was trimmed to the capture regions: a boundary lying outside a target was moved inward to the nearest target edge within the event, and events that overlapped no target were removed. When trimming moved distinct truth events of the same type onto identical coordinates, these events were merged into one, so that each truth event is counted once in the denominator of recall; this did not occur in the present truth sets."
+    ]
+   },
+   {
+    "heading": "Comparison of WGS and array events",
+    "paragraphs": [
+     "For OM9;22, a microarray report of the same subline as the WGS was available as an export of Bionano VIA on GRCh37. Its 159 gain, loss and homozygous-loss events were used; rows of allelic imbalance and absence of heterozygosity were not. Event coordinates were converted to GRCh38 with the assembly-mapping service of the Ensembl REST API; of the blocks mapped to the same chromosome and strand, the largest set in the same order on both assemblies gave the start and end of the event, and blocks out of order were left out. Of the 159 events, {array_mapped} were mapped; one gain on chromosome 21 (GRCh37 chr21:10,860,664–11,173,344) had no GRCh38 mapping. The length of an array event was taken from its GRCh37 coordinates in the report: for {array_shifted} events, the GRCh38 span differs by more than 5% from the reported length, and none of these events overlaps a capture region of the panel.",
+     "For BV173, a microarray report of the same subline as the WGS, from the same array platform, was available as an export of the same type as the OM9;22 report, on GRCh37. Its 121 gain, loss, hemizygous-loss and homozygous-loss events were used, with hemizygous losses, all on chromosome X or Y, counted as losses; rows of allelic imbalance and absence of heterozygosity were not. Coordinates were converted to GRCh38 in the same way. Of the 121 events, {bv173_array_mapped} were mapped; one gain on chromosome 21 (GRCh37 chr21:10,999,222–11,173,344) and one loss on chromosome 10 (GRCh37 chr10:42,355,302–42,427,861) had no GRCh38 mapping. For {bv173_array_shifted} events, the GRCh38 span differs by more than 5% from the reported length; two of them overlap a capture region of the panel, a loss in the pseudoautosomal region 1 of chromosome X and a loss in *IKZF1*, where a 40-kb stretch of GRCh37 has no GRCh38 counterpart. Of the mapped events, {bv173_array_capture} overlap a capture region of the panel, and {array_capture} of the {array_mapped} mapped OM9;22 events do. Following the cut-off used for cell lines in the array analysis, array events with an aberrant cell fraction below {min_fraction}% were considered false positives and were not used; {bv173_array_kept} of the 119 mapped BV173 events and {array_kept} of the 158 mapped OM9;22 events remained, {bv173_array_kept_capture} and {array_kept_capture} of which overlap a capture region of the panel.",
+     "WGS and SNP array events were compared in both directions. An event was considered supported when events of the same type from the other platform covered at least 50% of its length; the WGS truth events were evaluated on their trimmed coordinates and the array events on their GRCh38 span. One array event can support several truth events; the {array_total_capture} array events within the capture regions supported {array_truth} truth events.",
+     "An array event was counted as overlapping a capture region when it shared at least one base with a target of the panel. For Figure 1B, these array events were trimmed to the capture targets in the same way as the WGS events. Figure 1B shows the genes of interest with a capture target that overlaps an event of either platform; genes of interest less than 2 Mb apart are shown as one locus. The genes of interest were the {goi_count} clinically relevant genes proposed for a CML-focused panel [3], listed in Table S6. Array events were used to confirm the WGS events and were not added to the truth set. For an array event reported as mosaic, the figures show the lower copy number of the range for a loss and the higher for a gain (1 for a loss of 1–2, 3 for a gain of 2–3)."
+    ]
+   },
+   {
+    "heading": "Output conversion and scoring rules",
+    "paragraphs": [
+     "Caller outputs were converted to gain and loss events as described in Table S11. Detected CNVs on the mitochondrial genome and on unlocalised, unplaced or decoy contigs were excluded before scoring, because the truth set covers chromosomes 1–22, X and Y.",
+     "For CNVkit, Control-FREEC and exomeCopy, which report a copy number for each segment, a segment was a gain or a loss when its copy number was above or below the number expected for the donor sex: two on the autosomes, on chromosome X in female donors and in the pseudoautosomal regions of chromosome X; one on chromosomes X and Y outside these regions in the male donor; and none on chromosome Y in female donors and in the pseudoautosomal regions of chromosome Y, which are masked in the reference genome so that their reads align to chromosome X. A segment crossing the boundary of a pseudoautosomal region was divided there, each part spanning the capture targets on its side. CNVkit had assigned copy numbers against a flat reference with two copies of chromosome X; for the male donor, its log2 ratios on chromosome X outside the pseudoautosomal regions were therefore increased by 1, which makes them relative to one copy, and converted to copy numbers as the CNVkit call command does with a male reference.",
+     "Detected CNVs located entirely outside the capture regions, sharing no base with a target of the panel, were excluded before scoring. These CNVs, and WGS events removed in the trimming step that a detected CNV of the same type reached with a Jaccard overlap of at least 0.5, were counted separately and summed over the four cell lines (Table S7). In BV173 and OM9;22, the detected CNVs lying entirely outside the capture regions were also compared with the SNP array events of the same type, without trimming, and counted as matching when the Jaccard overlap was at least 0.5.",
+     "Within a cell line, detected CNVs of ClinCNV, DECoN and ExomeDepth were grouped when those of different callers had the same type and shared at least one base, and groups linked through a common detected CNV were joined into one region. For the regions that contained a detected CNV from each of the three callers, the WGS events matched by at least one of them were counted (Table S3).",
+     "In each cell line, a detected CNV matched a truth event when both had the same type and the detected CNV overlapped the trimmed truth event, or the same event before trimming, with a Jaccard index of at least 0.5. A truth event was a true positive (TP) when at least one detected CNV matched it and a false negative (FN) otherwise; a detected CNV that matched no truth event was a false positive (FP). For each caller, TP, FN and FP were summed over the four cell lines, for gains and losses together and for each type separately, and gave the overall precision, recall and F1: precision = TP / (TP + FP), recall = TP / (TP + FN) and F1 = 2 × precision × recall / (precision + recall). Precision is not defined for a caller without detected CNVs (TP + FP = 0). F1 was set to zero when a caller had no true positives (TP = 0). Callers are ordered by overall F1 in Figure 2 for display only; no statistical comparison between callers was performed.",
+     "For a pair of callers, the detected CNVs of the pair in a cell line were the overlaps of a detected CNV of one caller with one of the same type from the other caller, each taken as the region the two shared. These regions were scored in the same way as the detected CNVs of a single caller (Table S5, Figure 5)."
+    ]
+   },
+   {
+    "heading": "Computational resources",
+    "paragraphs": [
+     "Wall time and peak memory were recorded for one run of each caller on the four cell lines, on a workstation with an AMD Ryzen 9 9950X processor (16 cores) and 64 GB of memory running Windows 11, in Ubuntu 26.04 LTS under the Windows Subsystem for Linux (WSL 2.7.3, Linux kernel 6.6.114.1) with Docker Engine 29.6.1. The callers were run one after another with no other analysis running, and each container was limited to 8 CPU cores and 8 GiB of memory. Before the runs, the alignment files were read once.",
+     "Wall time is the time the run script of a caller took to process the four cell lines. Peak memory is the largest amount of memory used by the processes of a caller at any moment of the run, read from the memory statistics of its Docker containers about once per second; memory that the operating system used to cache files was not counted. For CNV-Z, the values are those of the read-depth step; its default filter, run afterwards on the per-base tables of that step, was not timed separately."
+    ]
+   },
+   {
+    "heading": "In silico evaluation of backbone probes",
+    "paragraphs": [
+     "The four capture designs were the panel targets alone and combined with the Twist CNV Backbone Spike-in designs at 25, 50 and 100 kb spacing [4]. The backbone files list single SNP positions; each position was expanded to a 120-bp probe, and probes overlapping a panel target were removed, leaving 70,912, 28,072 and 11,896 backbone probes. Targets within 5 Mb of a centromere or heterochromatin block in the exclusion list distributed with DELLY were then removed from all four designs, because the capture of these repetitive regions cannot be emulated reliably from WGS reads. The final designs had 2,940 panel targets and 64,425, 25,639 and 10,791 backbone probes.",
+     "Data sets were derived from WGS of COLO829BL, the normal cell line matched to COLO829 (ENA run ERR2752449), aligned to GRCh38 with BWA-MEM (v0.7.19). Capture was emulated by keeping the read pairs whose fragment overlapped a target of the design. Each data set was downsampled to 75% of the read pairs with one of ten random seeds, one per replicate.",
+     "CNVs were introduced with Bamgineer (commit 5cb12db) over the interval spanned by the deletion in BV173: chr7:50,275,254–50,395,530 at *IKZF1* (120.3 kb) and chr9:21,861,593–22,007,658 at *CDKN2A/B* (146.1 kb). Bamgineer was supplied with the heterozygous single-nucleotide variants of COLO829BL in the region around each interval, called with bcftools (v1.21) and phased with WhatsHap (v2.8). The *IKZF1* interval contains 50 panel targets and the *CDKN2A/B* interval 11; the 25 kb backbone added two probes to each interval, and the 50 and 100 kb backbones none.",
+     "CNVkit was run with the same commands and settings as in the benchmark, in amplicon mode with a flat reference. Each run also contained eight samples from the 1000 Genomes Project high-coverage data [5] (HG00096, HG00101, HG00103, HG00105, HG00107, HG00108, HG00109 and HG00112), aligned and capture-emulated in the same way; CNVkit took its bin size from one of them, and none entered the reference. Because the simulated CNV was not trimmed to the capture targets, a reported CNV confined to the targeted part of the simulated CNV could have a Jaccard overlap below 0.5."
+    ]
+   },
+   {
+    "heading": "CNV-Z with a leave-one-out background (sensitivity analysis)",
+    "paragraphs": [
+     "CNV-Z was run from its repository at commit 19b69bc, with the script CNV-Z.jl unmodified. For every sample given to it, CNV-Z computes the read depth at each base of the capture targets with samtools depth and divides it by the total depth of the sample outside chromosome X. At each base, it takes the mean and the standard deviation of this normalised depth over all samples given to it; the copy number of a sample is twice its normalised depth divided by the mean, and its z-score is its normalised depth minus the mean, divided by the standard deviation. The filter script of the repository, with the sample names listed in it replaced by arguments, keeps the bases with a copy number below 1.2 or above 2.8 and |z| ≥ 2.3 and reports the capture targets that contain such bases.",
+     "Because each sample is part of the mean and the standard deviation at every base, its z-score cannot exceed (*n* − 1)/√*n* in absolute value in a cohort of *n* samples: {cnvz_bound_V1} for the four cell lines. The threshold of 2.3 therefore cannot be reached on this panel, and the default filter returned no bases and no events for any of the four cell lines.",
+     "CNV-Z has no option to exclude the tested sample from the background. Its default filter was therefore applied to the per-base tables written by the unmodified script, with the mean and the standard deviation at each base computed over the other three cell lines. A base passed when its copy number was below 1.2 or above 2.8 and |z| ≥ 2.3; bases with a standard deviation of zero were not called. A capture target was called when at least one of its bases passed, as a gain or a loss according to the sign of the mean z-score of those bases, and consecutive called targets of the same type on the same chromosome were joined into one event. These leave-one-out events form a sensitivity analysis (Table S2) and are not part of the main analysis, in which CNV-Z was scored on its default output and reported no events."
+    ]
+   }
+  ]
+ },
+ "figures": [
+  {
+   "label": "Figure S1",
+   "title": "WGS-derived events assessable on the panel.",
+   "legend": [
+    "**(A)** Number of WGS gain and loss events per cell line and the number and percentage retained after trimming to the capture regions. **(B–D)** Composition of the retained events by type (B), copy number (C) and length after trimming (D), shown as a proportion of events per cell line; numbers indicate event counts. CN, copy number."
+   ],
+   "file": "figure_assessable_truth.png"
+  },
+  {
+   "label": "Figure S2",
+   "title": "Truth events per cell line.",
+   "legend": [
+    "Number of truth events per cell line by **(A)** type, **(B)** copy number and **(C)** length after trimming. Numbers indicate event counts. CN, copy number."
+   ],
+   "file": "figure_truth_counts.png"
+  },
+  {
+   "label": "Figure S3",
+   "title": "SNP array events and the corresponding truth events in BV173 and OM9;22.",
+   "legend": [
+    "The six loci with more than one event on either platform are shown, five in BV173 (A–E) and one in OM9;22 (F).",
+    "In each panel, the first row shows the SNP array events with their reported length and the second row the WGS events of the same type in the same interval, in grey when they contain no capture target.",
+    "The third row shows the capture targets of the panel and the fourth row the truth events, which are the WGS events trimmed to the capture targets, labelled with the genes they cover and their length.",
+    "At the remaining loci, seven SNP array events in BV173 and nine in OM9;22 each corresponded to a single truth event."
+   ],
+   "file": "figure_array_truth_match.png"
+  }
+ ],
+ "tables": [
+  {
+   "label": "Table S1",
+   "title": "Truth events within the capture regions of the panel and their support by SNP array.",
+   "header": [
+    "Cell line",
+    "Position (GRCh38)",
+    "Size (kb)",
+    "Size class",
+    "Type",
+    "Panel genes within the event",
+    "Probes (n)",
+    "Detected by WGS",
+    "Confirmed by SNP array"
+   ],
+   "note": "Positions and sizes are those of the WGS event as reported, and the size classes are those of Table 1. Panel genes are those with capture targets overlapping the event. Probes, number of capture targets of the panel overlapping the event; the mean number per event was {gains} for gains and {losses} for losses. SNP array data were available for BV173 and OM9;22; an event was confirmed when SNP array events of the same type covered at least 50% of it.",
+   "file": "table_truth_events.csv"
+  },
+  {
+   "label": "Table S2",
+   "file": "table_sensitivity_callers.csv",
+   "title": "CODEX2 with two latent factors and CNV-Z with a leave-one-out background.",
+   "header": [
+    "Cell line",
+    "TP",
+    "FN",
+    "FP",
+    "Precision",
+    "Recall",
+    "F1"
+   ],
+   "note": "TP, FN and FP per cell line and summed over the four cell lines (All four cell lines), with precision, recall and F1. In the main analysis, BIC selected three latent factors for CODEX2, which fit the four cell lines exactly and reported no events, and CNV-Z run as distributed reported none, because with four samples its z-score cannot reach the threshold of its default filter (Supplementary Methods). The results with two latent factors and with a leave-one-out background are shown for comparison and were not included in the main analysis. A dash marks a precision that cannot be calculated because the caller reported no events. FN, false negatives; FP, false positives; TP, true positives."
+  },
+  {
+   "label": "Table S3",
+   "title": "Regions detected by all three of ClinCNV, DECoN and ExomeDepth.",
+   "header": [
+    "Cell line",
+    "Chr",
+    "Type",
+    "WGS events matched",
+    "Genes",
+    "ClinCNV",
+    "DECoN",
+    "ExomeDepth"
+   ],
+   "note": "Detected CNVs of the same type from the three callers in the same cell line were joined into one region when they overlapped by at least one base. The nine regions that contain a detected CNV from each of the three callers are listed with the WGS events matched by at least one of them, given with their coordinates after trimming to the capture regions, copy number and trimmed length; one region matches two WGS events. Genes, the capture targets that these WGS events overlap. An asterisk marks a detected CNV that did not itself reach a Jaccard overlap of 0.5 with a WGS event. Coordinates refer to GRCh38. CN, copy number.",
+   "file": "table_shared_calls.csv"
+  },
+  {
+   "label": "Table S4",
+   "file": "table_match_threshold.csv",
+   "title": "Performance of the callers under different matching criteria.",
+   "header": [
+    "Caller",
+    "Precision / recall",
+    "F1 (rank)",
+    "Precision / recall",
+    "F1 (rank)",
+    "Precision / recall",
+    "F1 (rank)",
+    "Precision / recall",
+    "F1 (rank)"
+   ],
+   "note": "Overall precision, recall and F1, from true positives, false negatives and false positives summed over the four cell lines, with callers ranked by overall F1, when a detected CNV and a truth event were matched at a Jaccard overlap of at least 0.3, 0.5 (main analysis) or 0.7, or at a reciprocal overlap of at least 50%. All other scoring rules were as in the main analysis. CODEX2 and CNV-Z reported no events, and a dash marks their precision, which cannot be calculated.",
+   "groups": [
+    "Jaccard ≥ 0.3",
+    "Jaccard ≥ 0.5 (main analysis)",
+    "Jaccard ≥ 0.7",
+    "Reciprocal overlap ≥ 50%"
+   ]
+  },
+  {
+   "label": "Table S5",
+   "title": "Pairs of callers scored on the overlaps of their detected CNVs.",
+   "header": [
+    "Caller 1 + caller 2",
+    "TP",
+    "FN",
+    "FP",
+    "Precision",
+    "Recall",
+    "F1",
+    "F1 alone (caller 1 / caller 2)"
+   ],
+   "note": "The detected CNVs of a pair in a cell line were the overlaps of a detected CNV of the first caller with one of the same type from the second caller, each taken as the region the two shared, and were scored as in the main analysis, gains and losses together; TP, FN and FP were summed over the four cell lines and give the overall precision, recall and F1. Pairs are ordered by overall F1. F1 alone, the overall F1 of each caller of the pair alone (Figure 2). An asterisk marks a pair with an F1 above that of both callers alone. A dash marks a precision that cannot be calculated because the pair detected no CNVs. FN, false negatives; FP, false positives; TP, true positives.",
+   "file": "table_caller_pairs.csv"
+  },
+  {
+   "label": "Table S6",
+   "title": "Clinically relevant genes and their coverage by the panel.",
+   "header": [
+    "Gene",
+    "Capture targets"
+   ],
+   "note": "Genes listed as associated with CML in reference [@Branford2024] of the main text. Capture targets, number of capture targets of the panel overlapping the gene.",
+   "file": "table_goi_targets.csv"
+  },
+  {
+   "label": "Table S7",
+   "title": "Detected CNVs outside the capture regions and WGS events outside the capture regions matched by the callers.",
+   "header": [
+    "Caller",
+    "Detected CNVs",
+    "Outside capture regions",
+    "Precision outside capture regions",
+    "WGS events outside capture matched",
+    "Matched events"
+   ],
+   "note": "Counts are totals over the four cell lines. Outside capture regions, detected CNVs lying entirely outside the capture regions, which were excluded before scoring. WGS events outside capture matched, WGS events removed in the trimming step that a detected CNV of the same type reached with a Jaccard overlap of at least 0.5. Coordinates refer to GRCh38. Precision outside capture regions, the fraction of detected CNVs outside the capture regions that matched a WGS event of the same type, without trimming, at a Jaccard overlap of at least 0.5.",
+   "file": "table_capture_gap.csv"
+  },
+  {
+   "label": "Table S8",
+   "title": "Run time and peak memory of the CNV callers.",
+   "header": [
+    "Caller",
+    "Wall time (min)",
+    "Peak memory (GiB)"
+   ],
+   "note": "One run of each caller on the four cell lines. The CNV-Z values are those of the read-depth computation; its default filter was not timed separately. Peak memory, the maximum memory held by the processes of the caller, excluding file cache.",
+   "file": "table_usage.csv"
+  },
+  {
+   "label": "Table S9",
+   "title": "CNV callers evaluated in this study.",
+   "header": [
+    "Caller (version)",
+    "Year",
+    "Evidence",
+    "Algorithm or model",
+    "Reference used in this study",
+    "Designed for",
+    "Calling region",
+    "Reference"
+   ],
+   "note": "Callers are grouped by what they need besides the tumour sample: reference control-free read-depth callers need no other sample, reference control-dependent read-depth callers need reference samples (here the cell lines of this study, as given under Reference used in this study), and structural variant callers use breakpoint evidence and need no reference samples. Reference, number in the reference list of the main text. WES, whole-exome sequencing; WGS, whole-genome sequencing; HMM, hidden Markov model; CBS, circular binary segmentation. Reference used in this study, the samples against which each cell line was normalised; for DECoN and ExomeDepth, a subset of the other cell lines selected by the tool. Capture targets, the caller was given the panel BED file and builds its detected CNVs from capture targets, so that a detected CNV may span the gaps between adjacent targets but cannot lie entirely outside the capture regions; genome-wide, the caller was run on the whole alignment and can report events outside the capture regions. ^a^ CNVkit can also use off-target reads; here it was run in amplicon mode on capture targets only. ^b^ Run as distributed, with the tested cell line part of the background; a leave-one-out background is a sensitivity analysis (Supplementary Methods, Table S2). ^c^ Manta was given the panel BED file as call regions; four of its five detected CNVs, the same 52-bp deletion in all four cell lines, still lie entirely outside the capture regions, 34 bp beyond the nearest target. ^d^ Regions in the exclusion list for hg38 distributed with DELLY were not called.",
+   "file": "callers.tsv"
+  },
+  {
+   "label": "Table S10",
+   "title": "Cell lines used in this study.",
+   "header": [
+    "Cell line",
+    "Cellosaurus accession",
+    "Disease",
+    "Sex",
+    "Age at sampling",
+    "Derived from",
+    "Reference"
+   ],
+   "note": "Sex, age and sample site are from the Cellosaurus cell line knowledge resource [@Bairoch2018] (accessed 7 December 2026). Reference, number in the reference list of the main text.",
+   "file": "cell_lines.tsv"
+  },
+  {
+   "label": "Table S11",
+   "title": "Parameters and settings of the callers.",
+   "header": [
+    "Caller",
+    "Run and reference",
+    "Parameters and settings (reason)",
+    "Conversion to gains and losses"
+   ],
+   "note": "Callers run on all four cell lines were run once, on the four cell lines together. Parameters not listed were left at their defaults; versions are given in Table S9. Before scoring, detected CNVs on the mitochondrial genome and on unlocalised, unplaced or decoy contigs were removed; apart from the CODEX2 copy-number filter, detected CNVs were not merged or filtered further. ^a^ Two copies, or one copy of chromosomes X and Y outside the pseudoautosomal regions in the male donor (BV173) and no copy of chromosome Y in female donors or in its pseudoautosomal regions; for BV173, CNVkit copy numbers on chromosome X outside the pseudoautosomal regions were recomputed for one expected copy (Supplementary Methods).",
+   "file": "caller_settings.tsv"
+  },
+  {
+   "label": "Table S12",
+   "title": "Software and algorithms.",
+   "header": [
+    "Resource",
+    "Source",
+    "Identifier"
+   ],
+   "note": "Source, numbers in brackets refer to the reference list of the main text.",
+   "file": "software.tsv"
+  }
+ ],
+ "references": [
+  "Van der Auwera, G.A.; Carneiro, M.O.; Hartl, C.; Poplin, R.; Del Angel, G.; Levy-Moonshine, A.; Jordan, T.; Shakir, K.; Roazen, D.; Thibault, J.; et al. From FastQ data to high confidence variant calls: the Genome Analysis Toolkit best practices pipeline. Curr Protoc Bioinformatics 2013, 43, 11.10.1-11.10.33, doi:10.1002/0471250953.bi1110s43.",
+  "Bairoch, A. The Cellosaurus, a Cell-Line Knowledge Resource. J Biomol Tech 2018, 29, 25-38, doi:10.7171/jbt.18-2902-002.",
+  "Branford, S.; Fernandes, A.; Shahrin, N.; Maqsood, M.; Shanmuganathan, N.; Wadham, C. Beyond BCR::ABL1—The Role of Genomic Analyses in the Management of CML. J Natl Compr Canc Netw 2024, 22, e237335, doi:10.6004/jnccn.2023.7335.",
+  "Twist Bioscience. CNV Backbone BED Files: Twist CNV Backbone Spike-in Panels, 25 kb, 50 kb and 100 kb, hg38. 2025. Available online: https://www.twistbioscience.com/resources/bed-files/cnv-backbone-bed-files (accessed on 23 November 2026).",
+  "Byrska-Bishop, M.; Evani, U.S.; Zhao, X.; Basile, A.O.; Abel, H.J.; Regier, A.A.; Corvelo, A.; Clarke, W.E.; Musunuri, R.; Nagulapalli, K.; et al. High-coverage whole-genome sequencing of the expanded 1000 Genomes Project cohort including 602 trios. Cell 2022, 185, 3426-3440.e19, doi:10.1016/j.cell.2022.08.004."
+ ]
+}

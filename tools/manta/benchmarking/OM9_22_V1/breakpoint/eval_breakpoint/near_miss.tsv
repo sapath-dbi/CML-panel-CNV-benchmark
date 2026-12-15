@@ -1,0 +1,2 @@
+#in_chr	in_start	in_end	in_cnv	t_start	t_end	t_cnv	overlap_bp	start_diff	end_diff	type_match
+chr7	50345191	50395935	loss	50345089	50394158	loss	48968	102	1777	True

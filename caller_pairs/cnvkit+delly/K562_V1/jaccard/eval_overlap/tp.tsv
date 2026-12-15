@@ -1,0 +1,5 @@
+#iid	chr	start	end	cnv	cn	id	matched_tids(overlap)
+I00003	chr1	207881286	207911431	gain	NA	K562_V1_cnvkit+delly	T00001(0.989)
+I00031	chr22	21919870	21946096	gain	NA	K562_V1_cnvkit+delly	T00019(0.783)
+I00037	chr22	23199136	23287263	gain	NA	K562_V1_cnvkit+delly	T00021(0.796)
+I00072	chr9	21967914	22003881	loss	NA	K562_V1_cnvkit+delly	T00012(0.865)

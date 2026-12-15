@@ -1,0 +1,13 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00001	chr1	207881015	207881376	loss	NA	OM9_22_V1_panelcn_mops+clincnv	no_overlap	0.000
+I00002	chr1	207881860	207888149	loss	NA	OM9_22_V1_panelcn_mops+clincnv	no_overlap	0.000
+I00003	chr1	207888655	207889266	loss	NA	OM9_22_V1_panelcn_mops+clincnv	no_overlap	0.000
+I00004	chr1	207889685	207890525	loss	NA	OM9_22_V1_panelcn_mops+clincnv	no_overlap	0.000
+I00007	chr22	17826405	17826551	loss	NA	OM9_22_V1_panelcn_mops+clincnv	no_overlap	0.000
+I00008	chr22	17831825	17832057	loss	NA	OM9_22_V1_panelcn_mops+clincnv	no_overlap	0.000
+I00009	chr22	17865890	17866035	loss	NA	OM9_22_V1_panelcn_mops+clincnv	no_overlap	0.000
+I00010	chr22	17872720	17872894	loss	NA	OM9_22_V1_panelcn_mops+clincnv	no_overlap	0.000
+I00011	chr22	17879300	17879450	loss	NA	OM9_22_V1_panelcn_mops+clincnv	no_overlap	0.000
+I00012	chr22	17884240	17884383	loss	NA	OM9_22_V1_panelcn_mops+clincnv	no_overlap	0.000
+I00014	chr7	50345089	50345398	loss	NA	OM9_22_V1_panelcn_mops+clincnv	low_overlap	0.006
+I00016	chr7	50395754	50396033	loss	NA	OM9_22_V1_panelcn_mops+clincnv	low_overlap	0.030

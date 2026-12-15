@@ -1,0 +1,2 @@
+#iid	chr	start	end	cnv	cn	id	reason	best_same_type_overlap
+I00002	chr8	9680693	9706289	gain	NA	KCL22_V1_control_freec+decon	low_overlap	0.250

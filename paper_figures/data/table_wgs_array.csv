@@ -1,0 +1,14 @@
+Comparison,Group,Events,Supported,Supported (%),Shortest (kb),Median length (kb)
+WGS events supported by array,All events,506,55,10.9,1.0,6.5
+WGS events supported by array,Shorter than 10 kb,319,8,2.5,1.0,3.8
+WGS events supported by array,10 kb to <100 kb,145,15,10.3,10.0,25.9
+WGS events supported by array,100 kb to <1 Mb,25,15,60.0,108.7,177.3
+WGS events supported by array,1 Mb or longer,17,17,100.0,1892.7,8922.1
+WGS events supported by array,"Assessable on the panel, trimmed to the capture regions",13,11,84.6,0.9,29.1
+Array events supported by WGS,All events,47,27,57.4,35.2,264.5
+Array events supported by WGS,10 kb to <100 kb,10,8,80.0,35.2,66.1
+Array events supported by WGS,100 kb to <1 Mb,24,14,58.3,106.9,261.8
+Array events supported by WGS,1 Mb or longer,13,5,38.5,1179.6,2411.6
+Array events supported by WGS,Aberrant cell fraction 70% or higher,38,25,65.8,35.2,256.0
+Array events supported by WGS,Aberrant cell fraction 50% to <70%,9,2,22.2,77.0,297.2
+Array events supported by WGS,Overlapping a capture region of the panel,10,10,100.0,44.5,209.4

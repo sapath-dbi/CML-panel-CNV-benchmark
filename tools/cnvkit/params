@@ -1,0 +1,17 @@
+libraries	each library alone; panel V1: BV173_V1, K562_V1, KCL22_V1, OM9_22_V1
+scripts	script_V1.sh
+V1_cnvkit	mkdir -p "$OUT/cnvkit"
+V1_cnvkit	run -w /out/cnvkit "$PIPE" bash -c "source /opt/conda/etc/profile.d/conda.sh; conda activate py37_env; set -euo pipefail
+V1_cnvkit	cnvkit.py version
+V1_cnvkit	cnvkit.py autobin $B/*.bam -t $BED -m amplicon
+V1_cnvkit	mkdir -p flatref results
+V1_cnvkit	cnvkit.py reference -o flatref/FlatReference.cnn -f $REF -t V1.target.bed -a V1.antitarget.bed
+V1_cnvkit	for bam in $B/*.bam; do
+V1_cnvkit	p=\$(basename \$bam .bam)
+V1_cnvkit	cnvkit.py coverage \$bam V1.target.bed -o \$p.targetcoverage.cnn
+V1_cnvkit	cnvkit.py coverage \$bam V1.antitarget.bed -o \$p.antitargetcoverage.cnn
+V1_cnvkit	cnvkit.py fix \$p.targetcoverage.cnn \$p.antitargetcoverage.cnn flatref/FlatReference.cnn -o \$p.cnr
+V1_cnvkit	cnvkit.py segment \$p.cnr -o \$p.cns
+V1_cnvkit	cnvkit.py call \$p.cns -o results/\$p.call.cns
+V1_cnvkit	done"
+scoring	scripts/score.py: Jaccard overlap of at least 0.5 with WGS truth events clipped to the capture targets; gains and losses; calls outside chr1-22, X and Y excluded

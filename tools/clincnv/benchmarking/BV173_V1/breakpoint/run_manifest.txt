@@ -1,0 +1,11 @@
+cnvbench version : 690e7bcdd4d348d7a1ba5c0202ebf6b357e76b7d
+SOURCE           : caller_events/clincnv/BV173_V1.tsv | 179 bytes | 5 lines | sha256 4f2d3257d83633c3ca6bea992b7f019da032724e1cc8b862440728006952bb5f
+INPUT            : tools/clincnv/benchmarking/BV173_V1/input.tsv | 194 bytes | 4 lines | sha256 d7bf0644d27ec190bf1781dcf47ccddd938ee4222391254110537b2846248b6b
+OFF-TARGET       : tools/clincnv/benchmarking/BV173_V1/off_target.tsv | 0 bytes | 0 lines | sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+GT               : scoring_truth/BV173.truth.tsv | 21955 bytes | 539 lines | sha256 10428f5e070c35bcbb6e7549023a2eefa845259a8ed02a42e9d0b1489eff4afd
+BED              : truth/panels/V1.bed | 93257 bytes | 3128 lines | sha256 bd1f227407a1c634d5e4e3b02a9d205d81850d948e1cdab41059be9fe5f71866
+EXCLUDED CALLS   : 0
+OFF-TARGET CALLS : 0
+python scripts/cnv-benchmark/cnvbench/bedify.py --gt scoring_truth/BV173.truth.tsv --bed truth/panels/V1.bed --out-dir tools/clincnv/benchmarking/BV173_V1/breakpoint/gt_bedified --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/evaluate.py --truth tools/clincnv/benchmarking/BV173_V1/breakpoint/gt_bedified/bedified.tsv --input tools/clincnv/benchmarking/BV173_V1/input.tsv --out-dir tools/clincnv/benchmarking/BV173_V1/breakpoint/eval_breakpoint --tol 50 --cnv-types gain,loss
+python scripts/cnv-benchmark/cnvbench/diagnose.py --truth tools/clincnv/benchmarking/BV173_V1/breakpoint/gt_bedified/bedified.tsv --input tools/clincnv/benchmarking/BV173_V1/input.tsv --out tools/clincnv/benchmarking/BV173_V1/breakpoint/eval_breakpoint/near_miss.tsv
